@@ -1,10 +1,6 @@
 #EXTM3U
 #EXTINF:-1 tvg-logo="" group-title="İNFO", BİLGİ
 https://clips.kick.com/clips/17/clip_01M535NWA4ZV5XGHSP0BPYRHRM/playlist.m3u8
-
-
-
-
 #EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/11/10/H33d28.png" group-title="Spor Vavoo", BEIN 1 FEED (720P)
 https://aktif-alpha.vercel.app/play/bein1feed720p
 #EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/11/10/H33d28.png" group-title="Spor Vavoo", BEIN 1 SD (360P)
@@ -37,24 +33,17 @@ https://aktif-alpha.vercel.app/play/beinsportsfeedozelfeedyayin
 https://aktif-alpha.vercel.app/play/beinsports4kfeedkutu
 #EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/11/10/H33d28.png" group-title="Spor Vavoo", BEIN SPORTS 4K FEED(UYDU)
 https://aktif-alpha.vercel.app/play/beinsports4kfeeduydu
-
-
 #EXTINF:-1 tvg-id="bein-sports-1" tvg-name="BEIN SPORTS 1" tvg-logo="https://resmim.net/cdn/2026/11/10/H33d28.png" group-title="Spor", Spor Tv
 https://app-kuc5.onrender.com/live/futbol_tv.m3u8
-
-#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/11/10/H33d28.png" group-title="Spor", Maç Yayını 1-BS
-https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/tv247tr/1.m3u8
-
-#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/11/10/H33d28.png" group-title="Spor", Maç Yayını 2-BS
-https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/tv247tr/2.m3u8
-
+#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/11/10/H33d28.png" group-title="Spor",Maç Yayını 1-BS
+https://rajumakitocengave3.cfd/701/mono.m3u8?kid=cust_8094&stream=701&expires=1795970404&sign=7b3c99271bdbe12610d69348a7d97df95bebe9b980536cb93e654e98e7530fd2
+#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/11/10/H33d28.png" group-title="Spor",Maç Yayını 2-BS
+https://d.1bosssports.sbs/701/mono.m3u8?kid=cust_8094&stream=701&expires=1795970404&sign=7b3c99271bdbe12610d69348a7d97df95bebe9b980536cb93e654e98e7530fd2&site=bossport&eniue=eDMzNDI1MmRld3RmZXFxMnI1MTJxd2Z3ZWY
 #EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/11/10/H33d28.png" group-title="Spor", BEİN SPORTS 1-TV
 https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/tv247tr/BEIN_SPORTS_1-TV.m3u8
-
 #EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/11/10/H33d28.png" group-title="Spor", beIN SPORTS 1 HD-Avva
 #EXTVLCOPT:http-referrer=https://avvasportshd1.com/
 https://avvaupdate.com/live/bein1/playlist.m3u8?o=1%26e=1795550491%26tk=b51ccd300643e61f18a75616bca7f6b5
-
 #EXTINF:-1 tvg-name="Bein Sports 1 TR" tvg-logo="bein-sports-1-4k.png" group-title="Spor", Bein Sports 1 MB
 https://ugursportsyayin1.xyz/m/AQ_b_k6Gpqj7Qy0i_yKxcXMFiQaOoKT7G8T88uPqxAD7OMpACFB_8_FO-A
 #EXTINF:-1 tvg-name="Bein Sports 1 TR" tvg-logo="bein-sports-1-4k.png" group-title="Spor", Bein Sports 1 MBYER
@@ -73,8 +62,6 @@ https://andro.evrenesoglu247.click/checklist/androstreamlivebiraz1.m3u8
 #EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/11/10/H33d28.png" group-title="Spor", BEIN SPORTS 1-M2
 #EXTVLCOPT:http-referrer=https://mahsunsports34.xyz/
 https://andro.evrenesoglu247.click/checklist/androstreamlivebs1.m3u8
-
-
 #EXTINF:-1 tvg-logo="" group-title="Spor", BEİN SPORTS 2-TV
 https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/tv247tr/BEIN_SPORTS_2-TV.m3u8
 #EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/11/10/H3ltQ8.png" group-title="Spor", beIN SPORTS 2 HD-Avva
@@ -93,8 +80,6 @@ https://zeus645423.cfd/b2/index.txt
 #EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/11/10/H3ltQ8.png" group-title="Spor", BEIN SPORTS 2-M
 #EXTVLCOPT:http-referrer=https://mahsunsports34.xyz/
 https://andro.evrenesoglu247.click/checklist/androstreamlivebs2.m3u8
-
-
 #EXTINF:-1 tvg-logo="" group-title="Spor", BEİN SPORTS 3-TV
 https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/tv247tr/BEIN_SPORTS_3-TV.m3u8
 #EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/11/10/H3l7B6.png" group-title="Spor", beIN SPORTS 3 HD-Avva
@@ -113,8 +98,6 @@ https://zeus645423.cfd/b3/index.txt
 #EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/11/10/H3l7B6.png" group-title="Spor", BEIN SPORTS 3-M
 #EXTVLCOPT:http-referrer=https://mahsunsports34.xyz/
 https://andro.evrenesoglu247.click/checklist/androstreamlivebs3.m3u8
-
-
 #EXTINF:-1 tvg-logo="" group-title="Spor", BEİN SPORTS 4-TV
 https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/tv247tr/BEIN_SPORTS_4-TV.m3u8
 #EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/11/10/H3l4fZ.png" group-title="Spor", beIN SPORTS 4 HD-Avva
@@ -133,8 +116,6 @@ https://zeus645423.cfd/b4/index.txt
 #EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/11/10/H3l4fZ.png" group-title="Spor", BEIN SPORTS 4-M
 #EXTVLCOPT:http-referrer=https://mahsunsports34.xyz/
 https://andro.evrenesoglu247.click/checklist/androstreamlivebs4.m3u8
-
-
 #EXTINF:-1 tvg-logo="" group-title="Spor", BEİN SPORTS 5-TV
 https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/tv247tr/BEIN_SPORTS_5-TV.m3u8
 #EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/11/10/H3lQdx.png" group-title="Spor", beIN SPORTS 5 HD-Avva
@@ -153,7 +134,6 @@ https://zeus645423.cfd/b5/index.txt
 #EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/11/10/H3lQdx.png" group-title="Spor", BEIN SPORTS 5-M
 #EXTVLCOPT:http-referrer=https://mahsunsports34.xyz/
 https://andro.evrenesoglu247.click/checklist/androstreamlivebs5.m3u8
-
 #EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/11/10/H3lVik.png" group-title="Spor", beIN SPORTS HD MAX 1-Avva
 #EXTVLCOPT:http-referrer=https://avvasportshd1.com/
 https://avvaupdate.com/live/beinmax1/playlist.m3u8?o=1%26e=1795550491%26tk=b51ccd300643e61f18a75616bca7f6b5
@@ -166,11 +146,9 @@ https://zeus645423.cfd/b1max/index.txt
 #EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/11/10/H3lVik.png" group-title="Spor", BEIN SPORTS MAX 1-M
 #EXTVLCOPT:http-referrer=https://mahsunsports34.xyz/
 https://andro.evrenesoglu247.click/checklist/androstreamlivebsm1.m3u8
-
 #EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/11/10/H3l6GF.png" group-title="Spor", beIN SPORTS HD MAX 2-Avva
 #EXTVLCOPT:http-referrer=https://avvasportshd1.com/
 https://avvaupdate.com/live/beinmax2/playlist.m3u8?o=1%26e=1795550491%26tk=b51ccd300643e61f18a75616bca7f6b5
-
 #EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/11/10/H3l6GF.png" group-title="Spor", beIN SPORTS HD MAX 2-MB
 https://ugursportsyayin1.xyz/m/AQwnoaIJtrx7E66uBLJv84mW73rbPhYQpPi94CetKwbYUcyWFE01yDjdYw
 #EXTINF:-1 tvg-id="bein-sports-max-2" tvg-name="BEIN SPORTS MAX 2-A" group-title="Spor",BEIN SPORTS MAX 2-A
@@ -180,7 +158,6 @@ https://zeus645423.cfd/b2max/index.txt
 #EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/11/10/H3l6GF.png" group-title="Spor", BEIN SPORTS MAX 2-M
 #EXTVLCOPT:http-referrer=https://mahsunsports34.xyz/
 https://andro.evrenesoglu247.click/checklist/androstreamlivebsm2.m3u8
-
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/kadirsener1/tvmyeni/refs/heads/main/bg.JPG" group-title="Spor", S SPORT 1-Avva
 #EXTVLCOPT:http-referrer=https://avvasportshd1.com/
 https://avvaupdate.com/live/ssport1/playlist.m3u8?o=1%26e=1795550491%26tk=b51ccd300643e61f18a75616bca7f6b5
@@ -193,7 +170,6 @@ https://zeus645423.cfd/s1/index.txt
 #EXTINF:-1 tvg-logo="https://i.hizliresim.com/azfgva3.png" group-title="Spor", S SPORT 1-M
 #EXTVLCOPT:http-referrer=https://mahsunsports34.xyz/
 https://andro.evrenesoglu247.click/checklist/androstreamlivess1.m3u8
-
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/kadirsener1/tvmyeni/refs/heads/main/bg.JPG" group-title="Spor", S SPORT 2-Avva
 #EXTVLCOPT:http-referrer=https://avvasportshd1.com/
 https://avvaupdate.com/live/ssport2/playlist.m3u8?o=1%26e=1795550491%26tk=b51ccd300643e61f18a75616bca7f6b5
@@ -211,7 +187,6 @@ https://andro.evrenesoglu247.click/checklist/androstreamlivess2.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/kadirsener1/tvmyeni/refs/heads/main/bg.JPG" group-title="Spor", S SPORT PLUS-Avva
 #EXTVLCOPT:http-referrer=https://avvasportshd1.com/
 https://avvaupdate.com/live/ssportplus/playlist.m3u8?o=1%26e=1795550491%26tk=b51ccd300643e61f18a75616bca7f6b5
-
 #EXTINF:-1 tvg-id="tivibu_spor" tvg-name="Tivibu Spor" tvg-language="Turkish" tvg-country="TR" tvg-logo="https://upload.wikimedia.org/wikipedia/tr/3/36/Tivibu_spor_logosu.jpg" group-title="Spor", Tivibu Spor-Z
 https://zeus645423.cfd/tivibu/index.txt
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/tr/3/36/Tivibu_spor_logosu.jpg" group-title="Spor", TİVİBU SPOR-M
@@ -243,8 +218,6 @@ https://zeus645423.cfd/tivibu4/index.txt
 #EXTINF:-1 tvg-logo="https://i.hizliresim.com/8xzjgqv.jpg" group-title="Spor", TİVİBU SPOR 4-M
 #EXTVLCOPT:http-referrer=https://mahsunsports34.xyz/
 https://andro.evrenesoglu247.click/checklist/androstreamlivets4.m3u8
-
-
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/kadirsener1/tvmyeni/refs/heads/main/bg.JPG" group-title="Spor", TİVİBUSPOR-Avva
 #EXTVLCOPT:http-referrer=https://avvasportshd1.com/
 https://avvaupdate.com/live/tivibuspor/playlist.m3u8?o=1%26e=1795550491%26tk=b51ccd300643e61f18a75616bca7f6b5
@@ -257,8 +230,6 @@ https://avvaupdate.com/live/tivibuspor3/playlist.m3u8?o=1%26e=1795550491%26tk=b5
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/kadirsener1/tvmyeni/refs/heads/main/bg.JPG" group-title="Spor", TİVİBUSPOR 4-Avva
 #EXTVLCOPT:http-referrer=https://avvasportshd1.com/
 https://avvaupdate.com/live/tivibuspor4/playlist.m3u8?o=1%26e=1795550491%26tk=b51ccd300643e61f18a75616bca7f6b5
-
-
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/kadirsener1/tvmyeni/refs/heads/main/bg.JPG" group-title="Spor", SMART SPOR-Avva
 #EXTVLCOPT:http-referrer=https://avvasportshd1.com/
 https://avvaupdate.com/live/sporsmart/playlist.m3u8?o=1%26e=1795550491%26tk=b51ccd300643e61f18a75616bca7f6b5
@@ -401,7 +372,6 @@ https://avvaupdate.com/live/tabii4/playlist.m3u8?o=1%26e=1795550491%26tk=b51ccd3
 #EXTINF:-1 tvg-logo="https://avvasportshd1.com/uploads/logos/1777560520_387804be766f5bac463b.png" group-title="Tabii Spor", TABİİ SPOR 5-Avva
 #EXTVLCOPT:http-referrer=https://avvasportshd1.com/
 https://avvaupdate.com/live/tabii5/playlist.m3u8?o=1%26e=1795550491%26tk=b51ccd300643e61f18a75616bca7f6b5
-
 #EXTINF:-1 tvg-logo="https://i.hizliresim.com/8xzjgqv.jpg" group-title="Exxen", EXXEN-M
 #EXTVLCOPT:http-referrer=https://mahsunsports34.xyz/
 https://andro.evrenesoglu247.click/checklist/androstreamliveexn.m3u8
@@ -441,7 +411,6 @@ https://avva.magnitude.workers.dev/?url=https://avvaupdate.com/exxen4/index.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/kadirsener1/tvmyeni/refs/heads/main/bg.JPG" group-title="Exxen", EXXEN 5-Avva
 #EXTVLCOPT:http-referrer=https://avvasportshd1.com/
 https://avva.magnitude.workers.dev/?url=https://avvaupdate.com/exxen5/index.m3u8?o=1%26e=1793395277%26tk=55e60e47afe4b5212d42c6ad09d52d62
-
 #EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/10/28/HwtvL2.png" group-title="Ulusal", TRT 1 2K
 https://tv-trt1.medya.trt.com.tr/master_1440.m3u8
 #EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/10/28/HwtvL2.png" group-title="Ulusal", TRT 1 FHD
@@ -463,7 +432,6 @@ https://avvaupdate.com/live/atv/playlist.m3u8?o=1%26e=1795550491%26tk=b51ccd3006
 https://aktif-alpha.vercel.app/play/atv
 #EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/10/28/Hwtzw6.png" group-title="Ulusal", ATV FHD-V2
 https://aktif-alpha.vercel.app/play/atv2
-
 #EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/10/28/HwxYC7.png" group-title="Ulusal", Show Tv
 https://rmtftbjlne.turknet.ercdn.net/bpeytmnqyp/showtv/showtv_1080p.m3u8
 #EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/10/28/Hwx7EZ.png" group-title="Ulusal", Star Tv
