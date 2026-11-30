@@ -38,7 +38,7 @@ https://app-kuc5.onrender.com/live/futbol_tv.m3u8
 #EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/11/10/H33d28.png" group-title="Spor",Maç Yayını 1-BS1
 https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/tv247tr/1.m3u8
 #EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/11/10/H33d28.png" group-title="Spor",Maç Yayını 2-BS
-https://d.1bosssports.sbs/701/mono.m3u8?kid=cust_8094&stream=701&expires=1795970404&sign=7b3c99271bdbe12610d69348a7d97df95bebe9b980536cb93e654e98e7530fd2&site=bossport&eniue=eDMzNDI1MmRld3RmZXFxMnI1MTJxd2Z3ZWY
+https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/tv247tr/2.m3u8
 #EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/11/10/H33d28.png" group-title="Spor", BEİN SPORTS 1-TV
 https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/tv247tr/BEIN_SPORTS_1-TV.m3u8
 #EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/11/10/H33d28.png" group-title="Spor", beIN SPORTS 1 HD-Avva
