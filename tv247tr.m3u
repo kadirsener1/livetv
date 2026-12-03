@@ -41,7 +41,9 @@ https://aktif-alpha.vercel.app/play/beinsports4kfeeduydu
 #EXTINF:-1 tvg-id="bein-sports-1" tvg-name="BEIN SPORTS 1" tvg-logo="https://resmim.net/cdn/2026/11/10/H33d28.png" group-title="Spor", Spor Tv
 https://app-kuc5.onrender.com/live/futbol_tv.m3u8
 #EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/11/10/H33d28.png" group-title="Spor",Maç Yayını 1-BS1
-#EXTVLCOPT:http-referrer=https://macizle1.com/
+https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/tv247tr/1.m3u8
+#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/11/10/H33d28.png" group-title="Spor",Maç Yayını 1-BS2
+#EXTVLCOPT:http-referrer=https://gmatv61.live/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/tv247tr/1.m3u8
 #EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/11/10/H33d28.png" group-title="Spor",Maç Yayını 2-BS
