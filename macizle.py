@@ -18,12 +18,14 @@ def main():
 
     lines = ["#EXTM3U"]
     for ch in channels:
-        name = (ch.get("name") or "").strip()
+        raw_name = (ch.get("name") or "").strip()
         logo = (ch.get("logo") or "").strip()
         m3u8_url = (ch.get("m3u8_url") or "").strip()
 
-        if not name or not m3u8_url:
+        if not raw_name or not m3u8_url:
             continue
+
+        name = raw_name if raw_name.endswith("-Mİ") else f"{raw_name}-Mİ"
 
         if logo:
             lines.append(f'#EXTINF:-1 tvg-logo="{logo}",{name}')
