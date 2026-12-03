@@ -1,14 +1,6 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="" group-title="İNFO", test11
-#EXTVLCOPT:http-referrer=https://macizle1.com/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
-https://cdn4472.apexsworker.com/ch/1.jpg
 
-#EXTINF:-1 tvg-logo="" group-title="İNFO", test22
-#EXTVLCOPT:http-referrer=https://macizle1.com/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
-https://cdn4472.apexsworker.com/ch/1/live.jpg
-#EXTINF:-1 tvg-logo="" group-title="İNFO", macizle1 14:20 perşembe
+#EXTINF:-1 tvg-logo="" group-title="İNFO", BEİN SPORTS 1-Mİ
 #EXTVLCOPT:http-referrer=https://macizle1.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 https://edge447222111.apexsworker.com/ch/MToxNzk2MzE3ODYy.d86d6e4de1683bea/live.jpg
