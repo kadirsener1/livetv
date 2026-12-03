@@ -3,7 +3,7 @@ import json
 import requests
 from datetime import datetime
 
-API_URL = "https://avvasportshd1.com/api/channels"
+API_URL = "https://macizle1.com/api/channels"
 
 HEADERS = {
     "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36",
