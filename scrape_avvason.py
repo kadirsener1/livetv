@@ -7,7 +7,7 @@ API_URL = "https://macizle1.com/api/channels"
 
 HEADERS = {
     "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36",
-    "Referer": "https://avvasportshd1.com/channels.html",
+    "Referer": "https://macizle1.com",
     "Accept": "application/json"
 }
 
