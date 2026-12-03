@@ -53,7 +53,7 @@ jobs:
       - name: Run avva Scraper & Save
         continue-on-error: true
         run: |
-          python scrape_avvason.py
+          python macizle.py
           git add -A
           if ! git diff --cached --quiet; then
             git commit -m "avva linkleri güncellendi [skip ci]"
