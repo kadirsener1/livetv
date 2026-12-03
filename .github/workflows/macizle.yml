@@ -1,4 +1,4 @@
-name: Update M3U Playlist
+name: maç izle M3U
 
 on:
   schedule:
@@ -9,7 +9,7 @@ permissions:
   contents: write
 
 jobs:
-  build-playlist:
+  update-playlist:
     runs-on: ubuntu-latest
 
     steps:
@@ -24,16 +24,16 @@ jobs:
       - name: Install dependencies
         run: pip install requests
 
-      - name: Generate playlist.m3u
+      - name: Update tv247tr.m3u
         run: python macizle.py
 
-      - name: Commit and push playlist.m3u
+      - name: Commit and push tv247tr.m3u
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add playlist.m3u
+          git add tv247tr.m3u
           if ! git diff --staged --quiet; then
-            git commit -m "Update playlist.m3u"
+            git commit -m "Update tv247tr.m3u"
             git push
           else
             echo "Degisiklik yok, commit atlandi."
