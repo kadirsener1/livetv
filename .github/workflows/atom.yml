@@ -11,7 +11,7 @@ jobs:
       - name: Repo Checkout
         uses: actions/checkout@v4
         with:
-          fetch-depth:   # Çakışmaları önlemek için tüm git geçmişini çeker
+          fetch-depth: 0 # Çakışmaları önlemek için tüm git geçmişini çeker
 
       - name: Python Kurulumu
         uses: actions/setup-python@v5
@@ -31,15 +31,15 @@ jobs:
         run: |
           git config --global user.name "github-actions[bot]"
           git config --global user.email "github-actions[bot]@users.noreply.github.com"
-          
-          # Python kodunda OUTPUT_FILE = "tv247tr.m3u" olduğu için bu dosya eklenir
-          git add tv247tr.m3u
-          
+
+          # Ana M3U dosyasını ve kanal bazlı m3u8 dosyalarını içeren atom klasörünü ekle
+          git add tv247tr.m3u atom/
+
           # Eğer linklerde değişiklik varsa commit atar, yoksa adımı pas geçer
           if git diff --staged --quiet; then
             echo "Değişiklik yok, push işlemi yapılmayacak."
           else
-            git commit -m "Auto-update tv247tr.m3u [skip ci]"
+            git commit -m "Auto-update tv247tr.m3u and atom/*.m3u8 [skip ci]"
             git pull --rebase origin main
             git push origin main
           fi
