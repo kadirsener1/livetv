@@ -4,6 +4,7 @@ import time
 from playwright.sync_api import sync_playwright
 
 OUTPUT_FILE = "tv247tr.m3u"
+INDIVIDUAL_DIR = "atom"
 
 GREEN = "\033[92m"
 RESET = "\033[0m"
@@ -67,11 +68,29 @@ def get_all_channels():
         ("a-spor", "A SPOR-A"),
     ]
 
+def save_individual_m3u8_files(working_channels):
+    """Bulunan her kanal için 'atom' klasörü içinde ayrı bir .m3u8 dosyası oluşturur"""
+    os.makedirs(INDIVIDUAL_DIR, exist_ok=True)
+    saved_count = 0
+
+    for ch in working_channels:
+        url = ch.get("url", "").strip()
+        if not url:
+            continue
+        safe_id = re.sub(r'[^a-zA-Z0-9_-]', '_', ch["id"].strip())
+        file_path = os.path.join(INDIVIDUAL_DIR, f"{safe_id}.m3u8")
+        with open(file_path, "w", encoding="utf-8") as f:
+            f.write("#EXTM3U\n")
+            f.write(f'#EXTINF:-1 tvg-id="{ch["id"]}" tvg-name="{ch["name"]}" group-title="Spor",{ch["name"]}\n')
+            f.write(f"{url}\n")
+        saved_count += 1
+
+    print(f"{GREEN}[✓] '{INDIVIDUAL_DIR}' klasörüne {saved_count} adet kanal .m3u8 dosyası kaydedildi.{RESET}")
+
 def update_m3u(working_channels):
     """Mevcut M3U dosyasını bozmadan SADECE eşleşen kanal adlarını ve linklerini günceller/ekler"""
     print(f"\nM3U dosyası taranıyor ve güncelleniyor: {OUTPUT_FILE}...")
 
-    # Yeni bulunan linkleri ve grup bilgilerini hızlı erişim için sözlüğe atalım (küçük harf duyarlılığını kaldırmak için)
     new_channels_dict = {
         ch["name"].strip().lower(): {
             "id": ch["id"],
@@ -82,7 +101,6 @@ def update_m3u(working_channels):
         for ch in working_channels if "url" in ch
     }
 
-    # Eğer dosya hiç yoksa sıfırdan oluştur
     if not os.path.exists(OUTPUT_FILE):
         with open(OUTPUT_FILE, "w", encoding="utf-8") as f:
             f.write("#EXTM3U\n")
@@ -92,7 +110,6 @@ def update_m3u(working_channels):
         print(f"{GREEN}[✓] Yeni M3U dosyası oluşturuldu.{RESET}")
         return
 
-    # Dosya varsa satır satır oku ve güncelle
     with open(OUTPUT_FILE, "r", encoding="utf-8", errors="ignore") as f:
         lines = f.readlines()
 
@@ -106,7 +123,6 @@ def update_m3u(working_channels):
         line = lines[i]
         stripped = line.strip()
 
-        # #EXTINF satırını yakala
         if stripped.startswith("#EXTINF"):
             matched_new_data = None
             if "," in stripped:
@@ -114,27 +130,22 @@ def update_m3u(working_channels):
                 if channel_name in new_channels_dict:
                     matched_new_data = new_channels_dict[channel_name]
                     processed_channels.add(channel_name)
-                    # Grup adını da "Spor" olacak şekilde güncellemek istersek EXTINF satırını yenileyebiliriz:
                     ch_info = matched_new_data
                     updated_line = f'#EXTINF:-1 tvg-id="{ch_info["id"]}" tvg-name="{ch_info["name"]}" group-title="Spor",{ch_info["name"]}\n'
                     updated_lines.append(updated_line)
                     i += 1
-                    # Bir sonraki satır link satırısıdır, onu yeni link ile değiştir
                     if i < len(lines):
                         updated_lines.append(matched_new_data["url"] + "\n")
                         updated_count += 1
                     i += 1
                     continue
 
-            # Eşleşmeyen diğer kanalların satırlarını aynen koru
             updated_lines.append(line)
             i += 1
         else:
-            # Diğer satırlar (boşluklar, #EXTM3U veya diğer dış gruplar) aynen kalır
             updated_lines.append(line)
             i += 1
 
-    # Kodda olup da mevcut M3U dosyasında hiç yer almayan yeni kanalları dosyanın sonuna ekle
     added_new_count = 0
     for ch_name_lower, ch_data in new_channels_dict.items():
         if ch_name_lower not in processed_channels:
@@ -169,6 +180,7 @@ def main():
         print("\n❌ Hiçbir kanal linki yakalanamadı. M3U dosyasına dokunulmadı.")
         return
 
+    save_individual_m3u8_files(working_channels)
     update_m3u(working_channels)
 
 if __name__ == "__main__":
