@@ -91,7 +91,7 @@ def github_write(content, sha=None):
     try:
         resp = requests.put(url, headers=headers, json=body, timeout=30)
         resp.raise_for_status()
-        print(f"  ✅ GitHub'a başarıyla yazıldı!")
+        print("  ✅ GitHub'a başarıyla yazıldı!")
         return True
     except Exception as e:
         print(f"  ❌ GitHub yazma hatası: {e}")
@@ -156,7 +156,6 @@ def stage1_merge_sources():
     print("📋 AŞAMA 1: M3U Kaynakları Birleştirme / Link Güncelleme")
     print("=" * 60)
 
-    # Yerel dosya kontrolü (debug)
     print("\n📂 Yerel dosya kontrolü:")
     for source in SOURCE_URLS:
         if not source.startswith("http"):
@@ -164,13 +163,9 @@ def stage1_merge_sources():
             print(f"  {source}: {durumu}")
     print()
 
-    # GitHub'dan oku
     existing_content, sha = github_read()
 
     if existing_content:
-        # ------------------------------------------------------------
-        # DOSYA VAR → Linkleri güncelle, yeni kanalları sona ekle
-        # ------------------------------------------------------------
         print("Mevcut playlist bulundu. Linkler güncelleniyor...")
         existing_channels = m3u_parse(existing_content)
         print(f"Mevcut {len(existing_channels)} kanal yüklendi.")
@@ -196,7 +191,6 @@ def stage1_merge_sources():
             except Exception as e:
                 print(f"  HATA: {e}")
 
-        # Mevcut kanalların sadece linklerini güncelle
         updated_count = 0
         for ch in existing_channels:
             if ch['name'] in source_links:
@@ -208,7 +202,6 @@ def stage1_merge_sources():
                     ch['url'] = new_url
                     updated_count += 1
 
-        # Yeni kanalları sona ekle
         if new_channels_to_add:
             existing_channels.extend(new_channels_to_add)
             print(f"\n🆕 {len(new_channels_to_add)} yeni kanal listenin sonuna eklendi:")
@@ -220,9 +213,6 @@ def stage1_merge_sources():
               f"toplam {len(existing_channels)} kanal.")
 
     else:
-        # ------------------------------------------------------------
-        # DOSYA YOK → Sıfırdan oluştur
-        # ------------------------------------------------------------
         print("Playlist bulunamadı. Sıfırdan oluşturuluyor...")
         all_channels  = []
         seen_channels = {}
@@ -247,11 +237,9 @@ def stage1_merge_sources():
         sha         = None
         print(f"✅ Aşama 1 hazır. Toplam {len(all_channels)} kanal oluşturuldu.")
 
-    # Yerel geçici dosyaya yaz
     with open(LOCAL_FILE, 'w', encoding='utf-8') as f:
         f.write(new_content)
 
-    # GitHub'a yaz
     print("\n📤 Aşama 1 sonucu GitHub'a yazılıyor...")
     github_write(new_content, sha)
     print()
@@ -262,7 +250,6 @@ def stage1_merge_sources():
 # ============================================================
 
 def main():
-    # Token kontrolü
     if not GITHUB_TOKEN:
         print("❌ HATA: GH_TOKEN bulunamadı!")
         print("   GitHub Actions → Settings → Secrets → GH_TOKEN ekleyin.")
@@ -275,7 +262,6 @@ def main():
 
     stage1_merge_sources()
 
-    # Geçici dosyayı temizle
     if os.path.exists(LOCAL_FILE):
         os.remove(LOCAL_FILE)
 
