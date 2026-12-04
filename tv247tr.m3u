@@ -19,6 +19,7 @@ https://app-kuc5.onrender.com/live/futbol_tv.m3u8
 #EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/11/10/H33d28.png" group-title="Spor", BEİN SPORTS 1-TV
 https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/tv247tr/BEIN_SPORTS_1-TV.m3u8
 #EXTINF:-1 tvg-logo="https://cdn4472.apexsworker.com/logo/1.jpg" group-title="Spor",beIN SPORTS 1 HD-Mİ2
+#EXTVLCOPT:http-referrer=https://macizle1.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 https://edge447222111.apexsworker.com/ch/MToxNzk2NDAwMTIz.151ded1c61e1c4bc/live.jpg
 
@@ -45,7 +46,12 @@ https://andro.evrenesoglu273.click/checklist/androstreamlivebs1.m3u8
 #EXTINF:-1 tvg-logo="" group-title="Spor", BEİN SPORTS 2-TV
 https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/tv247tr/BEIN_SPORTS_2-TV.m3u8
 #EXTINF:-1 tvg-logo="https://cdn4472.apexsworker.com/logo/2.jpg" group-title="Spor",beIN SPORTS 2 HD-Mİ
+#EXTVLCOPT:http-referrer=https://macizle1.com/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 https://edge447222111.apexsworker.com/ch/MjoxNzk2NDAwMTIz.bb87e3882cb679d6/live.jpg
+
+#EXTINF:-1 tvg-logo="https://cdn4472.apexsworker.com/logo/1.jpg" group-title="Spor",beIN SPORTS 2 HD-Mİ2
+#EXTVLCOPT:http-referrer=https://macizle1.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 https://edge447222111.apexsworker.com/ch/MjoxNzk2MzIyNjAz.d790642a914aba05/live.jpg
 #EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/11/10/H3ltQ8.png" group-title="Spor", beIN SPORTS 2 HD-MB
