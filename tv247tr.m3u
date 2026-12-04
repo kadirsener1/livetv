@@ -3,21 +3,10 @@
 https://clips.kick.com/clips/17/clip_01M535NWA4ZV5XGHSP0BPYRHRM/playlist.m3u8
 
 
-
-#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/11/10/H33d28.png" group-title="Spor", BEİN SPORTS 1-boss origin yok
-#EXTVLCOPT:http-referrer=https://elif.eromaxe.com/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-https://pdg854df9gddsfg59xfcg5695df9g85s9fdgsd9f5g95d5fhg9.pokemon596.store/osldfgo9569s6gstreyhdfghsddfg/secure/69d7e964ce70d886fa60f2a0330b9c415293571e846245f05e6d26c7c8199c28/1796411364/bein1tr.m3u8
-
-#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/11/10/H33d28.png" group-title="Spor", BEİN SPORTS 1-boss origin dışında
-#EXTVLCOPT:http-referrer=https://elif.eromaxe.com/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-https://pdg854df9gddsfg59xfcg5695df9g85s9fdgsd9f5g95d5fhg9.pokemon596.store/osldfgo9569s6gstreyhdfghsddfg/secure/69d7e964ce70d886fa60f2a0330b9c415293571e846245f05e6d26c7c8199c28/1796411364/bein1tr.m3u8|Origin=https://elif.eromaxe.com/
-
-#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/11/10/H33d28.png" group-title="Spor", BEİN SPORTS 1-boss  origin içinde
+#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/11/10/H33d28.png" group-title="Spor", BEİN SPORTS 2-boss  origin içinde
 #EXTVLCOPT:http-referrer=https://elif.eromaxe.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
-https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/boss/BEİN%20SPORTS%201-BS.m3u8
+https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/boss/2.m3u8
 
 #EXTINF:-1 tvg-id="bein-sports-1" tvg-name="BEIN SPORTS 1" tvg-logo="https://resmim.net/cdn/2026/11/10/H33d28.png" group-title="Spor", Spor Tv
 https://app-kuc5.onrender.com/live/futbol_tv.m3u8
