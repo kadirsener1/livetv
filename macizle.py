@@ -9,6 +9,11 @@ HEADERS = {
     "Accept": "application/json, text/plain, */*",
 }
 
+VLC_OPTS = [
+    "#EXTVLCOPT:http-referrer=https://macizle1.com/",
+    "#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36",
+]
+
 
 def fetch_channel_links() -> dict[str, str]:
     response = requests.get(API_URL, headers=HEADERS, timeout=15)
@@ -41,32 +46,45 @@ def update_m3u(file_path: Path, updates: dict[str, str]) -> int:
     if not file_path.exists():
         raise FileNotFoundError(f"{file_path} bulunamadı.")
 
-    lines = file_path.read_text(encoding="utf-8").splitlines()
+    raw_text = file_path.read_text(encoding="utf-8")
+    lines = raw_text.splitlines()
     new_lines: list[str] = []
     updated_count = 0
 
     i = 0
     while i < len(lines):
         line = lines[i]
-        new_lines.append(line)
 
-        if line.startswith("#EXTINF:") and i + 1 < len(lines):
+        if line.startswith("#EXTINF:"):
             channel_name = extract_extinf_channel_name(line)
-            stream_line = lines[i + 1]
+            new_lines.append(line)
+
+            j = i + 1
+            existing_opts: list[str] = []
+            while j < len(lines) and lines[j].startswith("#EXTVLCOPT:"):
+                existing_opts.append(lines[j])
+                j += 1
+
+            old_url = lines[j].strip() if j < len(lines) else ""
 
             if channel_name in updates:
-                new_lines.append(updates[channel_name])
-                if stream_line.strip() != updates[channel_name]:
+                new_url = updates[channel_name]
+                new_lines.extend(VLC_OPTS)
+                new_lines.append(new_url)
+                if old_url != new_url or existing_opts != VLC_OPTS:
                     updated_count += 1
             else:
-                new_lines.append(stream_line)
+                new_lines.extend(existing_opts)
+                if j < len(lines):
+                    new_lines.append(lines[j])
 
-            i += 2
+            i = j + 1 if j < len(lines) else j
             continue
 
+        new_lines.append(line)
         i += 1
 
-    trailing_newline = "\n" if file_path.read_text(encoding="utf-8").endswith("\n") else ""
+    trailing_newline = "\n" if raw_text.endswith("\n") else ""
     file_path.write_text("\n".join(new_lines) + trailing_newline, encoding="utf-8")
     return updated_count
 
