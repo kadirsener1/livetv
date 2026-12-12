@@ -303,23 +303,23 @@ https://hnc-free-viewlift.amagi.tv/playlist720_p.m3u8
 https://lightning-tracesport-samsungau.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/3zHdkYG.png" group-title="TR Spor", Fight Box
 http://iptv.prosto.tv:7000/ch118/video.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/kadirsener1/livetv/main/logo/tabii-spor.png" group-title="Tabii Spor", TABİİ SPOR
-https://kl9mr2vxw7nq5py1sh4tj3gb6.medya.trt.com.tr/master_1080p.m3u8
-#EXTINF:-1 tvg-name="Tabii Spor 1" tvg-language="Turkish" tvg-country="TR" tvg-id="TabiiSpor1" tvg-logo="https://raw.githubusercontent.com/kadirsener1/livetv/main/logo/tabii-spor-1.png" group-title="Tabii Spor", Tabii Spor 1
-https://pdg854df9gddsfg59xfcg5695df9g85s9fdgsd9f5g95d5fhg9.pokemon596.store/osldfgo9569s6gstreyhdfghsddfg/secure/9b5803016e4428a1efae3346683f5086c0daed3ad07382dd2f3f264e56f1601c/1794881076/tabiisport1.m3u8|Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-name="Tabii Spor 2" tvg-language="Turkish" tvg-country="TR" tvg-id="TabiiSpor2" tvg-logo="https://raw.githubusercontent.com/kadirsener1/livetv/main/logo/tabii-spor-2.png" group-title="Tabii Spor", Tabii Spor 2
-https://pdg854df9gddsfg59xfcg5695df9g85s9fdgsd9f5g95d5fhg9.pokemon596.store/osldfgo9569s6gstreyhdfghsddfg/secure/f529e15f08def58b3f74c757f1294c422ecacc6c6d495f33ac4698a910b19aea/1794881082/tabiisport2.m3u8|Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-name="Tabii Spor 3" tvg-language="Turkish" tvg-country="TR" tvg-id="TabiiSpor3" tvg-logo="https://raw.githubusercontent.com/kadirsener1/livetv/main/logo/tabii-spor-3.png" group-title="Tabii Spor", Tabii Spor 3
-https://pdg854df9gddsfg59xfcg5695df9g85s9fdgsd9f5g95d5fhg9.pokemon596.store/osldfgo9569s6gstreyhdfghsddfg/secure/5919749e8e8ce620263ee36a5351457b5bd4cdca1745cb8d4c49b0bdf991464a/1794881088/tabiisport3.m3u8|Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-name="Tabii Spor 4" tvg-language="Turkish" tvg-country="TR" tvg-id="TabiiSpor4" tvg-logo="https://raw.githubusercontent.com/kadirsener1/livetv/main/logo/tabii-spor-4.png" group-title="Tabii Spor", Tabii Spor 4
-https://pdg854df9gddsfg59xfcg5695df9g85s9fdgsd9f5g95d5fhg9.pokemon596.store/osldfgo9569s6gstreyhdfghsddfg/secure/d5b5a4b36be6827e66b1a6a93a07324440329222e1de925f34730d769b7bb659/1794881094/tabiisport4.m3u8|Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-name="Tabii Spor 5" tvg-language="Turkish" tvg-country="TR" tvg-id="TabiiSpor5" tvg-logo="https://raw.githubusercontent.com/kadirsener1/livetv/main/logo/tabii-spor-5.png" group-title="Tabii Spor", Tabii Spor 5
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/kadirsener1/livetv/main/logo/tabii-spor.png" group-title="Tabii Spor", TABİİ SPOR-TRT
+https://kl9mr2vxw7nq5py1sh4tj3gb6.medya.trt.com.tr/master_1440p.m3u8
+#EXTINF:-1 tvg-name="Tabii Spor 1" tvg-language="Turkish" tvg-country="TR" tvg-id="TabiiSpor1" tvg-logo="https://raw.githubusercontent.com/kadirsener1/livetv/main/logo/tabii-spor-1.png" group-title="Tabii Spor", Tabii Spor 1-TRT
+https://Pz4qT7nW1mR9sH2vL5xK8jG3y.medya.trt.com.tr/master_1440p.m3u8
+#EXTINF:-1 tvg-name="Tabii Spor 2" tvg-language="Turkish" tvg-country="TR" tvg-id="TabiiSpor2" tvg-logo="https://raw.githubusercontent.com/kadirsener1/livetv/main/logo/tabii-spor-2.png" group-title="Tabii Spor", Tabii Spor 2-TRT
+https://mr8bv4kl1nq7sh9tw2xp5zj6g.medya.trt.com.tr/master_1440p.m3u8
+#EXTINF:-1 tvg-name="Tabii Spor 3" tvg-language="Turkish" tvg-country="TR" tvg-id="TabiiSpor3" tvg-logo="https://raw.githubusercontent.com/kadirsener1/livetv/main/logo/tabii-spor-3.png" group-title="Tabii Spor", Tabii Spor 3-TRT
+https://mR4vL7nQ2sH9tW5xP1zK3gJ8b.medya.trt.com.tr/master_1440p.m3u8
+#EXTINF:-1 tvg-name="Tabii Spor 4" tvg-language="Turkish" tvg-country="TR" tvg-id="TabiiSpor4" tvg-logo="https://raw.githubusercontent.com/kadirsener1/livetv/main/logo/tabii-spor-4.png" group-title="Tabii Spor", Tabii Spor 4-TRT
+https://sh7tq2nw5mr1vl9xp4zk3gj8k.medya.trt.com.tr/master_1440p.m3u8
+#EXTINF:-1 tvg-name="Tabii Spor 5" tvg-language="Turkish" tvg-country="TR" tvg-id="TabiiSpor5" tvg-logo="https://raw.githubusercontent.com/kadirsener1/livetv/main/logo/tabii-spor-5.png" group-title="Tabii Spor", Tabii Spor 5-TRT
 https://vL2nQ8sH4tW1mR7xP5zK9gJ3y.medya.trt.com.tr/master_1080p.m3u8
-#EXTINF:-1 tvg-name="Tabii Spor 6" tvg-language="Turkish" tvg-country="TR" tvg-id="TabiiSpor6" tvg-logo="https://raw.githubusercontent.com/kadirsener1/livetv/main/logo/tabii-spor-6.png" group-title="Tabii Spor", Tabii Spor 6
+#EXTINF:-1 tvg-name="Tabii Spor 6" tvg-language="Turkish" tvg-country="TR" tvg-id="TabiiSpor6" tvg-logo="https://raw.githubusercontent.com/kadirsener1/livetv/main/logo/tabii-spor-6.png" group-title="Tabii Spor", Tabii Spor 6-TRT
 https://nw5mr1vl9xp4zk2sh7tq3gj6b.medya.trt.com.tr/master_1080p.m3u8
-#EXTINF:-1 tvg-name="Tabii Spor 7" tvg-language="Turkish" tvg-country="TR" tvg-id="TabiiSpor7" tvg-logo="https://raw.githubusercontent.com/kadirsener1/livetv/main/logo/tabii-spor-7.png" group-title="Tabii Spor", Tabii Spor 7
+#EXTINF:-1 tvg-name="Tabii Spor 7" tvg-language="Turkish" tvg-country="TR" tvg-id="TabiiSpor7" tvg-logo="https://raw.githubusercontent.com/kadirsener1/livetv/main/logo/tabii-spor-7.png" group-title="Tabii Spor", Tabii Spor 7-TRT
 https://Pz2rT7nW1mR9sH4vL6xK3gJ5b.medya.trt.com.tr/master_1080p.m3u8
-#EXTINF:-1 tvg-name="Tabii Spor 8" tvg-language="Turkish" tvg-country="TR" tvg-id="TabiiSpor8" tvg-logo="https://raw.githubusercontent.com/kadirsener1/livetv/main/logo/tabii-spor-8.png" group-title="Tabii Spor", Tabii Spor 8
+#EXTINF:-1 tvg-name="Tabii Spor 8" tvg-language="Turkish" tvg-country="TR" tvg-id="TabiiSpor8" tvg-logo="https://raw.githubusercontent.com/kadirsener1/livetv/main/logo/tabii-spor-8.png" group-title="Tabii Spor", Tabii Spor 8-TRT
 https://vL9nQ2sH5tW1mR7xP4zK8gJ3k.medya.trt.com.tr/master_1080p.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/kadirsener1/livetv/main/logo/tabii-spor.png" group-title="Tabii Spor", TABİİ SPOR-M
 #EXTVLCOPT:http-referrer=https://mahsunsports34.xyz/
@@ -737,8 +737,8 @@ http://65.108.239.207/discs/index.m3u8
 https://aktif-alpha.vercel.app/play/id
 #EXTINF:-1 group-title="Belgesel", BBC EARTH-V
 https://aktif-alpha.vercel.app/play/bbcearth
-#EXTINF:-1 tvg-logo="" group-title="Belgesel", VİASAT HİSTORY-V
-https://aktif-alpha.vercel.app/play/viasathistory
+#EXTINF:-1 tvg-logo="" group-title="Belgesel", VİASAT HİSTORY
+https://65.108.239.207/viasathistory/index.m3u8
 #EXTINF:-1 tvg-logo="" group-title="Belgesel", LOVE NATURE-V
 https://aktif-alpha.vercel.app/play/lovenature
 #EXTINF:-1 tvg-logo="" group-title="Belgesel", TARİH TV-V
