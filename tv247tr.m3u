@@ -2,18 +2,6 @@
 #EXTINF:-1 tvg-logo="" group-title="İNFO", BİLGİ
 https://clips.kick.com/clips/17/clip_01M535NWA4ZV5XGHSP0BPYRHRM/playlist.m3u8
 
-#EXTINF:-1,group-title="İNFO", Bein 1 TR1
-#EXTVLCOPT:http-referrer=https://elif.eromaxe.com/zeynep/bein1tr
-#EXTVLCOPT:http-origin=https://elif.eromaxe.com
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-https://pdg854df9gddsfg59xfcg5695df9g85s9fdgsd9f5g95d5fhg9.pokemon596.store/osldfgo9569s6gstreyhdfghsddfg/secure/3d4333dd56ade6206649fd99be089888e8864a253a9b1e345d35707324947dfa/1797111997/bein1tr.m3u8
-
-#EXTINF:-1,group-title="İNFO", Bein 1 TR2
-#EXTVLCOPT:http-referrer=https://elif.eromaxe.com/zeynep/bein1tr
-#EXTVLCOPT:http-origin=https://elif.eromaxe.com/zeynep/bein1tr
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-https://pdg854df9gddsfg59xfcg5695df9g85s9fdgsd9f5g95d5fhg9.pokemon596.store/osldfgo9569s6gstreyhdfghsddfg/secure/3d4333dd56ade6206649fd99be089888e8864a253a9b1e345d35707324947dfa/1797111997/bein1tr.m3u8
-
 #EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/11/10/H33d28.png" group-title="Spor", BEİN SPORTS 1-BS
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/tv247tr/1.m3u8
@@ -30,11 +18,11 @@ https://edge447222111.apexsworker.com/ch/MToxNzk3MTI3MjAz.677a380fb2fae800/live.
 
 #EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/11/10/H33d28.png" group-title="Spor",Maç Yayını 1-Madi
 https://madlricasxe21.cfd/hls/1.m3u8
-#EXTINF:-1 tvg-name="Bein Sports 1 TR" tvg-logo="bein-sports-1-4k.png" group-title="Spor", Bein Sports 1 MB
+#EXTINF:-1 tvg-name="Bein Sports 1 TR" tvg-logo="https://resmim.net/cdn/2026/11/10/H33d28.png" group-title="Spor", Bein Sports 1 MB
 https://ugursportsyayin1.xyz/m/AQ_b_k6Gpqj7Qy0i_yKxcXMFiQaOoKT7G8T88uPqxAD7OMpACFB_8_FO-A
-#EXTINF:-1 tvg-name="Bein Sports 1 TR" tvg-logo="bein-sports-1-4k.png" group-title="Spor", Bein Sports 1 MBYER
+#EXTINF:-1 tvg-name="Bein Sports 1 TR" tvg-logo="https://resmim.net/cdn/2026/11/10/H33d28.png" group-title="Spor", Bein Sports 1 MBYER
 https://ugursportsyayin1.xyz/m/AdT3X0_Bx72c-PfoLhMLMGmXf0KyulWTxebkdj4UY4nh4wrsA5949xWSgg
-#EXTINF:-1 tvg-id="bein-sports-1" tvg-name="BEIN SPORTS 1-A" group-title="Spor",BEIN SPORTS 1-A
+#EXTINF:-1 tvg-id="bein-sports-1" tvg-name="BEIN SPORTS 1-A" tvg-logo="https://resmim.net/cdn/2026/11/10/H33d28.png" group-title="Spor",BEIN SPORTS 1-A
 https://ds.s6e1tss9e06100.help//beyin1/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-name="beIN Sports 1" tvg-logo="https://resmim.net/cdn/2026/11/10/H33d28.png" group-title="Spor", BEIN SPORTS 1-50 fps-V
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
@@ -47,6 +35,12 @@ https://andro.evrenesoglu309.click/checklist/androstreamlivebiraz1.m3u8
 #EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/11/10/H33d28.png" group-title="Spor", BEIN SPORTS 1-M2
 #EXTVLCOPT:http-referrer=https://mahsunsports34.xyz/
 https://andro.evrenesoglu309.click/checklist/androstreamlivebs1.m3u8
+
+
+#EXTINF:-1, tvg-logo="https://resmim.net/cdn/2026/11/10/H33d28.png" group-title="Spor", BEIN SPORTS 1-SD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+https://jsistem61r.online/beinspor1/main.m3u8
+
 #EXTINF:-1 tvg-logo="" group-title="Spor", BEİN SPORTS 2-TV
 https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/tv247tr/BEIN_SPORTS_2-TV.m3u8
 #EXTINF:-1 tvg-logo="https://cdn4472.apexsworker.com/logo/2.jpg" group-title="Spor",beIN SPORTS 2 HD-Mİ
@@ -67,6 +61,10 @@ https://zeus645423.cfd/b2/index.txt
 #EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/11/10/H3ltQ8.png" group-title="Spor", BEIN SPORTS 2-M
 #EXTVLCOPT:http-referrer=https://mahsunsports34.xyz/
 https://andro.evrenesoglu309.click/checklist/androstreamlivebs2.m3u8
+#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/11/10/H3ltQ8.png" group-title="Spor", BEIN SPORTS 2-SD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+https://jsistem61r.online/beinspor2/main.m3u8
+
 #EXTINF:-1 tvg-logo="" group-title="Spor", BEİN SPORTS 3-TV
 https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/tv247tr/BEIN_SPORTS_3-TV.m3u8
 #EXTINF:-1 tvg-logo="https://cdn4472.apexsworker.com/logo/3.jpg" group-title="Spor",beIN SPORTS 3 HD-Mİ
@@ -87,6 +85,10 @@ https://zeus645423.cfd/b3/index.txt
 #EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/11/10/H3l7B6.png" group-title="Spor", BEIN SPORTS 3-M
 #EXTVLCOPT:http-referrer=https://mahsunsports34.xyz/
 https://andro.evrenesoglu309.click/checklist/androstreamlivebs3.m3u8
+#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/11/10/H3l7B6.png" group-title="Spor", BEIN SPORTS 3-SD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+https://jsistem61r.online/beinspor3/main.m3u8
+
 #EXTINF:-1 tvg-logo="" group-title="Spor", BEİN SPORTS 4-TV
 https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/tv247tr/BEIN_SPORTS_4-TV.m3u8
 #EXTINF:-1 tvg-logo="https://cdn4472.apexsworker.com/logo/4.jpg" group-title="Spor",beIN SPORTS 4 HD-Mİ
@@ -107,6 +109,9 @@ https://zeus645423.cfd/b4/index.txt
 #EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/11/10/H3l4fZ.png" group-title="Spor", BEIN SPORTS 4-M
 #EXTVLCOPT:http-referrer=https://mahsunsports34.xyz/
 https://andro.evrenesoglu309.click/checklist/androstreamlivebs4.m3u8
+#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/11/10/H3l4fZ.png" group-title="Spor", BEIN SPORTS 4-SD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+https://jsistem61r.online/beinspor4/main.m3u8
 #EXTINF:-1 tvg-logo="" group-title="Spor", BEİN SPORTS 5-TV
 https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/tv247tr/BEIN_SPORTS_5-TV.m3u8
 #EXTINF:-1 tvg-logo="https://cdn4472.apexsworker.com/logo/5.jpg" group-title="Spor",beIN SPORTS 5 HD-Mİ
@@ -127,6 +132,10 @@ https://zeus645423.cfd/b5/index.txt
 #EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/11/10/H3lQdx.png" group-title="Spor", BEIN SPORTS 5-M
 #EXTVLCOPT:http-referrer=https://mahsunsports34.xyz/
 https://andro.evrenesoglu309.click/checklist/androstreamlivebs5.m3u8
+#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/11/10/H3lQdx.png" group-title="Spor", BEIN SPORTS 5-SD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+https://jsistem61r.online/beinspor5/main.m3u8
+
 #EXTINF:-1 tvg-logo="https://cdn4472.apexsworker.com/logo/6.jpg" group-title="Spor",beIN SPORTS HD MAX 1-Mİ
 #EXTVLCOPT:http-referrer=https://macizle1.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
@@ -141,6 +150,9 @@ https://zeus645423.cfd/b1max/index.txt
 #EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/11/10/H3lVik.png" group-title="Spor", BEIN SPORTS MAX 1-M
 #EXTVLCOPT:http-referrer=https://mahsunsports34.xyz/
 https://andro.evrenesoglu309.click/checklist/androstreamlivebsm1.m3u8
+#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/11/10/H3lVik.png" group-title="Spor", BEIN SPORTS MAX 1-SD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+https://jsistem61r.online/beinmax1/main.m3u8
 #EXTINF:-1 tvg-logo="https://cdn4472.apexsworker.com/logo/7.jpg" group-title="Spor",beIN SPORTS HD MAX 2-Mİ
 #EXTVLCOPT:http-referrer=https://macizle1.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
@@ -155,7 +167,9 @@ https://zeus645423.cfd/b2max/index.txt
 #EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/11/10/H3l6GF.png" group-title="Spor", BEIN SPORTS MAX 2-M
 #EXTVLCOPT:http-referrer=https://mahsunsports34.xyz/
 https://andro.evrenesoglu309.click/checklist/androstreamlivebsm2.m3u8
-
+#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/11/10/H3l6GF.png" group-title="Spor", BEIN SPORTS MAX 2-SD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+https://jsistem61r.online/beinmax2/main.m3u8
 #EXTINF:-1 tvg-logo="https://cdn4472.apexsworker.com/logo/13.jpg" group-title="Spor",S SPORT 1-Mİ
 #EXTVLCOPT:http-referrer=https://macizle1.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
@@ -170,6 +184,10 @@ https://zeus645423.cfd/s1/index.txt
 #EXTINF:-1 tvg-logo="https://i.hizliresim.com/azfgva3.png" group-title="Spor", S SPORT 1-M
 #EXTVLCOPT:http-referrer=https://mahsunsports34.xyz/
 https://andro.evrenesoglu309.click/checklist/androstreamlivess1.m3u8
+#EXTINF:-1 tvg-logo="https://i.hizliresim.com/azfgva3.png" group-title="Spor", S SPORT 1-SD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+https://jsistem61r.online/ssport/main.m3u8
+
 #EXTINF:-1 tvg-logo="https://cdn4472.apexsworker.com/logo/14.jpg" group-title="Spor",S SPORT 2-Mİ
 #EXTVLCOPT:http-referrer=https://macizle1.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
@@ -186,6 +204,10 @@ https://aktif-alpha.vercel.app/play/ssport2
 #EXTINF:-1 tvg-logo="https://i.hizliresim.com/bcnszq0.png" group-title="Spor", S SPORT 2-M
 #EXTVLCOPT:http-referrer=https://mahsunsports34.xyz/
 https://andro.evrenesoglu309.click/checklist/androstreamlivess2.m3u8
+#EXTINF:-1 tvg-logo="https://i.hizliresim.com/bcnszq0.png" group-title="Spor", S SPORT 2-SD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+https://jsistem61r.online/ssport/main.m3u8
+
 #EXTINF:-1 tvg-logo="https://cdn4472.apexsworker.com/logo/15.jpg" group-title="Spor",S SPORT PLUS-Mİ
 #EXTVLCOPT:http-referrer=https://macizle1.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
@@ -236,6 +258,8 @@ https://zeus645423.cfd/smart1/index.txt
 #EXTINF:-1 tvg-logo="https://i.hizliresim.com/8xzjgqv.jpg" group-title="Spor", SMART SPOR 1-M
 #EXTVLCOPT:http-referrer=https://mahsunsports34.xyz/
 https://andro.evrenesoglu309.click/checklist/androstreamlivesm1.m3u8
+#EXTINF:-1 tvg-logo="https://i.hizliresim.com/8xzjgqv.jpg" group-title="Spor", SMART SPOR 1-SD
+https://jsistem61r.online/sporsmart/main.m3u8
 #EXTINF:-1 tvg-logo="https://cdn4472.apexsworker.com/logo/17.jpg" group-title="Spor",SMART SPOR 2-Mİ
 #EXTVLCOPT:http-referrer=https://macizle1.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
