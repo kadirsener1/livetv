@@ -259,8 +259,10 @@ https://andro.evrenesoglu309.click/checklist/androstreamlivees2.m3u8
 https://tv-trtspor1.medya.trt.com.tr/master_1080.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/VWygoj9.png" group-title="TR Spor", TRT SPOR YILDIZ
 https://tv-trtspor2.medya.trt.com.tr/master_1440p.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/UGbdQLv.png" group-title="TR Spor", BEİN SPORTS HABER-BS
+#EXTINF:-1 tvg-logo="https://i.imgur.com/UGbdQLv.png" group-title="TR Spor", BEİN SPORTS HABER-YT
 https://mirti68.alwaysdata.net/youtube/youtube.php?ID=i7UpPgxfZZ8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/UGbdQLv.png" group-title="TR Spor", BEİN SPORTS HABER-FBX
+https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/beinsportshaber.m3u8
 #EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/10/28/Hwtzw6.png" group-title="TR Spor", A SPOR
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/aspor/aspor.m3u8
 #EXTINF:-1 tvg-logo="https://cdn4472.apexsworker.com/logo/32.jpg" group-title="TR Spor",A SPOR-Mİ
@@ -277,6 +279,8 @@ https://ugursportsyayin1.xyz/m/AUd_Ozq4PAP2MkfGZ0GJ9YgZ7E07-ArQTeVBF5coMDGoZOz2n
 
 #EXTINF:-1 tvg-logo="https://www.htspor.com/images/manifest/social-share-logo.png" group-title="TR Spor", HT Spor
 https://ciner.daioncdn.net/ht-spor/ht-spor.m3u8?app=web
+#EXTINF:-1 tvg-logo="" group-title="TR Spor", SIFIR TV
+https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/sifirtvhd.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/CYTEuoR.png" group-title="TR Spor", Ekol Sports
 https://ekoltv-live.ercdn.net/ekolsport/ekolsport_1080p.m3u8?autoplay=1
 #EXTINF:-1 tvg-logo="https://i.imgur.com/qBVqtYd.png" group-title="TR Spor", FB tv
@@ -479,8 +483,8 @@ https://rmtftbjlne.turknet.ercdn.net/bpeytmnqyp/showtv/showtv_1080p.m3u8
 http://dygvideo.dygdigital.com/live/hls/startv4puhu?m3u8
 #EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/10/28/HwxrDR.png" group-title="Ulusal", Now Tv
 https://uycyyuuzyh.turknet.ercdn.net/nphindgytw/nowtv/nowtv_720p.m3u8
-#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/10/28/HwxrDR.png" group-title="Ulusal", Now Tv-TR
-https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/tv247tr/now_tv.m3u8
+#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/10/28/HwxrDR.png" group-title="Ulusal", Now Tv-FBX
+https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/nowhd.m3u8
 #EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/10/28/HwxrDR.png" group-title="Ulusal", NOW FHD-V
 https://aktif-alpha.vercel.app/play/now
 #EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/10/28/HwxrDR.png" group-title="Ulusal", NOW FHD-V2
@@ -531,8 +535,8 @@ https://tvnet-live.lg.mncdn.com/tvnet-live/tvnet/chunklist_w1682555825.m3u8
 https://livetv.radyotvonline.net/kanal7live/ulketv/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://vipotv.com/wp-content/uploads/2019/05/24tv.png" group-title="Haber", Tgrt Haber
 https://tgrthaber-live.daioncdn.net/tgrthaber/tgrthaber_1080p.m3u8
-#EXTINF:-1 tvg-logo="https://vipotv.com/wp-content/uploads/2019/05/24tv.png" group-title="Haber", Akit Tv-V
-https://aktif-alpha.vercel.app/play/akit
+#EXTINF:-1 tvg-logo="https://vipotv.com/wp-content/uploads/2019/05/24tv.png" group-title="Haber", Akit Tv
+https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/akittvhd.m3u8
 #EXTINF:-1 tvg-logo="https://vipotv.com/wp-content/uploads/2019/05/24tv.png" group-title="Haber", Sözcü-V
 https://aktif-alpha.vercel.app/play/szc
 #EXTINF:-1 tvg-logo="https://vipotv.com/wp-content/uploads/2019/05/24tv.png" group-title="Haber", Halk Tv
@@ -749,8 +753,8 @@ https://aktif-alpha.vercel.app/play/beiniz
 https://live.artidijitalmedya.com/artidijital_ciftcitv/ciftcitv/playlist.m3u8
 #EXTINF:-1 tvg-logo="" group-title="Belgesel", YABAN TV-V
 https://aktif-alpha.vercel.app/play/yabantv
-#EXTINF:-1 tvg-logo="" group-title="Belgesel", KÖY TV-V
-https://aktif-alpha.vercel.app/play/koytv
+#EXTINF:-1 tvg-logo="" group-title="Belgesel", KÖY TV
+https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/koytv.m3u8
 #EXTINF:-1 tvg-logo="" group-title="Belgesel", TARIM TV
 https://aktif-alpha.vercel.app/play/tarımtv
 #EXTINF:-1 tvg-logo="" group-title="Belgesel", TOPRAK TV
