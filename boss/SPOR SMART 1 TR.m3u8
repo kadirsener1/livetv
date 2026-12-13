@@ -1,0 +1,6 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="SPOR SMART 1 TR" tvg-logo="https://tflix-document-channels.cloudvix001.workers.dev/logos/9b544c246acdbdc4.png" group-title="Spor-BS",SPOR SMART 1 TR
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:network-caching=5000
+#EXTVLCOPT:live-caching=5000
+https://elif.eromaxe.com/tflix/secure/ccd448c7b6e5559983e39a794f90ddd10195e7ca47da5bdf982cc61504e010e7/1797162725/sportsmart.m3u8

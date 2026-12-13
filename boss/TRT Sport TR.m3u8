@@ -1,0 +1,6 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="TRT Sport TR" tvg-logo="https://tflix-document-channels.cloudvix001.workers.dev/logos/trt-spor-hd.png" group-title="Spor-BS",TRT Sport TR
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:network-caching=5000
+#EXTVLCOPT:live-caching=5000
+https://elif.eromaxe.com/tflix/secure/257beac5b8595c19142082b9c5ca80ea85646ea60c9c8e7bdacc2f2d6a6047eb/1797162714/trtsport.m3u8

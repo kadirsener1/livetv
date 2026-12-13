@@ -1,0 +1,6 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="Tabii Spor TR" tvg-logo="https://tflix-document-channels.cloudvix001.workers.dev/logos/e1b3927c84ddca27.svg" group-title="Spor-BS",Tabii Spor TR
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:network-caching=5000
+#EXTVLCOPT:live-caching=5000
+https://elif.eromaxe.com/tflix/secure/07dd8db2b80bd2be6a183af130efefb79796e33eeb60a94595ec12e8614ac604/1797162725/tabiisport.m3u8

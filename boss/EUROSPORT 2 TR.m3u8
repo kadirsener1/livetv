@@ -1,0 +1,6 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="EUROSPORT 2 TR" tvg-logo="https://tflix-document-channels.cloudvix001.workers.dev/logos/d27d6f7732bb5775.png" group-title="Spor-BS",EUROSPORT 2 TR
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:network-caching=5000
+#EXTVLCOPT:live-caching=5000
+https://elif.eromaxe.com/tflix/secure/b774e523b9a63f6de145154ac38692536728e0daab9396b816f6878f0beee77c/1797162719/eruosport2.m3u8

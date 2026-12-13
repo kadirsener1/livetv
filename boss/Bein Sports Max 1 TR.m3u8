@@ -1,0 +1,6 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="Bein Sports Max 1 TR" tvg-logo="https://tflix-document-channels.cloudvix001.workers.dev/logos/bein-sports-max-1-hd-fd63b361ac.png" group-title="Spor-BS",Bein Sports Max 1 TR
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:network-caching=5000
+#EXTVLCOPT:live-caching=5000
+https://elif.eromaxe.com/tflix/secure/41116b33a3564991f3af68dc67b5d3e308dfd0f50fc91d6c2015e886926055a4/1797162708/beinmax1tr.m3u8
