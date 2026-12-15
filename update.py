@@ -1,219 +1,156 @@
 import asyncio
 import os
 import re
-import requests
 from urllib.parse import urljoin
+import requests
 from playwright.async_api import async_playwright
 
-# Scriptin bulunduğu klasörü esas alıyoruz. Böylece komut hangi çalışma
-# klasöründen verilirse verilsin "boss" klasörü hep aynı yerde güncellenir.
-try:
-    BASE_DIR = os.path.dirname(os.path.abspath(__file__))
-except NameError:  # interaktif/notebook ortamı için yedek
-    BASE_DIR = os.getcwd()
-
-OUTPUT_FILE = os.path.join(BASE_DIR, "tv247tr.m3u")
-BOSS_DIR = os.path.join(BASE_DIR, "boss")
+OUTPUT_FILE = "tv247tr.m3u"
+BOSS_DIR = "boss"
 API_URL = "https://tflix-document-channels.cloudvix001.workers.dev/api/channels"
-CONCURRENCY_LIMIT = 4  # Aynı anda taranacak kanal sayısı
-PAGE_WAIT_MS = 6000    # Sayfa yüklendikten sonra yayın taraması için bekleme
+BASE_URL = "https://tflix-document-channels.cloudvix001.workers.dev"  # Gerekirse hedef site adresiyle değiştirin
+CONCURRENCY_LIMIT = 4
 
-USER_AGENT = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
-              "(KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36")
 
-INVALID_FILENAME_CHARS = re.compile(r'[\\/*?:"<>|]')
-MAX_FILENAME_LENGTH = 180
+def normalize_name(name: str) -> str:
+    return re.sub(r"[^a-z0-9ğüşıöç]", "", name.lower())
 
 
 def fetch_channels_from_api():
     try:
         print("API'den kanal listesi alınıyor...")
-        response = requests.get(API_URL, timeout=10)
-        if response.status_code == 200:
-            data = response.json()
-            channels = []
-            items = data if isinstance(data, list) else data.get("channels", data.get("data", []))
+        response = requests.get(API_URL, timeout=15)
+        response.raise_for_status()
+        data = response.json()
+        channels = []
+        items = data if isinstance(data, list) else data.get("channels", data.get("data", []))
 
-            for item in items:
-                # Sadece Türkiye bölgesine ait kanalları filtrele
-                region = str(item.get("region", "")).lower()
-                region_name = str(item.get("regionName", "")).lower()
+        for item in items:
+            region = str(item.get("region", "")).lower()
+            region_name = str(item.get("regionName", "")).lower()
 
-                if "turkey" in region or "turkey" in region_name or "türkiye" in region_name:
-                    name = item.get("name") or item.get("title")
-                    path = item.get("path") or item.get("url") or item.get("code")
-                    logo = item.get("logo", "")
+            if "turkey" in region or "turkey" in region_name or "türkiye" in region_name:
+                name = (item.get("name") or item.get("title") or "").strip()
+                raw_path = item.get("path") or item.get("url") or item.get("code") or ""
+                logo = item.get("logo", "")
 
-                    if name and path:
-                        channels.append({"name": name, "url": path, "logo": logo})
+                if name and raw_path:
+                    full_url = urljoin(BASE_URL + "/", str(raw_path).lstrip("/")) if not str(raw_path).startswith("http") else str(raw_path)
+                    channels.append({"name": name, "url": full_url, "logo": logo})
 
-            print(f"API'den toplam {len(channels)} Türkiye kanalı başarıyla filtrelendi.")
-            return channels
+        print(f"API'den toplam {len(channels)} Türkiye kanalı başarıyla filtrelendi.")
+        return channels
     except Exception as e:
         print(f"API'den kanal listesi alınırken hata oluştu: {e}")
     return []
 
 
-def safe_filename(name):
-    """Windows/Linux'ta güvenli bir .m3u8 dosya adı üretir."""
-    name = INVALID_FILENAME_CHARS.sub("_", str(name))
-    name = re.sub(r"\s+", " ", name).strip().rstrip(". ")
-    if not name:
-        name = "kanal"
-    filename = name + ".m3u8"
-    if len(filename) > MAX_FILENAME_LENGTH:
-        filename = filename[: MAX_FILENAME_LENGTH - 5] + ".m3u8"
-    return filename
-
-
-def logo_attribute(logo):
-    if not isinstance(logo, str):
-        return ""
-    logo = logo.strip().replace('"', "%22")
-    return f' tvg-logo="{logo}"' if logo else ""
-
-
-def build_boss_content(ch_name, logo, link):
-    return (
-        "#EXTM3U\n"
-        f'#EXTINF:-1 tvg-name="{ch_name}"{logo_attribute(logo)} group-title="Spor-BS",{ch_name}\n'
-        f"#EXTVLCOPT:http-user-agent={USER_AGENT}\n"
-        "#EXTVLCOPT:network-caching=5000\n"
-        "#EXTVLCOPT:live-caching=5000\n"
-        f"{link}\n"
-    )
-
-
-def write_boss_file(ch_name, logo, link, boss_dir=BOSS_DIR):
-    """Bir kanalın boss/*.m3u8 dosyasını yenisiyle yerine yazar."""
-    os.makedirs(boss_dir, exist_ok=True)
-    path = os.path.join(boss_dir, safe_filename(ch_name))
-    tmp_path = path + ".tmp"
-
-    try:
-        # Önce geçici dosyaya yazıp tek seferde yerine koyuyoruz.
-        # Böylece yarım yazılmış/bozuk bir .m3u8 dosyası kalmaz.
-        with open(tmp_path, "w", encoding="utf-8", newline="\n") as f:
-            f.write(build_boss_content(ch_name, logo, link))
-        os.replace(tmp_path, path)
-    except Exception:
-        try:
-            if os.path.exists(tmp_path):
-                os.remove(tmp_path)
-        except OSError:
-            pass
-        raise
-
-    # Yazılan dosyayı geri okuyup bağlantının gerçekten güncel olduğunu kontrol edelim.
-    with open(path, "r", encoding="utf-8") as f:
-        content_lines = [line.strip() for line in f
-                         if line.strip() and not line.startswith("#")]
-    if not content_lines or content_lines[-1] != str(link).strip():
-        raise RuntimeError(f"Yazılan dosya doğrulanamadı: {path}")
-    return path
-
-
 async def get_stream_url(browser, ch):
-    page = await browser.new_page()
-    stream_url = None
+    context = await browser.new_context(
+        user_agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+    )
+    page = await context.new_page()
+    found_urls = []
 
     def handle_request(request):
-        nonlocal stream_url
-        if stream_url is None and ".m3u8" in request.url:
-            stream_url = request.url
+        url = request.url
+        if ".m3u8" in url and url not in found_urls:
+            found_urls.append(url)
+
+    async def handle_response(response):
+        url = response.url
+        if ".m3u8" in url and url not in found_urls:
+            found_urls.append(url)
+        try:
+            ctype = response.headers.get("content-type", "").lower()
+            if "json" in ctype or "text" in ctype or "mpegurl" in ctype:
+                text = await response.text()
+                for m in re.findall(r'https?://[^\s"\'<>\\]+\.m3u8[^\s"\'<>\\]*', text):
+                    if m not in found_urls:
+                        found_urls.append(m)
+        except Exception:
+            pass
 
     page.on("request", handle_request)
+    page.on("response", handle_response)
 
     try:
         print(f"Taranıyor: {ch['name']} ({ch['url']})")
-        await page.goto(ch['url'], timeout=45000, wait_until="domcontentloaded")
-        await page.wait_for_timeout(PAGE_WAIT_MS)
+        await page.goto(ch["url"], wait_until="domcontentloaded", timeout=45000)
+        # Oynatıcının ve .m3u8 isteğinin tetiklenmesi için bekleme
+        for _ in range(8):
+            if found_urls:
+                await page.wait_for_timeout(1500)
+                break
+            await page.wait_for_timeout(1500)
     except Exception as e:
         print(f"Yükleme hatası ({ch['name']}): {e}")
     finally:
-        # Sayfa yüklenemediyse bile HTML'de manşet linki olabilir; son çare olarak bakarız.
-        if not stream_url:
-            try:
-                if page.url.startswith("http"):
-                    html = await page.content()
-                    match = re.search(r'["\']([^"\']+\.m3u8(?:\?[^"\']*)?)["\']', html)
-                    if match:
-                        stream_url = urljoin(page.url, match.group(1))
-            except Exception:
-                pass
-        await page.close()
+        await context.close()
 
-    return ch['name'], ch['logo'], stream_url
+    # Genellikle master/playlist içeren son veya ilk geçerli .m3u8 linki seçilir
+    stream_url = found_urls[-1] if found_urls else None
+    return ch["name"], ch["logo"], stream_url
 
 
-def extinf_name(line):
-    """#EXTINF satırından kanal adını çıkarır (tvg-name öncelikli)."""
-    match = re.match(r'^#EXTINF:[^\n]*?tvg-name="([^"]*)"', line)
-    if match:
-        return match.group(1)
-    if line.startswith("#EXTINF"):
-        return line.rsplit(",", 1)[-1].strip()
-    return None
+def update_boss_m3u8_files(updated_links: dict):
+    os.makedirs(BOSS_DIR, exist_ok=True)
 
+    # Mevcut .m3u8 dosyalarını kanal adıyla eşleştirmek için indeksle
+    existing_files = {}
+    for fname in os.listdir(BOSS_DIR):
+        if fname.lower().endswith(".m3u8"):
+            fpath = os.path.join(BOSS_DIR, fname)
+            base_no_ext = os.path.splitext(fname)[0]
+            existing_files[normalize_name(base_no_ext)] = fpath
 
-def update_main_list(updated_links, output_file=OUTPUT_FILE):
-    """Ana .m3u listesindeki bağlantıları günceller; yeni kanalları ekler."""
-    if not os.path.exists(output_file):
-        with open(output_file, "w", encoding="utf-8") as f:
-            f.write("#EXTM3U\n")
-
-    with open(output_file, "r", encoding="utf-8") as f:
-        lines = f.readlines()
-
-    new_lines = []
-    updated_names = set()
-    i = 0
-
-    while i < len(lines):
-        line = lines[i]
-        name = extinf_name(line)
-
-        if name and name in updated_links:
-            # Kanal başlığı ve ona ait EXTINF/EXTVLCOPT satırları korunur.
-            new_lines.append(line)
-            i += 1
-            while i < len(lines) and lines[i].strip().startswith("#"):
-                new_lines.append(lines[i])
-                i += 1
-            if i < len(lines):
-                new_lines.append(updated_links[name]["link"] + "\n")
-                i += 1
-            updated_names.add(name)
-        else:
-            new_lines.append(line)
-            i += 1
-
-    added = []
     for ch_name, data in updated_links.items():
-        if ch_name in updated_names:
-            continue
-        new_lines.append("\n")
-        new_lines.append(
-            f'#EXTINF:-1 tvg-name="{ch_name}"{logo_attribute(data.get("logo"))} '
-            f'group-title="Spor-BS",{ch_name}\n'
-        )
-        new_lines.append(f"#EXTVLCOPT:http-user-agent={USER_AGENT}\n")
-        new_lines.append("#EXTVLCOPT:network-caching=5000\n")
-        new_lines.append("#EXTVLCOPT:live-caching=5000\n")
-        new_lines.append(f"{data['link']}\n")
-        added.append(ch_name)
+        logo_attr = f' tvg-logo="{data["logo"]}"' if data["logo"] else ""
+        norm_ch = normalize_name(ch_name)
 
-    with open(output_file, "w", encoding="utf-8") as f:
-        f.writelines(new_lines)
+        target_path = existing_files.get(norm_ch)
+        if not target_path:
+            # Kısmi ad eşleşmesi dene
+            for norm_key, fpath in existing_files.items():
+                if norm_ch and (norm_ch in norm_key or norm_key in norm_ch):
+                    target_path = fpath
+                    break
 
-    return {"updated": len(updated_names), "added": len(added)}
+        if not target_path:
+            safe_filename = re.sub(r'[\\/*?:"<>|]', "", ch_name).strip() + ".m3u8"
+            target_path = os.path.join(BOSS_DIR, safe_filename)
+
+        # Dosya varsa mevcut satırları koruyup yalnızca akış URL satırını güncelle
+        if os.path.exists(target_path):
+            with open(target_path, "r", encoding="utf-8", errors="ignore") as cf:
+                lines = cf.readlines()
+
+            replaced = False
+            new_lines = []
+            for line in lines:
+                stripped = line.strip()
+                if stripped and not stripped.startswith("#"):
+                    new_lines.append(f"{data['link']}\n")
+                    replaced = True
+                else:
+                    new_lines.append(line)
+
+            if not replaced:
+                new_lines.append(f"{data['link']}\n")
+
+            with open(target_path, "w", encoding="utf-8") as cf:
+                cf.writelines(new_lines)
+        else:
+            with open(target_path, "w", encoding="utf-8") as cf:
+                cf.write("#EXTM3U\n")
+                cf.write(f'#EXTINF:-1 tvg-name="{ch_name}"{logo_attr} group-title="Spor-BS",{ch_name}\n')
+                cf.write("#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36\n")
+                cf.write("#EXTVLCOPT:network-caching=5000\n")
+                cf.write("#EXTVLCOPT:live-caching=5000\n")
+                cf.write(f"{data['link']}\n")
 
 
 async def main():
-    print(f"Çalışma klasörü : {BASE_DIR}")
-    print(f"Ana liste      : {OUTPUT_FILE}")
-    print(f"Boss klasörü    : {BOSS_DIR}")
-
     channels_to_update = fetch_channels_from_api()
     if not channels_to_update:
         print("Taranacak Türkiye kanalı bulunamadı!")
@@ -221,61 +158,75 @@ async def main():
 
     updated_links = {}
     async with async_playwright() as p:
-        browser = await p.chromium.launch(
-            headless=True,
-            args=["--disable-blink-features=AutomationControlled"],
-        )
-
+        browser = await p.chromium.launch(headless=True)
         semaphore = asyncio.Semaphore(CONCURRENCY_LIMIT)
 
         async def sem_task(ch):
             async with semaphore:
-                try:
-                    return await get_stream_url(browser, ch)
-                except Exception as e:
-                    print(f"[HATA] {ch['name']}: {e}")
-                    return ch['name'], ch['logo'], None
+                return await get_stream_url(browser, ch)
 
         tasks = [sem_task(ch) for ch in channels_to_update]
         results = await asyncio.gather(*tasks)
 
-        try:
-            await browser.close()
-        except Exception:
-            pass
+        for name, logo, link in results:
+            if link:
+                print(f"Başarılı! {name} linki alındı: {link}")
+                updated_links[name] = {"link": link, "logo": logo}
+            else:
+                print(f"{name} için link alınamadı.")
 
-    for name, logo, link in results:
-        if link:
-            print(f"Başarılı: {name}")
-            updated_links[name] = {"link": link, "logo": logo}
-        else:
-            # Bu kanalın eski dosyası bilinçli olarak korunuyor; üzerine yazmıyoruz.
-            print(f"Link alınamadı: {name} (eski dosya korunuyor)")
+        await browser.close()
 
     if not updated_links:
-        print("Hiçbir kanal için yeni bağlantı alınamadı; dosyaların üzerine yazılmadı.")
+        print("Hiçbir kanaldan .m3u8 linki yakalanamadı; dosyalar güncellenmedi.")
         return
 
-    os.makedirs(BOSS_DIR, exist_ok=True)
-    boss_ok = 0
-    boss_failed = 0
+    update_boss_m3u8_files(updated_links)
 
-    for name, data in updated_links.items():
-        try:
-            path = write_boss_file(name, data.get("logo"), data["link"])
-            boss_ok += 1
-            print(f"boss güncellendi: {os.path.relpath(path, BASE_DIR)}")
-        except Exception as e:
-            boss_failed += 1
-            print(f"[HATA] boss dosyası yazılamadı ({name}): {e}")
+    if not os.path.exists(OUTPUT_FILE):
+        with open(OUTPUT_FILE, "w", encoding="utf-8") as f:
+            f.write("#EXTM3U\n")
 
-    main_stats = update_main_list(updated_links)
+    with open(OUTPUT_FILE, "r", encoding="utf-8", errors="ignore") as f:
+        lines = f.readlines()
 
-    print("\nİşlem tamam!")
-    print(f"  boss klasörü : {boss_ok} dosya güncellendi"
-          + (f", {boss_failed} başarısız" if boss_failed else ""))
-    print(f"  ana liste    : {main_stats['updated']} güncellendi"
-          + (f", {main_stats['added']} yeni eklendi" if main_stats['added'] else ""))
+    new_lines = []
+    i = 0
+    while i < len(lines):
+        line = lines[i]
+        matched_channel = None
+        for ch_name in updated_links.keys():
+            if ch_name.lower() in line.lower():
+                matched_channel = ch_name
+                break
+
+        if matched_channel:
+            new_lines.append(line)
+            i += 1
+            while i < len(lines) and lines[i].strip().startswith("#"):
+                new_lines.append(lines[i])
+                i += 1
+            if i < len(lines):
+                new_lines.append(f"{updated_links[matched_channel]['link']}\n")
+                i += 1
+        else:
+            new_lines.append(line)
+            i += 1
+
+    existing_content = "".join(new_lines).lower()
+    for ch_name, data in updated_links.items():
+        logo_attr = f' tvg-logo="{data["logo"]}"' if data["logo"] else ""
+        if ch_name.lower() not in existing_content:
+            new_lines.append(f'\n#EXTINF:-1 tvg-name="{ch_name}"{logo_attr} group-title="Spor-BS",{ch_name}\n')
+            new_lines.append("#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36\n")
+            new_lines.append("#EXTVLCOPT:network-caching=5000\n")
+            new_lines.append("#EXTVLCOPT:live-caching=5000\n")
+            new_lines.append(f"{data['link']}\n")
+
+    with open(OUTPUT_FILE, "w", encoding="utf-8") as f:
+        f.writelines(new_lines)
+
+    print("\nİşlem tamam! Ana liste ve 'boss' klasöründeki .m3u8 dosyaları güncellendi.")
 
 
 if __name__ == "__main__":
