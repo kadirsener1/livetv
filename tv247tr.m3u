@@ -2,16 +2,10 @@
 #EXTINF:-1 tvg-logo="" group-title="İNFO", BİLGİ
 https://clips.kick.com/clips/17/clip_01M535NWA4ZV5XGHSP0BPYRHRM/playlist.m3u8
 
-#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/11/10/H33d28.png" group-title="Spor", BEİN SPORTS 1-tv
+#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/11/10/H33d28.png" group-title="Spor", BEİN SPORTS 1-BS
 #EXTVLCOPT:http-referrer=https://gmatv61.live/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/tv247tr/1.m3u8
-
-#EXTINF:-1 tvg-name="Euro1" group-title="Spor",Euro1
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://gmatv61.live/
-#EXTVLCOPT:http-origin=https://gmatv61.live
-https://janmirodenvatuse10.cfd/euro1/mono.m3u8?kid=cust_8f2a&host=gmatv61.live&expires=1797339874&sign=f33e38597c9e0257b6e8a32479f2f5de1d931de76cc3f494b903572b64fab81b
 
 #EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/11/10/H33d28.png" group-title="Spor", BEİN SPORTS 1-TV
 https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/tv247tr/BEIN_SPORTS_1-TV.m3u8
@@ -192,34 +186,36 @@ https://aktif-alpha.vercel.app/play/ssport2
 https://andro.lordy253.click/checklist/androstreamlivess2.m3u8
 
 
-#EXTINF:-1 tvg-id="tivibu_spor" tvg-name="Tivibu Spor" tvg-language="Turkish" tvg-country="TR" tvg-logo="https://upload.wikimedia.org/wikipedia/tr/3/36/Tivibu_spor_logosu.jpg" group-title="Spor", Tivibu Spor-Z
-https://zeus645423.cfd/tivibu/index.txt
+#EXTINF:-1 tvg-id="tivibu_spor" tvg-name="Tivibu Spor" tvg-language="Turkish" tvg-country="TR" tvg-logo="https://upload.wikimedia.org/wikipedia/tr/3/36/Tivibu_spor_logosu.jpg" group-title="Spor", Tivibu Spor-Mİ
+https://edge447222111.apexsworker.com/ch/MjQ6MTc5NzM1NzI0Mw.6296be48e15fd27b/live.jpg
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/tr/3/36/Tivibu_spor_logosu.jpg" group-title="Spor", TİVİBU SPOR-M
 #EXTVLCOPT:http-referrer=https://mahsunsports34.xyz/
 https://andro.lordy253.click/checklist/androstreamlivets.m3u8
 #EXTINF:-1 tvg-id="tivibu_spor" tvg-name="Tivibu Spor 1" tvg-language="Turkish" tvg-country="TR" tvg-logo="https://upload.wikimedia.org/wikipedia/tr/3/36/Tivibu_spor_logosu.jpg" group-title="Spor", Tivibu Spor 1-B
 https://sportsbite.org/247/tivibuspor
-#EXTINF:-1 tvg-id="tivibu_spor" tvg-name="Tivibu Spor 1" tvg-language="Turkish" tvg-country="TR" tvg-logo="https://upload.wikimedia.org/wikipedia/tr/3/36/Tivibu_spor_logosu.jpg" group-title="Spor", Tivibu Spor 1-Z
-https://zeus645423.cfd/tivibu1/index.txt
+#EXTINF:-1 tvg-id="tivibu_spor" tvg-name="Tivibu Spor 1" tvg-language="Turkish" tvg-country="TR" tvg-logo="https://upload.wikimedia.org/wikipedia/tr/3/36/Tivibu_spor_logosu.jpg" group-title="Spor", Tivibu Spor 1-Mİ
+https://edge447222111.apexsworker.com/ch/MzY6MTc5NzM1NzI0Mw.5899d8c757f596aa/live.jpg
 #EXTINF:-1 tvg-logo="https://i.hizliresim.com/8xzjgqv.jpg" group-title="Spor", TİVİBU SPOR 1-M
 #EXTVLCOPT:http-referrer=https://mahsunsports34.xyz/
 https://andro.lordy253.click/checklist/androstreamlivets1.m3u8
 #EXTINF:-1 tvg-id="tivibu_spor" tvg-name="Tivibu Spor 2" tvg-language="Turkish" tvg-country="TR" tvg-logo="https://upload.wikimedia.org/wikipedia/tr/3/36/Tivibu_spor_logosu.jpg" group-title="Spor", Tivibu Spor 2-B
 https://sportsbite.org/247/tivibuspor2
-#EXTINF:-1 tvg-id="tivibu_spor" tvg-name="Tivibu Spor 2" tvg-language="Turkish" tvg-country="TR" tvg-logo="https://upload.wikimedia.org/wikipedia/tr/3/36/Tivibu_spor_logosu.jpg" group-title="Spor", Tivibu Spor 2-Z
-https://zeus645423.cfd/tivibu2/index.txt
+#EXTINF:-1 tvg-id="tivibu_spor" tvg-name="Tivibu Spor 2" tvg-language="Turkish" tvg-country="TR" tvg-logo="https://upload.wikimedia.org/wikipedia/tr/3/36/Tivibu_spor_logosu.jpg" group-title="Spor", Tivibu Spor 2-Mİ
+https://edge447222111.apexsworker.com/ch/MjU6MTc5NzM1NzI0Mw.00e6ed658278bf9c/live.jpg
 #EXTINF:-1 tvg-logo="https://i.hizliresim.com/8xzjgqv.jpg" group-title="Spor", TİVİBU SPOR 2-M
 #EXTVLCOPT:http-referrer=https://mahsunsports34.xyz/
 https://andro.lordy253.click/checklist/androstreamlivets2.m3u8
 #EXTINF:-1 tvg-id="tivibu_spor" tvg-name="Tivibu Spor 3" tvg-language="Turkish" tvg-country="TR" tvg-logo="https://upload.wikimedia.org/wikipedia/tr/3/36/Tivibu_spor_logosu.jpg" group-title="Spor", Tivibu Spor 3-B
 https://sportsbite.org/247/tivibuspor3
 #EXTINF:-1 tvg-id="tivibu_spor" tvg-name="Tivibu Spor 3" tvg-language="Turkish" tvg-country="TR" tvg-logo="https://upload.wikimedia.org/wikipedia/tr/3/36/Tivibu_spor_logosu.jpg" group-title="Spor", Tivibu Spor 3-Z
-https://zeus645423.cfd/tivibu3/index.txt
+https://edge447222111.apexsworker.com/ch/MjY6MTc5NzM1NzI0Mw.ece860b926bc98f5/live.jpg
 #EXTINF:-1 tvg-logo="https://i.hizliresim.com/8xzjgqv.jpg" group-title="Spor", TİVİBU SPOR 3-M
 #EXTVLCOPT:http-referrer=https://mahsunsports34.xyz/
 https://andro.lordy253.click/checklist/androstreamlivets3.m3u8
 #EXTINF:-1 tvg-id="tivibu_spor" tvg-name="Tivibu Spor 4" tvg-language="Turkish" tvg-country="TR" tvg-logo="https://upload.wikimedia.org/wikipedia/tr/3/36/Tivibu_spor_logosu.jpg" group-title="Spor", Tivibu Spor 4-Z
 https://zeus645423.cfd/tivibu4/index.txt
+#EXTINF:-1 tvg-id="tivibu_spor" tvg-name="Tivibu Spor 4" tvg-language="Turkish" tvg-country="TR" tvg-logo="https://upload.wikimedia.org/wikipedia/tr/3/36/Tivibu_spor_logosu.jpg" group-title="Spor", Tivibu Spor 4-Mİ
+https://edge447222111.apexsworker.com/ch/Mjc6MTc5NzM1NzI0Mw.ece6844e3ade54fb/live.jpg
 #EXTINF:-1 tvg-logo="https://i.hizliresim.com/8xzjgqv.jpg" group-title="Spor", TİVİBU SPOR 4-M
 #EXTVLCOPT:http-referrer=https://mahsunsports34.xyz/
 https://andro.lordy253.click/checklist/androstreamlivets4.m3u8
@@ -227,7 +223,7 @@ https://andro.lordy253.click/checklist/androstreamlivets4.m3u8
 #EXTINF:-1 tvg-logo="https://cdn4472.apexsworker.com/logo/16.jpg" group-title="Spor",SMART SPOR-Mİ
 #EXTVLCOPT:http-referrer=https://macizle1.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
-https://edge447222111.apexsworker.com/ch/MTY6MTc5NzM1NDEyMw.66efff04d35a4faa/live.jpg
+https://edge447222111.apexsworker.com/ch/MTY6MTc5NzM1NzI0Mw.c88d9c4b10da56ad/live.jpg
 
 
 #EXTINF:-1 tvg-id="spor_smart" tvg-name="Spor Smart 1" tvg-language="Turkish" tvg-country="TR" tvg-logo="https://i.hizliresim.com/a8c6ywb.jpg" group-title="Spor", Spor Smart 1-İP
