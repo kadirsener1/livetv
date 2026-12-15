@@ -9,10 +9,9 @@ AtomSporTV Playwright M3U8 Güncelleyici (sadece atom/ klasörü)
 3. Playwright hataları log'a yazılır.
 4. Her kanal için atom/<id>.m3u8 dosyasının durumu log'lanır:
      '+' oluşturuldu / '~' güncellendi / '=' değişmedi (link aynı).
-5. Mevcut .m3u8 dosyasında group-title varsa korunur, yoksa 'Spor' yazılır.
-6. Her .m3u8 dosyasında stream linkinden hemen önce #EXT-X-VERSION:3 ve
-     #EXT-X-STREAM-INF:BANDWIDTH=8000000 satırları eklenir.
-7. Run sonunda atom/ klasörünün içeriği doğrulanıp listelenir ve özet basılır.
+5. #EXTINF:-1 satırı yazılmaz; doğrudan #EXTM3U, #EXT-X-VERSION:3,
+     #EXT-X-STREAM-INF:BANDWIDTH=8000000 ve stream linki yazılır.
+6. Run sonunda atom/ klasörünün içeriği doğrulanıp listelenir ve özet basılır.
 """
 
 import os
@@ -95,14 +94,6 @@ def get_all_channels():
     ]
 
 
-def _extract_group_from_extinf(extinf_line, default_group="Spor"):
-    """#EXTINF satırındaki mevcut group-title değerini döndürür"""
-    match = re.search(r'group-title="([^"]*)"', extinf_line)
-    if match:
-        return match.group(1)
-    return default_group
-
-
 def save_individual_m3u8_files(working_channels):
     """Bulunan her kanal için 'atom' klasörü içinde ayrı bir .m3u8 dosyası oluşturur/günceller"""
     os.makedirs(INDIVIDUAL_DIR, exist_ok=True)
@@ -118,18 +109,12 @@ def save_individual_m3u8_files(working_channels):
         file_path = os.path.join(INDIVIDUAL_DIR, f"{safe_id}.m3u8")
 
         old_content = None
-        group_title = "Spor"
         if os.path.exists(file_path):
             with open(file_path, "r", encoding="utf-8", errors="ignore") as f:
                 old_content = f.read()
-            for old_line in old_content.splitlines():
-                if old_line.strip().startswith("#EXTINF"):
-                    group_title = _extract_group_from_extinf(old_line, default_group="Spor")
-                    break
 
         new_content = (
             "#EXTM3U\n"
-            f'#EXTINF:-1 tvg-id="{ch["id"]}" tvg-name="{ch["name"]}" group-title="{group_title}",{ch["name"]}\n'
             "#EXT-X-VERSION:3\n"
             "#EXT-X-STREAM-INF:BANDWIDTH=8000000\n"
             f"{url}\n"
