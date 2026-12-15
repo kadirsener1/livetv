@@ -32,7 +32,7 @@ jobs:
 
       - name: Yayinlari Bul ve M3U8 Dosyalarini Olustur
         run: |
-          python scraper.py
+          python vavoo.py
 
       - name: Degisiklikleri Depoya Isle (Commit & Push)
         run: |
