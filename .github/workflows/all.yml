@@ -1,89 +1,114 @@
 name: Tüm Linkleri Guncelle
 
 on:
-  workflow_dispatch: # Sadece dışarıdan gelen (Cloudflare / Manuel) tetiklemeleri kabul eder
+  workflow_dispatch: # Sadece dışarıdan gelen (Cloudflare / Manuel) tetiklemeler
+
+permissions:
+  contents: write
+
+# atom.yml ile aynı grup: iki workflow aynı anda çalışıp push çakışması yapamaz
+concurrency:
+  group: link-update
+  cancel-in-progress: false
 
 jobs:
   run-scrapers:
     runs-on: ubuntu-latest
-
     steps:
-      # 1. Depoyu çek
       - name: Checkout repository
         uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
 
-      # 2. Python ortamını kur
       - name: Set up Python 3.10
         uses: actions/setup-python@v5
         with:
           python-version: '3.10'
           cache: 'pip'
 
-      # 3. Bağımlılıkları yükle
       - name: Install dependencies
         run: |
           python -m pip install --upgrade pip
           if [ -f requirements.txt ]; then pip install -r requirements.txt; fi
 
-      # 4. Tarayıcıyı kur
       - name: Install Playwright Browsers
-        run: |
-          playwright install --with-deps chromium
+        run: playwright install --with-deps chromium
 
-      # 5. Git kimlik bilgilerini ayarla
       - name: Configure Git
         run: |
           git config --global user.email "github-actions[bot]@users.noreply.github.com"
           git config --global user.name "github-actions[bot]"
 
-      # --- 1. TV247TR İŞLEMİ ---
-      - name: Run tv247tr Scraper & Save
+      # --- 1. TV247TR ---
+      - name: Run tv247tr
         continue-on-error: true
-        run: |
-          python tv247tr.py
-          git add -A
-          if ! git diff --cached --quiet; then
-            git commit -m "tv247tr linkleri güncellendi [skip ci]"
-            git push
-          else
-            echo "tv247tr için değişiklik yok."
-          fi
+        run: python tv247tr.py
 
-               # --- 2. Avva İŞLEMİ ---
-      - name: Run avva Scraper & Save
+      # --- 2. Avva ---
+      - name: Run avva
         continue-on-error: true
-        run: |
-          python macizle.py
-          git add -A
-          if ! git diff --cached --quiet; then
-            git commit -m "avva linkleri güncellendi [skip ci]"
-            git push
-          else
-            echo "avva için değişiklik yok."
-          fi
+        run: python macizle.py
 
-      # --- 3. ATOM İŞLEMİ ---
-      - name: Run atom Scraper & Save
-        continue-on-error: true
+      # --- 3. ATOM ---
+      # Not: atom.py hata verirse VE hiçbir çıktı üretmezse adım 'warning' ile
+      # kırmızıya döner; üretim yaptıysa workflow devam eder.
+      - name: Run atom
         run: |
           python atom.py
+      # continue-on-error YOK: atom.py çökerse artık sessizce yutulmaz.
+
+      # --- 4. MAHSUN ---
+      - name: Run mahsun
+        continue-on-error: true
+        run: python mahsun.py
+
+      # --- TEŞHİS (push'tan önce) ---
+      - name: Teşhis - git durumu
+        if: always()
+        run: |
+          echo "=== git status (kısa) ==="
+          git status --short | head -60
+          echo "=== .gitignore içinde m3u8/atom kuralı var mı? ==="
+          git check-ignore -v atom/ 2>/dev/null || echo "atom/ ignore edilmiyor"
+          git check-ignore -v atom/*.m3u8 2>/dev/null | head -5 || echo "atom/*.m3u8 ignore edilmiyor"
+          ls atom/*.m3u8 2>/dev/null | head -20 || echo "atom/ klasörü boş veya yok: $?"
+          echo "=== atom/ dosyaları git tarafından takip ediliyor mu? ==="
+          git ls-files atom/ | head -20 || true
+          echo "=== son 15 dk içinde yazılan .m3u8 dosyaları ==="
+          find . -name '*.m3u8' -mmin -15 2>/dev/null | head -30 || true
+
+      # --- TEK COMMIT + RETRY'Lİ PUSH ---
+      - name: Commit & Push
+        if: always()
+        run: |
+          # -f: .gitignore'da '*.m3u8' veya 'atom/' kuralı olsa bile
+          # atom/*.m3u8 dosyaları zorla eklenir (sessiz atlama sorununun çözümü)
           git add -A
-          if ! git diff --cached --quiet; then
-            git commit -m "atom linkleri güncellendi [skip ci]"
-            git push
-          else
-            echo "atom için değişiklik yok."
+          git add -f atom/ 2>/dev/null || true
+
+          if git diff --cached --quiet; then
+            echo "Değişiklik yok, push yapılmadı."
+            exit 0
           fi
 
-      # --- 4. MAHSUN İŞLEMİ ---
-      - name: Run mahsun Scraper & Save
-        continue-on-error: true
-        run: |
-          python mahsun.py
-          git add -A
-          if ! git diff --cached --quiet; then
-            git commit -m "mahsun linkleri güncellendi [skip ci]"
-            git push
-          else
-            echo "mahsun için değişiklik yok."
+          echo "--- commit edilecek dosyalar ---"
+          git diff --cached --name-only | head -80
+
+          git commit -m "Tüm linkler güncellendi [skip ci]"
+
+          pushed=0
+          for i in 1 2 3; do
+            if git pull --rebase --autostash origin "${GITHUB_REF_NAME}" && git push origin "${GITHUB_REF_NAME}"; then
+              pushed=1
+              echo "Push başarılı."
+              break
+            fi
+            git rebase --abort 2>/dev/null || true
+            echo "Push denemesi $i başarısız, 5 sn sonra tekrar..."
+            sleep 5
+          done
+
+          if [ "$pushed" != "1" ]; then
+            echo "::error::Push 3 denemede başarısız oldu."
+            exit 1
           fi
