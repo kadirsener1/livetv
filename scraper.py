@@ -57,5 +57,5 @@ def yayin_yakala_ve_kaydet(hedef_url, cikis_dosyasi="playlist.m3u", bekleme_sure
 
 
 if __name__ == "__main__":
-    HEDEF = "https://cdnapp.viphunter.top/watch.php?62"
+    HEDEF = "https://izlego.minikirppis-com.workers.dev/ID=35832308581a7336e4ddeb"
     yayin_yakala_ve_kaydet(HEDEF, cikis_dosyasi="playlist.m3u")
