@@ -1,5 +1,4 @@
 #EXTM3U
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://gmatv61.live/
-#EXTVLCOPT:http-origin=https://gmatv61.live
-https://janmirodenvatuse10.cfd/euro1/mono.m3u8?kid=cust_8f2a&host=gmatv61.live&expires=1797339874&sign=f33e38597c9e0257b6e8a32479f2f5de1d931de76cc3f494b903572b64fab81b
+#EXT-X-VERSION:3
+#EXT-X-STREAM-INF:BANDWIDTH=8000000
+https://janmirodenvatuse10.cfd/705/mono.m3u8?kid=cust_8f2a&host=gmatv61.live&expires=1797345070&sign=685653d2228e7992171c2b918778e2fd5136e419975c3f0dc286a4f4c9c6b032
