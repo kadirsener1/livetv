@@ -5,12 +5,14 @@ AtomSporTV Playwright M3U8 Güncelleyici (sadece atom/ klasörü)
 Özellikler:
 1. Dosya yolları script'in bulunduğu klasöre göre çözülür (cwd'den bağımsız):
      INDIVIDUAL_DIR -> <script_dir>/atom
-2. Ana M3U dosyasına (tv247tr.m3u) hiçbir şekilde yazma veya güncelleme yapılmaz.
+2. Ana M3U dosyasına hiçbir şekilde yazma veya güncelleme yapılmaz.
 3. Playwright hataları log'a yazılır.
 4. Her kanal için atom/<id>.m3u8 dosyasının durumu log'lanır:
      '+' oluşturuldu / '~' güncellendi / '=' değişmedi (link aynı).
 5. Mevcut .m3u8 dosyasında group-title varsa korunur, yoksa 'Spor' yazılır.
-6. Run sonunda atom/ klasörünün içeriği doğrulanıp listelenir ve özet basılır.
+6. Her .m3u8 dosyasında stream linkinden hemen önce #EXT-X-VERSION:3 ve
+     #EXT-X-STREAM-INF:BANDWIDTH=8000000 satırları eklenir.
+7. Run sonunda atom/ klasörünün içeriği doğrulanıp listelenir ve özet basılır.
 """
 
 import os
@@ -128,6 +130,8 @@ def save_individual_m3u8_files(working_channels):
         new_content = (
             "#EXTM3U\n"
             f'#EXTINF:-1 tvg-id="{ch["id"]}" tvg-name="{ch["name"]}" group-title="{group_title}",{ch["name"]}\n'
+            "#EXT-X-VERSION:3\n"
+            "#EXT-X-STREAM-INF:BANDWIDTH=8000000\n"
             f"{url}\n"
         )
 
