@@ -9,19 +9,39 @@ def dosya_adi_temizle(ad):
     return temiz or "yayin"
 
 
-def yayin_yakala_ve_kaydet(hedefler, cikti_klasoru="vavoo", bekleme_suresi=15):
+def yayin_yakala_ve_kaydet(
+    hedefler,
+    cikti_klasoru="vavoo",
+    maks_bekleme_suresi=12,
+    bulundugunda_erken_cik=True,
+    ek_bekleme_suresi=0.8,
+):
     os.makedirs(cikti_klasoru, exist_ok=True)
+    engellenecek_kaynaklar = {"image", "media", "font", "stylesheet"}
 
     with sync_playwright() as p:
         browser = p.chromium.launch(
             headless=True,
-            args=["--no-sandbox", "--disable-setuid-sandbox"]
+            args=[
+                "--no-sandbox",
+                "--disable-setuid-sandbox",
+                "--disable-dev-shm-usage",
+                "--disable-gpu",
+            ],
         )
 
         context = browser.new_context(
             user_agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            viewport={"width": 1280, "height": 720}
+            viewport={"width": 1280, "height": 720},
         )
+
+        def rota_filtrele(route):
+            if route.request.resource_type in engellenecek_kaynaklar:
+                route.abort()
+            else:
+                route.continue_()
+
+        context.route("**/*", rota_filtrele)
 
         for idx, kayit in enumerate(hedefler, 1):
             yayin_adi = kayit.get("ad") or f"Yayin {idx}"
@@ -40,13 +60,21 @@ def yayin_yakala_ve_kaydet(hedefler, cikti_klasoru="vavoo", bekleme_suresi=15):
                         print(f"[+] ({yayin_adi}) Akış Tespit Edildi: {url}")
 
             page = context.new_page()
+            page.set_default_timeout(15000)
             page.on("response", response_dinle)
 
+            baslangic = time.time()
             try:
                 print(f"[*] ({idx}/{len(hedefler)}) '{yayin_adi}' için bağlanılıyor: {hedef_url}")
-                page.goto(hedef_url, timeout=30000, wait_until="domcontentloaded")
-                print(f"[*] Ağ trafiği dinleniyor ({bekleme_suresi} saniye)...")
-                time.sleep(bekleme_suresi)
+                page.goto(hedef_url, timeout=20000, wait_until="domcontentloaded")
+                print(f"[*] Ağ trafiği dinleniyor (en fazla {maks_bekleme_suresi} saniye)...")
+
+                while (time.time() - baslangic) < maks_bekleme_suresi:
+                    if bulundugunda_erken_cik and bulunan_yayinlar:
+                        if ek_bekleme_suresi > 0:
+                            page.wait_for_timeout(int(ek_bekleme_suresi * 1000))
+                        break
+                    page.wait_for_timeout(250)
             except Exception as e:
                 print(f"[!] '{yayin_adi}' sırasında hata oluştu: {e}")
             finally:
@@ -64,7 +92,7 @@ def yayin_yakala_ve_kaydet(hedefler, cikti_klasoru="vavoo", bekleme_suresi=15):
                         f.write(f'#EXTINF:-1 tvg-id="{temiz_ad}" group-title="Vavoo", {yayin_adi}\n')
                         f.write(f"{link}\n")
 
-                    print(f"[✓] Kaydedildi: {dosya_yolu}")
+                    print(f"[✓] Kaydedildi ({time.time() - baslangic:.1f}s): {dosya_yolu}")
             else:
                 print(f"[-] '{yayin_adi}' için akış bağlantısı bulunamadı, dosya oluşturulmadı.")
 
@@ -86,4 +114,10 @@ if __name__ == "__main__":
             "url": "https://izlego.minikirppis-com.workers.dev/ID=ORNEK_ID_3"
         }
     ]
-    yayin_yakala_ve_kaydet(HEDEFLER, cikti_klasoru="vavoo")
+    yayin_yakala_ve_kaydet(
+        HEDEFLER,
+        cikti_klasoru="vavoo",
+        maks_bekleme_suresi=12,
+        bulundugunda_erken_cik=True,
+        ek_bekleme_suresi=0.8,
+    )
