@@ -1,7 +1,7 @@
 from pathlib import Path
 import requests
 
-API_URL = "https://macizle1.com/api/channels"
+API_URL = "https://ronaldo.magnitude.workers.dev/?url=https://macizle1.com/api/channels"
 OUTPUT_FILE = Path("tv247tr.m3u")
 
 HEADERS = {
