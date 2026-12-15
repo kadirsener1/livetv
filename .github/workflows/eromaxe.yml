@@ -1,4 +1,4 @@
-name: eromax Update IPTV Playlist
+name: eromax Update test IPTV Playlist
 
 on:
   workflow_dispatch: # Manuel olarak da tetiklenebilir
