@@ -18,6 +18,10 @@ https://edge447222111.apexsworker.com/ch/MToxNzk3MzU0MTIz.61f6da777fca44e3/live.
 
 #EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/11/10/H33d28.png" group-title="Spor",Maç Yayını 1-Madi
 https://madlricasxe21.cfd/hls/1.m3u8
+#EXTINF:-1 tvg-name="Bein Sports 1 TR" tvg-logo="https://resmim.net/cdn/2026/11/10/H33d28.png" group-title="Spor", Bein Sports 1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://elif.eromaxe.com
+https://elif.eromaxe.com/tflix/secure/1fe3963df09fe466a91c523a706d9f86eb867b767cc1d12750d7adeb5fc241a3/1797341937/bein1tr.m3u8
 #EXTINF:-1 tvg-name="Bein Sports 1 TR" tvg-logo="https://resmim.net/cdn/2026/11/10/H33d28.png" group-title="Spor", Bein Sports 11
 https://elif.eromaxe.com/tflix/secure/1fe3963df09fe466a91c523a706d9f86eb867b767cc1d12750d7adeb5fc241a3/1797341937/bein1tr.m3u8
 #EXTINF:-1 tvg-name="Bein Sports 1 TR" tvg-logo="https://resmim.net/cdn/2026/11/10/H33d28.png" group-title="Spor", Bein Sports atv
