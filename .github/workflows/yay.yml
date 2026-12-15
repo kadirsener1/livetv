@@ -1,4 +1,4 @@
-name: Yayin M3U Guncelleyici
+name: Vavoo M3U8 Guncelleyici
 
 on:
   schedule:
@@ -30,7 +30,7 @@ jobs:
           pip install -r requirements.txt
           playwright install chromium --with-deps
 
-      - name: Yayini Bul ve M3U Olustur
+      - name: Yayinlari Bul ve M3U8 Dosyalarini Olustur
         run: |
           python scraper.py
 
@@ -38,12 +38,12 @@ jobs:
         run: |
           git config --global user.name "github-actions[bot]"
           git config --global user.email "github-actions[bot]@users.noreply.github.com"
-          
-          # Yalnızca playlist.m3u dosyasında değişiklik varsa commit at
-          git add playlist.m3u
+
+          # vavoo klasörü altındaki tüm değişiklikleri sahneye al
+          git add vavoo/
           if git diff --staged --quiet; then
-            echo "Herhangi bir değişiklik yok."
+            echo "vavoo/ klasorunde herhangi bir degisiklik yok."
           else
-            git commit -m "Otomatik Guncelleme: playlist.m3u [skip ci]"
+            git commit -m "Otomatik Guncelleme: vavoo M3U8 dosyalari [skip ci]"
             git push
           fi
