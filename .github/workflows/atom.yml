@@ -1,12 +1,19 @@
 name: Atom M3U Güncelleyici
 
 on:
-  workflow_dispatch: # Sadece dışarıdan gelen (Cloudflare / Manuel) tetiklemeleri kabul eder
+  workflow_dispatch: # Sadece dışarıdan gelen (Cloudflare / Manuel) tetiklemeler
+
+permissions:
+  contents: write
+
+# "Tüm Linkleri Guncelle" ile aynı grup → aynı anda çalışmazlar, push çakışması olmaz
+concurrency:
+  group: link-update
+  cancel-in-progress: false
 
 jobs:
   update-m3u:
     runs-on: ubuntu-latest
-
     steps:
       - name: Repo Checkout
         uses: actions/checkout@v4
@@ -27,19 +34,52 @@ jobs:
       - name: Scripti Çalıştır (atom.py)
         run: python atom.py
 
+      - name: Teşhis - git durumu
+        if: always()
+        run: |
+          echo "=== git status (kısa) ==="
+          git status --short | head -60
+          echo "=== .gitignore içinde m3u8/atom kuralı var mı? ==="
+          git check-ignore -v atom/ 2>/dev/null || echo "atom/ ignore edilmiyor"
+          git check-ignore -v atom/*.m3u8 2>/dev/null | head -5 || echo "atom/*.m3u8 ignore edilmiyor"
+          echo "=== atom/ dosyaları git tarafından takip ediliyor mu? ==="
+          git ls-files atom/ | head -20 || true
+          echo "=== son 15 dk içinde yazılan .m3u8 dosyaları ==="
+          find . -name '*.m3u8' -mmin -15 2>/dev/null | head -30 || true
+
       - name: Değişiklikleri Kaydet ve Pushla
         run: |
           git config --global user.name "github-actions[bot]"
           git config --global user.email "github-actions[bot]@users.noreply.github.com"
 
-          # Ana M3U dosyasını ve kanal bazlı m3u8 dosyalarını içeren atom klasörünü ekle
-          git add tv247tr.m3u atom/
+          # Ana M3U + atom/ klasöründeki tüm m3u8'ler.
+          # -f: .gitignore'da '*.m3u8' / 'atom/' kuralı olsa bile zorla ekler.
+          git add tv247tr.m3u
+          git add -f atom/ 2>/dev/null || git add -A atom/ 2>/dev/null || true
 
-          # Eğer linklerde değişiklik varsa commit atar, yoksa adımı pas geçer
           if git diff --staged --quiet; then
             echo "Değişiklik yok, push işlemi yapılmayacak."
-          else
-            git commit -m "Auto-update tv247tr.m3u and atom/*.m3u8 [skip ci]"
-            git pull --rebase origin main
-            git push origin main
+            exit 0
+          fi
+
+          echo "--- commit edilecek dosyalar ---"
+          git diff --staged --name-only | head -80
+
+          git commit -m "Auto-update tv247tr.m3u and atom/*.m3u8 [skip ci]"
+
+          pushed=0
+          for i in 1 2 3; do
+            if git pull --rebase --autostash origin "${GITHUB_REF_NAME}" && git push origin "${GITHUB_REF_NAME}"; then
+              pushed=1
+              echo "Push başarılı."
+              break
+            fi
+            git rebase --abort 2>/dev/null || true
+            echo "Push denemesi $i başarısız, 5 sn sonra tekrar..."
+            sleep 5
+          done
+
+          if [ "$pushed" != "1" ]; then
+            echo "::error::Push 3 denemede başarısız oldu."
+            exit 1
           fi
