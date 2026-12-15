@@ -16,7 +16,7 @@ https://edge447222111.apexsworker.com/ch/MToxNzk3MzU4MDIy.f273546e2ec70960/live.
 
 
 #EXTINF:-1 tvg-id="bein-sports-1" tvg-name="BEIN SPORTS 1-A" group-title="Spor",BEIN SPORTS 1-A
-https://ds.s4r1tss9e06500.help//beyin1/tracks-v1a1/mono.m3u8
+https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/atom/bein-sports-1.m3u8
 #EXTINF:-1 tvg-name="beIN Sports 1" tvg-logo="https://resmim.net/cdn/2026/11/10/H33d28.png" group-title="Spor", BEIN SPORTS 1-50 fps-V
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 https://vavoo.alwaysdata.net/resolver.php?url=https://vavoo.to/vavoo-iptv/play/13524210538e192d878d20
@@ -290,7 +290,7 @@ https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/aspor/aspor.m3u8
 https://edge447222111.apexsworker.com/ch/MzI6MTc5NzM1ODAyMg.0766820cfce8cde0/live.jpg
 
 #EXTINF:-1 tvg-id="a-spor" tvg-name="A SPOR-A" group-title="TR Spor",A SPOR-A
-https://ds.s4r1tss9e06500.help//aspor/tracks-v1a1/mono.m3u8
+https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/atom/a-spor.m3u8
 #EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/10/28/Hwtzw6.png" group-title="TR Spor", A SPOR-MB
 https://ugursportsyayin1.xyz/m/AUd_Ozq4PAP2MkfGZ0GJ9YgZ7E07-ArQTeVBF5coMDGoZOz2naA7fYx5qQ
 
