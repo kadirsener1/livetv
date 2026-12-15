@@ -42,7 +42,7 @@ jobs:
       # --- 1. TV247TR ---
       - name: Run tv247tr
         continue-on-error: true
-        run: python tv247tr.py
+        run: python tvnow.py
 
       # --- 2. Avva ---
       - name: Run avva
