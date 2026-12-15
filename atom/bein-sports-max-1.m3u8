@@ -1,3 +1,5 @@
 #EXTM3U
 #EXTINF:-1 tvg-id="bein-sports-max-1" tvg-name="BEIN SPORTS MAX 1-A" group-title="Spor",BEIN SPORTS MAX 1-A
+#EXT-X-VERSION:3
+#EXT-X-STREAM-INF:BANDWIDTH=8000000
 https://ds.s4r1tss9e06500.help//bm1/tracks-v1a1/mono.m3u8
