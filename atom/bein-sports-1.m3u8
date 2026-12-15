@@ -1,3 +1,4 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="bein-sports-1" tvg-name="BEIN SPORTS 1-A" group-title="Spor",BEIN SPORTS 1-A
+#EXT-X-VERSION:3
+#EXT-X-STREAM-INF:BANDWIDTH=8000000
 https://ds.s4r1tss9e06500.help//beyin1/tracks-v1a1/mono.m3u8
