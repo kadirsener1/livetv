@@ -12,7 +12,7 @@ def dosya_adi_temizle(ad):
 def yayin_yakala_ve_kaydet(
     hedefler,
     cikti_klasoru="vavoo",
-    maks_bekleme_suresi=8,
+    maks_bekleme_suresi=12,
     bulundugunda_erken_cik=True,
     ek_bekleme_suresi=0.8,
 ):
@@ -89,7 +89,8 @@ def yayin_yakala_ve_kaydet(
 
                     with open(dosya_yolu, "w", encoding="utf-8") as f:
                         f.write("#EXTM3U\n")
-                        f.write(f'#EXTINF:-1 tvg-id="{temiz_ad}" group-title="Vavoo", {yayin_adi}\n')
+                        f.write("#EXT-X-VERSION:3\n")
+                        f.write("#EXT-X-STREAM-INF:BANDWIDTH=8000000\n")
                         f.write(f"{link}\n")
 
                     print(f"[✓] Kaydedildi ({time.time() - baslangic:.1f}s): {dosya_yolu}")
