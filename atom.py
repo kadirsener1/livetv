@@ -1,17 +1,16 @@
 # -*- coding: utf-8 -*-
 """
-AtomSporTV Playwright M3U Güncelleyici (düzeltilmiş sürüm)
+AtomSporTV Playwright M3U8 Güncelleyici (sadece atom/ klasörü)
 
-Orijinal koda göre değişiklikler:
-1. Dosya yolları artık script'in bulunduğu klasöre göre çözülüyor (cwd'den bağımsız).
-     OUTPUT_FILE -> <script_dir>/tv247tr.m3u , INDIVIDUAL_DIR -> <script_dir>/atom
-2. Playwright hataları artık 'except: pass' ile yutulmuyor; log'a yazılıyor.
-3. Her kanal için atom/<id>.m3u8 dosyasının durumu log'lanıyor:
+Özellikler:
+1. Dosya yolları script'in bulunduğu klasöre göre çözülür (cwd'den bağımsız):
+     INDIVIDUAL_DIR -> <script_dir>/atom
+2. Ana M3U dosyasına (tv247tr.m3u) hiçbir şekilde yazma veya güncelleme yapılmaz.
+3. Playwright hataları log'a yazılır.
+4. Her kanal için atom/<id>.m3u8 dosyasının durumu log'lanır:
      '+' oluşturuldu / '~' güncellendi / '=' değişmedi (link aynı).
-4. Run sonunda atom/ klasörünün içeriği doğrulanıp listeleniyor.
-5. Özet: kaç kanal bulundu, kaçı bulunamadı.
-6. Mevcut M3U ve tekil .m3u8 dosyalarındaki group-title değerleri korunuyor;
-     yalnızca kanal adına göre link güncelleniyor.
+5. Mevcut .m3u8 dosyasında group-title varsa korunur, yoksa 'Spor' yazılır.
+6. Run sonunda atom/ klasörünün içeriği doğrulanıp listelenir ve özet basılır.
 """
 
 import os
@@ -20,7 +19,6 @@ import time
 from playwright.sync_api import sync_playwright
 
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
-OUTPUT_FILE = os.path.join(BASE_DIR, "tv247tr.m3u")
 INDIVIDUAL_DIR = os.path.join(BASE_DIR, "atom")
 
 GREEN = "\033[92m"
@@ -72,7 +70,6 @@ def get_channel_m3u8_with_browser(channel_id):
                     captured_url = match.group(1).replace('\\', '')
 
         except Exception as e:
-            # Eskiden bu hata sessizce yutuluyordu; artık log'da görünür
             log(f"{YELLOW}[!] {channel_id}: tarayıcı hatası: {type(e).__name__}: {e}{RESET}")
         finally:
             browser.close()
@@ -153,87 +150,10 @@ def save_individual_m3u8_files(working_channels):
     return saved, changed, same
 
 
-def update_m3u(working_channels):
-    """Mevcut M3U dosyasını ve kanal gruplarını bozmadan SADECE eşleşen kanal linklerini günceller"""
-    log(f"\nM3U dosyası taranıyor ve güncelleniyor: {OUTPUT_FILE}...")
-
-    new_channels_dict = {
-        ch["name"].strip().lower(): {
-            "id": ch["id"],
-            "name": ch["name"],
-            "url": ch["url"].strip(),
-            "group": "Spor"
-        }
-        for ch in working_channels if "url" in ch
-    }
-
-    if not os.path.exists(OUTPUT_FILE):
-        with open(OUTPUT_FILE, "w", encoding="utf-8") as f:
-            f.write("#EXTM3U\n")
-            for ch in working_channels:
-                f.write(f'#EXTINF:-1 tvg-id="{ch["id"]}" tvg-name="{ch["name"]}" group-title="Spor",{ch["name"]}\n')
-                f.write(f'{ch["url"]}\n\n')
-        log(f"{GREEN}[✓] Yeni M3U dosyası oluşturuldu.{RESET}")
-        return
-
-    with open(OUTPUT_FILE, "r", encoding="utf-8", errors="ignore") as f:
-        lines = f.readlines()
-
-    updated_lines = []
-    updated_count = 0
-    processed_channels = set()
-
-    i = 0
-    while i < len(lines):
-        line = lines[i]
-        stripped = line.strip()
-
-        if stripped.startswith("#EXTINF"):
-            if "," in stripped:
-                channel_name = stripped.rsplit(",", 1)[1].strip().lower()
-                if channel_name in new_channels_dict:
-                    ch_info = new_channels_dict[channel_name]
-                    processed_channels.add(channel_name)
-
-                    # Mevcut #EXTINF satırını (ve içindeki group-title'ı) aynen koru
-                    updated_lines.append(line if line.endswith("\n") else line + "\n")
-                    i += 1
-
-                    # Bir sonraki satırdaki stream URL'sini güncelle
-                    if i < len(lines):
-                        updated_lines.append(ch_info["url"] + "\n")
-                        updated_count += 1
-                    else:
-                        updated_lines.append(ch_info["url"] + "\n")
-                        updated_count += 1
-                    i += 1
-                    continue
-
-            updated_lines.append(line)
-            i += 1
-        else:
-            updated_lines.append(line)
-            i += 1
-
-    added_new_count = 0
-    for ch_name_lower, ch_data in new_channels_dict.items():
-        if ch_name_lower not in processed_channels:
-            updated_lines.append(f'\n#EXTINF:-1 tvg-id="{ch_data["id"]}" tvg-name="{ch_data["name"]}" group-title="{ch_data["group"]}",{ch_data["name"]}\n')
-            updated_lines.append(ch_data["url"] + "\n")
-            added_new_count += 1
-
-    with open(OUTPUT_FILE, "w", encoding="utf-8") as f:
-        f.writelines(updated_lines)
-
-    log(f"{GREEN}[✓] M3U güncellendi! {updated_count} kanalın linki yenilendi, "
-        f"{added_new_count} yeni kanal eklendi. Gruplar ve diğer kanallar korundu.{RESET}")
-
-
 def main():
-    log(f"{GREEN}AtomSporTV Playwright M3U Güncelleyici{RESET}")
+    log(f"{GREEN}AtomSporTV Playwright M3U8 Güncelleyici (Sadece atom/){RESET}")
     log("=" * 60)
     log(f"[i] Çalışma klasörü : {BASE_DIR}")
-    log(f"[i] Ana M3U        : {OUTPUT_FILE}")
     log(f"[i] Kanal klasörü  : {INDIVIDUAL_DIR}")
 
     channels = get_all_channels()
@@ -251,12 +171,11 @@ def main():
         time.sleep(0.3)
 
     if not working_channels:
-        log(f"\n{RED}❌ Hiçbir kanal linki yakalanamadı. M3U dosyasına dokunulmadı.{RESET}")
+        log(f"\n{RED}❌ Hiçbir kanal linki yakalanamadı. 'atom/' dosyalarına dokunulmadı.{RESET}")
         return
 
     log("")
     save_individual_m3u8_files(working_channels)
-    update_m3u(working_channels)
 
     # --- Doğrulama: atom/ klasöründe gerçekten ne var? ---
     try:
