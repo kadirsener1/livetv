@@ -2161,7 +2161,8 @@ https://sportsbite.org/247/arenasport1premiumrs
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/bein-sports-us.png" group-title="World Sport", Bein Sports usa
 https://sportsbite.org/247/beinsportsus
 
-#EXTINF:-1 tvg-name="Bein Sports 2 TR" tvg-logo="https://tflix-document-channels.cloudvix001.workers.dev/logos/bein-sports-2-4k.png" group-title="Spor-BS",Bein Sports 2 TR
+#EXTINF:-1 tvg-name="Bein Sports 2 TR" tvg-logo="https://tflix-document-channels.cloudvix001.workers.dev/logos/bein-sports-2-4k.png" group-title="Spor-BS",Bein Sports 2 TR1
+#EXTVLCOPT:http-referrer=https://elif.eromaxe.com/bein2tr
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:network-caching=5000
 #EXTVLCOPT:live-caching=5000
