@@ -1,99 +1,89 @@
 from pathlib import Path
+import re
 import requests
 
 API_URL = "https://ronaldo.magnitude.workers.dev/?url=https://macizle1.com/api/channels"
-OUTPUT_FILE = Path("tv247tr.m3u")
+OUTPUT_DIR = Path("maciz")
 
-HEADERS = {
-"User-Agent": "Mozilla/5.0",
-"Accept": "application/json, text/plain, */*",
+FETCH_HEADERS = {
+    "User-Agent": "Mozilla/5.0",
+    "Accept": "application/json, text/plain, */*",
 }
 
-VLC_OPTS = [
-"#EXTVLCOPT:http-referrer=https://macizle1.com/",
-"#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36",
-]
+STREAM_HEADERS = {
+    "Referer": "https://macizle1.com/",
+    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36",
+}
+
+
+def sanitize_filename(name: str) -> str:
+    cleaned = re.sub(r'[\\/:*?"<>|]+', "_", name).strip(" .")
+    return cleaned or "kanal"
+
+
+def resolve_stream_url(master_url: str) -> str:
+    try:
+        resp = requests.get(master_url, headers=STREAM_HEADERS, timeout=10)
+        resp.raise_for_status()
+        for line in resp.text.splitlines():
+            line = line.strip()
+            if line and not line.startswith("#"):
+                return line
+    except requests.RequestException:
+        pass
+    return master_url
 
 
 def fetch_channel_links() -> dict[str, str]:
-response = requests.get(API_URL, headers=HEADERS, timeout=15)
-response.raise_for_status()
+    response = requests.get(API_URL, headers=FETCH_HEADERS, timeout=15)
+    response.raise_for_status()
 
-data = response.json()
-channels = data.get("channels", [])
+    data = response.json()
+    channels = data.get("channels", [])
 
-updates: dict[str, str] = {}
-for ch in channels:
-raw_name = (ch.get("name") or "").strip()
-m3u8_url = (ch.get("m3u8_url") or "").strip()
+    links: dict[str, str] = {}
+    for ch in channels:
+        raw_name = (ch.get("name") or "").strip()
+        m3u8_url = (ch.get("m3u8_url") or "").strip()
 
-if not raw_name or not m3u8_url:
-continue
+        if not raw_name or not m3u8_url:
+            continue
 
-target_name = raw_name if raw_name.endswith("-Mİ") else f"{raw_name}-Mİ"
-updates[target_name] = m3u8_url
+        links[raw_name] = resolve_stream_url(m3u8_url)
 
-return updates
-
-
-def extract_extinf_channel_name(extinf_line: str) -> str:
-if "," not in extinf_line:
-return ""
-return extinf_line.split(",", 1)[1].strip()
+    return links
 
 
-def update_m3u(file_path: Path, updates: dict[str, str]) -> int:
-if not file_path.exists():
-raise FileNotFoundError(f"{file_path} bulunamadı.")
+def write_m3u8_files(output_dir: Path, links: dict[str, str]) -> int:
+    output_dir.mkdir(parents=True, exist_ok=True)
+    used_names: dict[str, int] = {}
+    written_count = 0
 
-raw_text = file_path.read_text(encoding="utf-8")
-lines = raw_text.splitlines()
-new_lines: list[str] = []
-updated_count = 0
+    for channel_name, stream_url in links.items():
+        base_name = sanitize_filename(channel_name)
+        count = used_names.get(base_name, 0) + 1
+        used_names[base_name] = count
 
-i = 0
-while i < len(lines):
-line = lines[i]
+        file_stem = base_name if count == 1 else f"{base_name}_{count}"
+        target_file = output_dir / f"{file_stem}.m3u8"
 
-if line.startswith("#EXTINF:"):
-channel_name = extract_extinf_channel_name(line)
-new_lines.append(line)
+        content = (
+            "#EXTM3U\n"
+            "#EXT-X-VERSION:3\n"
+            '#EXT-X-STREAM-INF:BANDWIDTH=2254921,FRAME-RATE=50,RESOLUTION=1280x720,CODECS="avc1.640020,mp4a.40.2"\n'
+            f"{stream_url}\n"
+        )
+        target_file.write_text(content, encoding="utf-8")
+        written_count += 1
 
-j = i + 1
-existing_opts: list[str] = []
-while j < len(lines) and lines[j].startswith("#EXTVLCOPT:"):
-existing_opts.append(lines[j])
-j += 1
-
-old_url = lines[j].strip() if j < len(lines) else ""
-
-if channel_name in updates:
-new_url = updates[channel_name]
-new_lines.extend(VLC_OPTS)
-new_lines.append(new_url)
-if old_url != new_url or existing_opts != VLC_OPTS:
-updated_count += 1
-else:
-new_lines.extend(existing_opts)
-if j < len(lines):
-new_lines.append(lines[j])
-
-i = j + 1 if j < len(lines) else j
-continue
-
-new_lines.append(line)
-i += 1
-
-trailing_newline = "\n" if raw_text.endswith("\n") else ""
-file_path.write_text("\n".join(new_lines) + trailing_newline, encoding="utf-8")
-return updated_count
+    return written_count
 
 
 def main() -> None:
-updates = fetch_channel_links()
-updated_count = update_m3u(OUTPUT_FILE, updates)
-print(f"{OUTPUT_FILE} işlendi. Güncellenen kanal sayısı: {updated_count}")
+    links = fetch_channel_links()
+    written_count = write_m3u8_files(OUTPUT_DIR, links)
+    print(f"{OUTPUT_DIR} klasörüne {written_count} adet .m3u8 dosyası yazıldı.")
 
 
 if __name__ == "__main__":
-main()
+    main()
