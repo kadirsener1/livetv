@@ -1,11 +1,7 @@
 name: Vavoo M3U8 Guncelleyici
 
 on:
-  schedule:
-    # Her gün saat 06:00 UTC'de otomatik çalışır (CRON)
-    - cron: '0 6 * * *'
-  # GitHub panelinden "Run workflow" butonu ile manuel çalıştırma imkanı sağlar
-  workflow_dispatch:
+  workflow_dispatch: # Sadece dışarıdan gelen (Cloudflare / Manuel) tetiklemeler
 
 permissions:
   contents: write
