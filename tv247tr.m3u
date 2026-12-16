@@ -155,7 +155,7 @@ https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/vavoo/sspor
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/maciz/S%20SPORT%20PLUS.m3u8
 
-#EXTINF:-1 tvg-logo="https://cdn4472.apexsworker.com/logo/14.jpg" group-title="S Sport",S SPORT 2-Mİok
+#EXTINF:-1 tvg-logo="https://cdn4472.apexsworker.com/logo/14.jpg" group-title="S Sport",S SPORT 2-Mİ
 #EXTVLCOPT:http-referrer=https://macizle1.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/maciz/S%20SPORT%202.m3u8
@@ -259,10 +259,10 @@ https://mirti68.alwaysdata.net/youtube/youtube.php?ID=i7UpPgxfZZ8
 https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/beinsportshaber.m3u8
 #EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/10/28/Hwtzw6.png" group-title="TR Spor", A SPOR
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/aspor/aspor.m3u8
-#EXTINF:-1 tvg-logo="https://cdn4472.apexsworker.com/logo/32.jpg" group-title="TR Spor",A SPOR-Mİ
+#EXTINF:-1 tvg-logo="https://cdn4472.apexsworker.com/logo/32.jpg" group-title="TR Spor",A SPOR-Mİok
 #EXTVLCOPT:http-referrer=https://macizle1.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
-https://edge447222111.apexsworker.com/ch/MzI6MTc5NzQ2NTcyMg.709c0ffee3533586/live.jpg
+https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/maciz/A%20SPOR.m3u8
 
 #EXTINF:-1 tvg-id="a-spor" tvg-name="A SPOR-A" group-title="TR Spor",A SPOR-A
 https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/atom/a-spor.m3u8
