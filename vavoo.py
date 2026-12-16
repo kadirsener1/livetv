@@ -107,12 +107,64 @@ if __name__ == "__main__":
             "url": "https://vavoo1.magnitude.workers.dev/play/gurme"
         },
         {
+            "ad": "beiniz",
+            "url": "https://vavoo1.magnitude.workers.dev/play/beiniz"
+        },
+        {
             "ad": "atv",
             "url": "https://vavoo1.magnitude.workers.dev/play/atv"
         },
         {
-            "ad": "TV8",
-            "url": "https://izlego.minikirppis-com.workers.dev/ID=ORNEK_ID_3"
+            "ad": "atv2",
+            "url": "https://vavoo1.magnitude.workers.dev/play/atv2"
+        },
+        {
+            "ad": "now",
+            "url": "https://vavoo1.magnitude.workers.dev/play/now"
+        },
+        {
+            "ad": "now2",
+            "url": "https://vavoo1.magnitude.workers.dev/play/now2"
+        },
+        {
+            "ad": "natgeo",
+            "url": "https://vavoo1.magnitude.workers.dev/play/natgeo"
+        },
+        {
+            "ad": "natgeowild",
+            "url": "https://vavoo1.magnitude.workers.dev/play/natgeowild"
+        },
+        {
+            "ad": "lovenature",
+            "url": "https://vavoo1.magnitude.workers.dev/play/lovenature"
+        },
+        {
+            "ad": "bbcearth",
+            "url": "https://vavoo1.magnitude.workers.dev/play/bbcearth"
+        },
+        {
+            "ad": "viasathistory",
+            "url": "https://vavoo1.magnitude.workers.dev/play/viasathistory"
+        },
+        {
+            "ad": "tarihtv",
+            "url": "https://vavoo1.magnitude.workers.dev/play/tarihtv"
+        },
+        {
+            "ad": "fffff",
+            "url": "cccccc"
+        },
+        {
+            "ad": "fffff",
+            "url": "cccccc"
+        },
+        {
+            "ad": "fffff",
+            "url": "cccccc"
+        },
+        {
+            "ad": "fffff",
+            "url": "cccccc"
         }
     ]
     yayin_yakala_ve_kaydet(
