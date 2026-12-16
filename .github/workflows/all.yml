@@ -63,7 +63,7 @@ jobs:
         run: python mahsun.py
 
       # --- 5. VAVOO ---
-      - name: Run mahsun
+      - name: Run Vavoo
         continue-on-error: true
         run: python vavoo.py
 
