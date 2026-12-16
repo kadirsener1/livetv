@@ -62,6 +62,11 @@ jobs:
         continue-on-error: true
         run: python mahsun.py
 
+        # --- 4. VAVOO ---
+      - name: Run VAVOO
+        continue-on-error: true
+        run: python vavoo.py
+
       # --- TEŞHİS (push'tan önce) ---
       - name: Teşhis - git durumu
         if: always()
