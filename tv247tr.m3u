@@ -108,6 +108,7 @@ https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/atom/bein-s
 #EXTVLCOPT:http-referrer=https://mahsunsports34.xyz/
 https://andro.lordy255.click/checklist/androstreamlivebsm2.m3u8
 
+
 #EXTINF:-1 tvg-logo="https://cdn4472.apexsworker.com/logo/13.jpg" group-title="Spor",S SPORT 1-Mİ
 #EXTVLCOPT:http-referrer=https://macizle1.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
@@ -115,6 +116,10 @@ https://edge447222111.apexsworker.com/ch/MTM6MTc5NzQ0MDQwNA.888b0780eb4c46c2/liv
 
 #EXTINF:-1 tvg-id="s-sport" tvg-name="S SPORT-A" group-title="Spor",S SPORT-A
 https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/atom/s-sport.m3u8
+
+#EXTINF:-1 tvg-logo="https://cdn4472.apexsworker.com/logo/13.jpg" group-title="Spor",S SPORT 1-V
+https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/vavoo/ssport1.m3u8
+
 #EXTINF:-1 tvg-logo="https://i.hizliresim.com/azfgva3.png" group-title="Spor", S SPORT 1-M
 #EXTVLCOPT:http-referrer=https://mahsunsports34.xyz/
 https://andro.lordy255.click/checklist/androstreamlivess1.m3u8
@@ -134,7 +139,7 @@ https://edge447222111.apexsworker.com/ch/MTQ6MTc5NzQ0MDQwNA.14e7535504017563/liv
 https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/atom/s-sport-2.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.hizliresim.com/azfgva3.png" group-title="Spor", S SPORT 2-V
-https://aktif-alpha.vercel.app/play/ssport2
+https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/vavoo/ssport2.m3u8
 #EXTINF:-1 tvg-logo="https://i.hizliresim.com/bcnszq0.png" group-title="Spor", S SPORT 2-M
 #EXTVLCOPT:http-referrer=https://mahsunsports34.xyz/
 https://andro.lordy255.click/checklist/androstreamlivess2.m3u8
@@ -439,9 +444,9 @@ https://uycyyuuzyh.turknet.ercdn.net/nphindgytw/nowtv/nowtv_720p.m3u8
 #EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/10/28/HwxrDR.png" group-title="Ulusal", Now Tv-FBX
 https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/nowhd.m3u8
 #EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/10/28/HwxrDR.png" group-title="Ulusal", NOW FHD-V
-https://aktif-alpha.vercel.app/play/now
+https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/vavoo/now.m3u8
 #EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/10/28/HwxrDR.png" group-title="Ulusal", NOW FHD-V2
-https://aktif-alpha.vercel.app/play/now2
+https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/vavoo/now2.m3u8
 #EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/10/29/HCY8Hy.png" group-title="Ulusal", Tv 8
 https://tv8.daioncdn.net/tv8/tv8_1080p.m3u8?&sid=7uwoyq6usvp2&app=7ddc255a-ef47-4e81-ab14-c0e5f2949788&ce=2
 #EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/10/29/HCYk8R.png" group-title="Ulusal", TV 8.5
@@ -498,6 +503,8 @@ https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/a
 https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/vavoo/akit.m3u8
 #EXTINF:-1 tvg-logo="https://vipotv.com/wp-content/uploads/2019/05/24tv.png" group-title="Haber", SÖZCÜ TV
 https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/szchd.m3u8
+#EXTINF:-1 tvg-logo="https://vipotv.com/wp-content/uploads/2019/05/24tv.png" group-title="Haber", SÖZCÜ TV-V
+https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/vavoo/szc.m3u8
 #EXTINF:-1 tvg-logo="https://vipotv.com/wp-content/uploads/2019/05/24tv.png" group-title="Haber", HALK TV
 https://halktv-live.daioncdn.net/halktv/halktv_1080p.m3u8
 #EXTINF:-1 tvg-logo="https://vipotv.com/wp-content/uploads/2019/05/24tv.png" group-title="Haber", TELE 1
@@ -711,7 +718,7 @@ https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/vavoo/beini
 #EXTINF:-1 tvg-logo="" group-title="Belgesel", ÇİFTÇİ TV
 https://live.artidijitalmedya.com/artidijital_ciftcitv/ciftcitv/playlist.m3u8
 #EXTINF:-1 tvg-logo="" group-title="Belgesel", YABAN TV-V
-https://aktif-alpha.vercel.app/play/yabantv
+https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/vavoo/yabantv.m3u8
 #EXTINF:-1 tvg-logo="" group-title="Belgesel", KÖY TV
 https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/koytv.m3u8
 #EXTINF:-1 tvg-logo="" group-title="Belgesel", KÖY TV-V
