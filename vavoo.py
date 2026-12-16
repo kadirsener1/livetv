@@ -183,6 +183,34 @@ if __name__ == "__main__":
             "url": "https://vavoo1.magnitude.workers.dev/play/ssport1"
         },
         {
+            "ad": "ssport1y1",
+            "url": "https://vavoo1.magnitude.workers.dev/play/ssport1y1"
+        },
+        {
+            "ad": "ssport1y2",
+            "url": "https://vavoo1.magnitude.workers.dev/play/ssport1y2"
+        },
+        {
+            "ad": "ssport1y3",
+            "url": "https://vavoo1.magnitude.workers.dev/play/ssport1y3"
+        },
+        {
+            "ad": "ssport1y4",
+            "url": "https://vavoo1.magnitude.workers.dev/play/ssport1y4"
+        },
+        {
+            "ad": "ssport1y5",
+            "url": "https://vavoo1.magnitude.workers.dev/play/ssport1y5"
+        },
+        {
+            "ad": "ssport1y6",
+            "url": "https://vavoo1.magnitude.workers.dev/play/ssport1y6"
+        },
+        {
+            "ad": "ssport1y7",
+            "url": "https://vavoo1.magnitude.workers.dev/play/ssport1y7"
+        },
+        {
             "ad": "ssport2",
             "url": "https://vavoo1.magnitude.workers.dev/play/ssport2"
         },
