@@ -127,6 +127,26 @@ if __name__ == "__main__":
             "url": "https://vavoo1.magnitude.workers.dev/play/now2"
         },
         {
+            "ad": "cnn",
+            "url": "https://vavoo1.magnitude.workers.dev/play/cnn"
+        },
+        {
+            "ad": "szc",
+            "url": "https://vavoo1.magnitude.workers.dev/play/szc"
+        },
+        {
+            "ad": "akit",
+            "url": "https://vavoo1.magnitude.workers.dev/play/akit"
+        },
+        {
+            "ad": "discovery",
+            "url": "https://vavoo1.magnitude.workers.dev/play/discovery"
+        },
+        {
+            "ad": "id",
+            "url": "https://vavoo1.magnitude.workers.dev/play/id"
+        },
+        {
             "ad": "natgeo",
             "url": "https://vavoo1.magnitude.workers.dev/play/natgeo"
         },
@@ -151,16 +171,28 @@ if __name__ == "__main__":
             "url": "https://vavoo1.magnitude.workers.dev/play/tarihtv"
         },
         {
-            "ad": "fffff",
-            "url": "cccccc"
+            "ad": "yabantv",
+            "url": "https://vavoo1.magnitude.workers.dev/play/yabantv"
         },
         {
-            "ad": "fffff",
-            "url": "cccccc"
+            "ad": "koytv",
+            "url": "https://vavoo1.magnitude.workers.dev/play/koytv"
         },
         {
-            "ad": "fffff",
-            "url": "cccccc"
+            "ad": "ssport1",
+            "url": "https://vavoo1.magnitude.workers.dev/play/ssport1"
+        },
+        {
+            "ad": "ssport2",
+            "url": "https://vavoo1.magnitude.workers.dev/play/ssport2"
+        },
+        {
+            "ad": "eurosport1",
+            "url": "https://vavoo1.magnitude.workers.dev/play/eurosport1"
+        },
+        {
+            "ad": "eurosport2",
+            "url": "https://vavoo1.magnitude.workers.dev/play/eurosport2"
         },
         {
             "ad": "fffff",
