@@ -52,7 +52,7 @@ def write_m3u8_files(output_dir: Path, links: dict[str, str]) -> int:
         content = (
             "#EXTM3U\n"
             "#EXT-X-VERSION:3\n"
-            "#EXT-X-STREAM-INF:BANDWIDTH=8000000\n"
+            '#EXT-X-STREAM-INF:BANDWIDTH=2254921,FRAME-RATE=50,RESOLUTION=1280x720,CODECS="avc1.640020,mp4a.40.2"\n'
             f"{stream_url}\n"
         )
         target_file.write_text(content, encoding="utf-8")
