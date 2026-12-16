@@ -12,7 +12,7 @@ def dosya_adi_temizle(ad):
 def yayin_yakala_ve_kaydet(
     hedefler,
     cikti_klasoru="vavoo",
-    maks_bekleme_suresi=12,
+    maks_bekleme_suresi=15,
     bulundugunda_erken_cik=True,
     ek_bekleme_suresi=0.8,
 ):
