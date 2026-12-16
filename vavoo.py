@@ -207,10 +207,6 @@ if __name__ == "__main__":
             "url": "https://vavoo1.magnitude.workers.dev/play/ssport1y6"
         },
         {
-            "ad": "ssport1y7",
-            "url": "https://vavoo1.magnitude.workers.dev/play/ssport1y7"
-        },
-        {
             "ad": "ssport2",
             "url": "https://vavoo1.magnitude.workers.dev/play/ssport2"
         },
@@ -221,6 +217,10 @@ if __name__ == "__main__":
         {
             "ad": "eurosport2",
             "url": "https://vavoo1.magnitude.workers.dev/play/eurosport2"
+        },
+         {
+            "ad": "anigo",
+            "url": "https://vavoo1.magnitude.workers.dev/play/anigo"
         },
         {
             "ad": "fffff",
