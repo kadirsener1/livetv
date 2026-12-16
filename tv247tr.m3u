@@ -685,9 +685,9 @@ https://raw.githubusercontent.com/kadirsener1/catcast/refs/heads/main/catcast/fa
 #EXTINF:-1 tvg-logo="" group-title="Sinema", Fanatik Prime Avrupa Yakası
 https://raw.githubusercontent.com/kadirsener1/catcast/refs/heads/main/catcast/fanatikprimeavrupayakasi.m3u8
 #EXTINF:-1 tvg-logo="" group-title="Belgesel", NATIONAL GEOGRAPHIC-V
-https://aktif-alpha.vercel.app/play/natgeo
+https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/vavoo/natgeo.m3u8
 #EXTINF:-1 tvg-logo="" group-title="Belgesel", NATIONAL GEOGRAPHIC WILD-V
-https://aktif-alpha.vercel.app/play/natgeowild
+https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/vavoo/natgeowild.m3u8
 #EXTINF:-1 group-title="Belgesel", DİSCOVERY CHANNEL-V
 https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/vavoo/discovery.m3u8
 #EXTINF:-1 tvg-logo="" group-title="Belgesel", INVESTIGATION DISCOVERY
@@ -697,23 +697,25 @@ https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/vavoo/id.m3
 #EXTINF:-1 group-title="Belgesel", BBC EARTH-V
 https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/vavoo/bbcearth.m3u8
 #EXTINF:-1 tvg-logo="" group-title="Belgesel", VİASAT HİSTORY
-https://65.108.239.207/viasathistory/index.m3u8
+https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/vavoo/viasathistory.m3u8
 #EXTINF:-1 tvg-logo="" group-title="Belgesel", LOVE NATURE-V
-https://aktif-alpha.vercel.app/play/lovenature
+https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/vavoo/lovenature.m3u8
 #EXTINF:-1 tvg-logo="" group-title="Belgesel", TARİH TV-V
-https://aktif-alpha.vercel.app/play/tarihtv
+https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/vavoo/tarihtv.m3u8
 #EXTINF:-1 tvg-logo="" group-title="Belgesel", TRT BELGESEL
 https://tv-trtbelgesel.medya.trt.com.tr/master_1080.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/xTTxc9G3/Bein-gurme-removebg-preview.png" group-title="Belgesel", beIN GURME-V
-https://aktif-alpha.vercel.app/play/gurme
+https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/vavoo/beingurme.m3u8
 #EXTINF:-1 group-title="Belgesel", BEİN İZ-V
-https://aktif-alpha.vercel.app/play/beiniz
+https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/vavoo/beiniz.m3u8
 #EXTINF:-1 tvg-logo="" group-title="Belgesel", ÇİFTÇİ TV
 https://live.artidijitalmedya.com/artidijital_ciftcitv/ciftcitv/playlist.m3u8
 #EXTINF:-1 tvg-logo="" group-title="Belgesel", YABAN TV-V
 https://aktif-alpha.vercel.app/play/yabantv
 #EXTINF:-1 tvg-logo="" group-title="Belgesel", KÖY TV
 https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/koytv.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Belgesel", KÖY TV-V
+https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/vavoo/koytv.m3u8
 #EXTINF:-1 tvg-logo="" group-title="Belgesel", TARIM TV
 https://aktif-alpha.vercel.app/play/tarımtv
 #EXTINF:-1 tvg-logo="" group-title="Belgesel", TOPRAK TV
