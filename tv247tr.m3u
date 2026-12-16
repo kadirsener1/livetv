@@ -205,15 +205,18 @@ https://65.108.239.207/smart2/index.m3u8
 https://andro.lordy255.click/checklist/androstreamlivesm2.m3u8
 
 
-#EXTINF:-1 group-title="Spor", EUROSPORT 1-V
-https://aktif-alpha.vercel.app/play/eurosport1
+#EXTINF:-1 tvg-logo="http://bluelogo8991.duckdns.org:2095/LOGO.YENI/FR/SPORT/EUROSPORT.1.png" group-title="Spor", EUROSPORT 1-V
+https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/vavoo/eurosport1.m3u8
 #EXTINF:-1 tvg-logo="http://bluelogo8991.duckdns.org:2095/LOGO.YENI/FR/SPORT/EUROSPORT.1.png" group-title="Spor", EURO SPORT 1-M
 #EXTVLCOPT:http-referrer=https://mahsunsports34.xyz/
 https://andro.lordy255.click/checklist/androstreamlivees1.m3u8
 
+#EXTINF:-1 tvg-logo="http://bluelogo8991.duckdns.org:2095/LOGO.YENI/FR/SPORT/EUROSPORT.2.png" group-title="Spor", EURO SPORT 2-V
+https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/vavoo/eurosport2.m3u8
 #EXTINF:-1 tvg-logo="http://bluelogo8991.duckdns.org:2095/LOGO.YENI/FR/SPORT/EUROSPORT.2.png" group-title="Spor", EURO SPORT 2-M
 #EXTVLCOPT:http-referrer=https://mahsunsports34.xyz/
 https://andro.lordy255.click/checklist/androstreamlivees2.m3u8
+
 #EXTINF:-1 tvg-logo="https://www.diaicon.xyz/wp-content/uploads/2024/12/trt-spor-hd.png" group-title="TR Spor", TRT SPOR*
 https://tv-trtspor1.medya.trt.com.tr/master_1080.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/VWygoj9.png" group-title="TR Spor", TRT SPOR YILDIZ
@@ -422,13 +425,11 @@ https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/atv/atv.m3u8
 #EXTVLCOPT:http-referrer=https://macizle1.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 https://edge447222111.apexsworker.com/ch/MzQ6MTc5NzQ0MDQwNA.6dd7142fdca6a1a8/live.jpg
-#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/10/28/Hwtzw6.png" group-title="Ulusal", ATV-Avva
-#EXTVLCOPT:http-referrer=https://avvasportshd1.com/
-https://avvaupdate.com/live/atv/playlist.m3u8?o=1%26e=1795550491%26tk=b51ccd300643e61f18a75616bca7f6b5
-#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/10/28/Hwtzw6.png" group-title="Ulusal", ATV FHD-V1
+
+#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/10/28/Hwtzw6.png" group-title="Ulusal", ATV FHD-V
 https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/vavoo/atv.m3u8
 #EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/10/28/Hwtzw6.png" group-title="Ulusal", ATV FHD-V2
-https://aktif-alpha.vercel.app/play/atv2
+https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/vavoo/atv2.m3u8
 #EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/10/28/HwxYC7.png" group-title="Ulusal", Show Tv
 https://rmtftbjlne.turknet.ercdn.net/bpeytmnqyp/showtv/showtv_1080p.m3u8
 #EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/10/28/Hwx7EZ.png" group-title="Ulusal", Star Tv
@@ -469,6 +470,8 @@ https://dogus.daioncdn.net/ntv/ntv.m3u8?app=7c4bb802-0c41-409e-8cd2-799984995694
 http://85.117.61.84/cnnturk/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-logo="https://vipotv.com/wp-content/uploads/2019/05/24tv.png" group-title="Haber", CNN TÜRK-FBX
 https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/cnnturkhd.m3u8
+#EXTINF:-1 tvg-logo="https://vipotv.com/wp-content/uploads/2019/05/24tv.png" group-title="Haber", CNN TÜRK-V
+https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/vavoo/cnn.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/78/Haberturk_logo.png" group-title="Haber", HABER  TÜRK
 https://rmtftbjlne.turknet.ercdn.net/bpeytmnqyp/haberturktv/haberturktv_1080p.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/Bb9HrsDc/Ahaber-Logo.png" group-title="Haber", A HABER
@@ -489,8 +492,10 @@ https://tvnet-live.lg.mncdn.com/tvnet-live/tvnet/chunklist_w1682555825.m3u8
 https://livetv.radyotvonline.net/kanal7live/ulketv/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://vipotv.com/wp-content/uploads/2019/05/24tv.png" group-title="Haber", TGRT HABER
 https://tgrthaber-live.daioncdn.net/tgrthaber/tgrthaber_1080p.m3u8
-#EXTINF:-1 tvg-logo="https://vipotv.com/wp-content/uploads/2019/05/24tv.png" group-title="Haber", AKİT Tv
+#EXTINF:-1 tvg-logo="https://vipotv.com/wp-content/uploads/2019/05/24tv.png" group-title="Haber", AKİT TV
 https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/akittvhd.m3u8
+#EXTINF:-1 tvg-logo="https://vipotv.com/wp-content/uploads/2019/05/24tv.png" group-title="Haber", AKİT TV-V
+https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/vavoo/akit.m3u8
 #EXTINF:-1 tvg-logo="https://vipotv.com/wp-content/uploads/2019/05/24tv.png" group-title="Haber", SÖZCÜ TV
 https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/szchd.m3u8
 #EXTINF:-1 tvg-logo="https://vipotv.com/wp-content/uploads/2019/05/24tv.png" group-title="Haber", HALK TV
@@ -684,13 +689,13 @@ https://aktif-alpha.vercel.app/play/natgeo
 #EXTINF:-1 tvg-logo="" group-title="Belgesel", NATIONAL GEOGRAPHIC WILD-V
 https://aktif-alpha.vercel.app/play/natgeowild
 #EXTINF:-1 group-title="Belgesel", DİSCOVERY CHANNEL-V
-https://aktif-alpha.vercel.app/play/discovery
+https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/vavoo/discovery.m3u8
 #EXTINF:-1 tvg-logo="" group-title="Belgesel", INVESTIGATION DISCOVERY
 http://65.108.239.207/discs/index.m3u8
 #EXTINF:-1 tvg-logo="" group-title="Belgesel", INVESTIGATION DISCOVERY-V
-https://aktif-alpha.vercel.app/play/id
+https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/vavoo/id.m3u8
 #EXTINF:-1 group-title="Belgesel", BBC EARTH-V
-https://aktif-alpha.vercel.app/play/bbcearth
+https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/vavoo/bbcearth.m3u8
 #EXTINF:-1 tvg-logo="" group-title="Belgesel", VİASAT HİSTORY
 https://65.108.239.207/viasathistory/index.m3u8
 #EXTINF:-1 tvg-logo="" group-title="Belgesel", LOVE NATURE-V
