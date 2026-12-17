@@ -167,6 +167,10 @@ if __name__ == "__main__":
             "url": "https://vavoo1.magnitude.workers.dev/play/viasathistory"
         },
         {
+            "ad": "specialboxbelgesel",
+            "url": "https://vavoo1.magnitude.workers.dev/play/specialboxbelgesel"
+        },
+        {
             "ad": "tarihtv",
             "url": "https://vavoo1.magnitude.workers.dev/play/tarihtv"
         },
