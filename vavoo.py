@@ -223,76 +223,68 @@ if __name__ == "__main__":
             "url": "https://vavoo1.magnitude.workers.dev/play/anigo"
         },
         {
-            "ad": "anigo",
-            "url": "https://vavoo1.magnitude.workers.dev/play/anigo"
+            "ad": "bein1feed720p",
+            "url": "https://vavoo1.magnitude.workers.dev/play/bein1feed720p"
         },
         {
-            "ad": "anigo",
-            "url": "https://vavoo1.magnitude.workers.dev/play/anigo"
+            "ad": "bein1sd360p",
+            "url": "https://vavoo1.magnitude.workers.dev/play/bein1sd360p"
         },
         {
-            "ad": "anigo",
-            "url": "https://vavoo1.magnitude.workers.dev/play/anigo"
+            "ad": "beinsports1",
+            "url": "https://vavoo1.magnitude.workers.dev/play/beinsports1"
         },
         {
-            "ad": "anigo",
-            "url": "https://vavoo1.magnitude.workers.dev/play/anigo"
+            "ad": "beinsports1720p",
+            "url": "https://vavoo1.magnitude.workers.dev/play/beinsports1720p"
         },
         {
-            "ad": "anigo",
-            "url": "https://vavoo1.magnitude.workers.dev/play/anigo"
+            "ad": "beinsports1720pfeed",
+            "url": "https://vavoo1.magnitude.workers.dev/play/beinsports1720pfeed"
         },
         {
-            "ad": "anigo",
-            "url": "https://vavoo1.magnitude.workers.dev/play/anigo"
+            "ad": "beinsports1liveduringeventsonly",
+            "url": "https://vavoo1.magnitude.workers.dev/play/beinsports1liveduringeventsonly"
         },
         {
-            "ad": "anigo",
-            "url": "https://vavoo1.magnitude.workers.dev/play/anigo"
+            "ad": "beinsports1plus",
+            "url": "https://vavoo1.magnitude.workers.dev/play/beinsports1plus"
         },
         {
-            "ad": "anigo",
-            "url": "https://vavoo1.magnitude.workers.dev/play/anigo"
+            "ad": "beinsports150fps",
+            "url": "https://vavoo1.magnitude.workers.dev/play/beinsports150fps"
         },
         {
-            "ad": "anigo",
-            "url": "https://vavoo1.magnitude.workers.dev/play/anigo"
+            "ad": "beinsports1feed",
+            "url": "https://vavoo1.magnitude.workers.dev/play/beinsports1feed"
         },
         {
-            "ad": "anigo",
-            "url": "https://vavoo1.magnitude.workers.dev/play/anigo"
+            "ad": "beinsports1h265",
+            "url": "https://vavoo1.magnitude.workers.dev/play/beinsports1h265"
         },
         {
-            "ad": "anigo",
-            "url": "https://vavoo1.magnitude.workers.dev/play/anigo"
+            "ad": "beinsports1hdturkey",
+            "url": "https://vavoo1.magnitude.workers.dev/play/beinsports1hdturkey"
         },
         {
-            "ad": "anigo",
-            "url": "https://vavoo1.magnitude.workers.dev/play/anigo"
+            "ad": "beinsports720pfeed",
+            "url": "https://vavoo1.magnitude.workers.dev/play/beinsports720pfeed"
         },
         {
-            "ad": "anigo",
-            "url": "https://vavoo1.magnitude.workers.dev/play/anigo"
+            "ad": "beinsports8kfeed",
+            "url": "https://vavoo1.magnitude.workers.dev/play/beinsports8kfeed"
         },
         {
-            "ad": "anigo",
-            "url": "https://vavoo1.magnitude.workers.dev/play/anigo"
+            "ad": "beinsportsfeedozelfeedyayin",
+            "url": "https://vavoo1.magnitude.workers.dev/play/beinsportsfeedozelfeedyayin"
         },
         {
-            "ad": "anigo",
-            "url": "https://vavoo1.magnitude.workers.dev/play/anigo"
+            "ad": "beinsports4kfeedkutu",
+            "url": "https://vavoo1.magnitude.workers.dev/play/beinsports4kfeedkutu"
         },
         {
-            "ad": "anigo",
-            "url": "https://vavoo1.magnitude.workers.dev/play/anigo"
-        },
-        {
-            "ad": "anigo",
-            "url": "https://vavoo1.magnitude.workers.dev/play/anigo"
-        },
-        {
-            "ad": "anigo",
-            "url": "https://vavoo1.magnitude.workers.dev/play/anigo"
+            "ad": "beinsports4kfeeduydu",
+            "url": "https://vavoo1.magnitude.workers.dev/play/beinsports4kfeeduydu"
         },
         {
             "ad": "fffff",
