@@ -286,6 +286,10 @@ if __name__ == "__main__":
             "ad": "beinsports4kfeeduydu",
             "url": "https://vavoo1.magnitude.workers.dev/play/beinsports4kfeeduydu"
         },
+         {
+            "ad": "davinci",
+            "url": "https://vavoo1.magnitude.workers.dev/play/davinci"
+        },
         {
             "ad": "fffff",
             "url": "cccccc"
@@ -294,7 +298,7 @@ if __name__ == "__main__":
     yayin_yakala_ve_kaydet(
         HEDEFLER,
         cikti_klasoru="vavoo",
-        maks_bekleme_suresi=12,
+        maks_bekleme_suresi=15,
         bulundugunda_erken_cik=True,
         ek_bekleme_suresi=0.8,
     )
