@@ -167,7 +167,7 @@ https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/maciz/S%20S
 #EXTINF:-1 tvg-id="s-sport-2" tvg-name="S SPORT 2-A" group-title="S Sport",S SPORT 2-A
 https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/atom/s-sport-2.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.hizliresim.com/bcnszq0.png" group-title="S Spor", S SPORT 2-M
+#EXTINF:-1 tvg-logo="https://i.hizliresim.com/bcnszq0.png" group-title="S Sport", S SPORT 2-M
 #EXTVLCOPT:http-referrer=https://mahsunsports34.xyz/
 https://andro.lordy253.click/checklist/androstreamlivess2.m3u8
 
@@ -818,7 +818,7 @@ https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/minikago_cocuk/minikago_cocuk.m3
 #EXTINF:-1 tvg-id="minikago" tvg-logo="https://img.dsmartgo.com.tr/content/I/WS/13404/Thumbnail.png" tvg-name="Minika Go" group-title="Çocuk", Minika Go
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/minikago/minikago.m3u8
 
-#EXTINF:-1 tvg-id="minikago" tvg-logo="https://img.dsmartgo.com.tr/content/I/WS/13404/Thumbnail.png" tvg-name="Minika Go" group-title="Çocuk", Smart Çocuk
+#EXTINF:-1 tvg-id="minikago" tvg-logo="https://img.dsmartgo.com.tr/content/I/WS/13404/Thumbnail.png" tvg-name="Minika Go" group-title="Çocuk", Çocuk Smart
 #EXTVLCOPT:http-User-Agent=vavoo/2.6
 https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/vavoo/smartcocuk.m3u8
 
