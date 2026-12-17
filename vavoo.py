@@ -291,6 +291,10 @@ if __name__ == "__main__":
             "url": "https://vavoo1.magnitude.workers.dev/play/davinci"
         },
         {
+            "ad": "redboxani1",
+            "url": "https://vavoo1.magnitude.workers.dev/play/redboxani1"
+        },
+        {
             "ad": "fffff",
             "url": "cccccc"
         }
