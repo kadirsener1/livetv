@@ -187,6 +187,10 @@ if __name__ == "__main__":
             "url": "https://vavoo1.magnitude.workers.dev/play/ssport1"
         },
         {
+            "ad": "ssport1y0",
+            "url": "https://vavoo1.magnitude.workers.dev/play/ssport1y0"
+        },
+        {
             "ad": "ssport1y1",
             "url": "https://vavoo1.magnitude.workers.dev/play/ssport1y1"
         },
