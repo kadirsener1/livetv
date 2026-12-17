@@ -303,6 +303,10 @@ if __name__ == "__main__":
             "url": "https://vavoo1.magnitude.workers.dev/play/davinci"
         },
         {
+            "ad": "smartcocuk",
+            "url": "https://vavoo1.magnitude.workers.dev/play/smartcocuk"
+        },
+        {
             "ad": "redboxani1",
             "url": "https://vavoo1.magnitude.workers.dev/play/redboxani1"
         },
