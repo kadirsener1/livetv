@@ -223,6 +223,10 @@ if __name__ == "__main__":
             "url": "https://vavoo1.magnitude.workers.dev/play/anigo"
         },
         {
+            "ad": "beinsport1sd",
+            "url": "https://vavoo1.magnitude.workers.dev/play/beinsport1sd"
+        },
+        {
             "ad": "bein1feed720p",
             "url": "https://vavoo1.magnitude.workers.dev/play/bein1feed720p"
         },
