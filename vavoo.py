@@ -103,134 +103,6 @@ def yayin_yakala_ve_kaydet(
 if __name__ == "__main__":
     HEDEFLER = [
         {
-            "ad": "beingurme",
-            "url": "https://vavoo1.magnitude.workers.dev/play/gurme"
-        },
-        {
-            "ad": "beiniz",
-            "url": "https://vavoo1.magnitude.workers.dev/play/beiniz"
-        },
-        {
-            "ad": "atv",
-            "url": "https://vavoo1.magnitude.workers.dev/play/atv"
-        },
-        {
-            "ad": "atv2",
-            "url": "https://vavoo1.magnitude.workers.dev/play/atv2"
-        },
-        {
-            "ad": "now",
-            "url": "https://vavoo1.magnitude.workers.dev/play/now"
-        },
-        {
-            "ad": "now2",
-            "url": "https://vavoo1.magnitude.workers.dev/play/now2"
-        },
-        {
-            "ad": "cnn",
-            "url": "https://vavoo1.magnitude.workers.dev/play/cnn"
-        },
-        {
-            "ad": "szc",
-            "url": "https://vavoo1.magnitude.workers.dev/play/szc"
-        },
-        {
-            "ad": "akit",
-            "url": "https://vavoo1.magnitude.workers.dev/play/akit"
-        },
-        {
-            "ad": "discovery",
-            "url": "https://vavoo1.magnitude.workers.dev/play/discovery"
-        },
-        {
-            "ad": "id",
-            "url": "https://vavoo1.magnitude.workers.dev/play/id"
-        },
-        {
-            "ad": "natgeo",
-            "url": "https://vavoo1.magnitude.workers.dev/play/natgeo"
-        },
-        {
-            "ad": "natgeowild",
-            "url": "https://vavoo1.magnitude.workers.dev/play/natgeowild"
-        },
-        {
-            "ad": "lovenature",
-            "url": "https://vavoo1.magnitude.workers.dev/play/lovenature"
-        },
-        {
-            "ad": "bbcearth",
-            "url": "https://vavoo1.magnitude.workers.dev/play/bbcearth"
-        },
-        {
-            "ad": "viasathistory",
-            "url": "https://vavoo1.magnitude.workers.dev/play/viasathistory"
-        },
-        {
-            "ad": "specialboxbelgesel",
-            "url": "https://vavoo1.magnitude.workers.dev/play/specialboxbelgesel"
-        },
-        {
-            "ad": "tarihtv",
-            "url": "https://vavoo1.magnitude.workers.dev/play/tarihtv"
-        },
-        {
-            "ad": "yabantv",
-            "url": "https://vavoo1.magnitude.workers.dev/play/yabantv"
-        },
-        {
-            "ad": "koytv",
-            "url": "https://vavoo1.magnitude.workers.dev/play/koytv"
-        },
-        {
-            "ad": "ssport1",
-            "url": "https://vavoo1.magnitude.workers.dev/play/ssport1"
-        },
-        {
-            "ad": "ssport1y0",
-            "url": "https://vavoo1.magnitude.workers.dev/play/ssport1y0"
-        },
-        {
-            "ad": "ssport1y1",
-            "url": "https://vavoo1.magnitude.workers.dev/play/ssport1y1"
-        },
-        {
-            "ad": "ssport1y2",
-            "url": "https://vavoo1.magnitude.workers.dev/play/ssport1y2"
-        },
-        {
-            "ad": "ssport1y3",
-            "url": "https://vavoo1.magnitude.workers.dev/play/ssport1y3"
-        },
-        {
-            "ad": "ssport1y4",
-            "url": "https://vavoo1.magnitude.workers.dev/play/ssport1y4"
-        },
-        {
-            "ad": "ssport1y5",
-            "url": "https://vavoo1.magnitude.workers.dev/play/ssport1y5"
-        },
-        {
-            "ad": "ssport1y6",
-            "url": "https://vavoo1.magnitude.workers.dev/play/ssport1y6"
-        },
-        {
-            "ad": "ssport2",
-            "url": "https://vavoo1.magnitude.workers.dev/play/ssport2"
-        },
-        {
-            "ad": "eurosport1",
-            "url": "https://vavoo1.magnitude.workers.dev/play/eurosport1"
-        },
-        {
-            "ad": "eurosport2",
-            "url": "https://vavoo1.magnitude.workers.dev/play/eurosport2"
-        },
-         {
-            "ad": "anigo",
-            "url": "https://vavoo1.magnitude.workers.dev/play/anigo"
-        },
-        {
             "ad": "beinsport1sd",
             "url": "https://vavoo1.magnitude.workers.dev/play/beinsport1sd"
         },
@@ -298,6 +170,142 @@ if __name__ == "__main__":
             "ad": "beinsports4kfeeduydu",
             "url": "https://vavoo1.magnitude.workers.dev/play/beinsports4kfeeduydu"
         },
+        {
+            "ad": "bein1sd480p",
+            "url": "https://vavoo1.magnitude.workers.dev/play/bein1sd480p"
+        },
+        {
+            "ad": "beinsports1hd",
+            "url": "https://vavoo1.magnitude.workers.dev/play/beinsports1hd"
+        },
+        {
+            "ad": "ssport1",
+            "url": "https://vavoo1.magnitude.workers.dev/play/ssport1"
+        },
+        {
+            "ad": "ssport1y0",
+            "url": "https://vavoo1.magnitude.workers.dev/play/ssport1y0"
+        },
+        {
+            "ad": "ssport1y1",
+            "url": "https://vavoo1.magnitude.workers.dev/play/ssport1y1"
+        },
+        {
+            "ad": "ssport1y2",
+            "url": "https://vavoo1.magnitude.workers.dev/play/ssport1y2"
+        },
+        {
+            "ad": "ssport1y3",
+            "url": "https://vavoo1.magnitude.workers.dev/play/ssport1y3"
+        },
+        {
+            "ad": "ssport1y4",
+            "url": "https://vavoo1.magnitude.workers.dev/play/ssport1y4"
+        },
+        {
+            "ad": "ssport1y5",
+            "url": "https://vavoo1.magnitude.workers.dev/play/ssport1y5"
+        },
+        {
+            "ad": "ssport1y6",
+            "url": "https://vavoo1.magnitude.workers.dev/play/ssport1y6"
+        },
+        {
+            "ad": "ssport2",
+            "url": "https://vavoo1.magnitude.workers.dev/play/ssport2"
+        },
+        {
+            "ad": "eurosport1",
+            "url": "https://vavoo1.magnitude.workers.dev/play/eurosport1"
+        },
+        {
+            "ad": "eurosport2",
+            "url": "https://vavoo1.magnitude.workers.dev/play/eurosport2"
+        },
+        {
+            "ad": "atv",
+            "url": "https://vavoo1.magnitude.workers.dev/play/atv"
+        },
+        {
+            "ad": "atv2",
+            "url": "https://vavoo1.magnitude.workers.dev/play/atv2"
+        },
+        {
+            "ad": "now",
+            "url": "https://vavoo1.magnitude.workers.dev/play/now"
+        },
+        {
+            "ad": "now2",
+            "url": "https://vavoo1.magnitude.workers.dev/play/now2"
+        },
+        {
+            "ad": "cnn",
+            "url": "https://vavoo1.magnitude.workers.dev/play/cnn"
+        },
+        {
+            "ad": "szc",
+            "url": "https://vavoo1.magnitude.workers.dev/play/szc"
+        },
+        {
+            "ad": "akit",
+            "url": "https://vavoo1.magnitude.workers.dev/play/akit"
+        },
+        {
+            "ad": "beingurme",
+            "url": "https://vavoo1.magnitude.workers.dev/play/gurme"
+        },
+        {
+            "ad": "beiniz",
+            "url": "https://vavoo1.magnitude.workers.dev/play/beiniz"
+        },
+        {
+            "ad": "discovery",
+            "url": "https://vavoo1.magnitude.workers.dev/play/discovery"
+        },
+        {
+            "ad": "id",
+            "url": "https://vavoo1.magnitude.workers.dev/play/id"
+        },
+        {
+            "ad": "natgeo",
+            "url": "https://vavoo1.magnitude.workers.dev/play/natgeo"
+        },
+        {
+            "ad": "natgeowild",
+            "url": "https://vavoo1.magnitude.workers.dev/play/natgeowild"
+        },
+        {
+            "ad": "lovenature",
+            "url": "https://vavoo1.magnitude.workers.dev/play/lovenature"
+        },
+        {
+            "ad": "bbcearth",
+            "url": "https://vavoo1.magnitude.workers.dev/play/bbcearth"
+        },
+        {
+            "ad": "viasathistory",
+            "url": "https://vavoo1.magnitude.workers.dev/play/viasathistory"
+        },
+        {
+            "ad": "specialboxbelgesel",
+            "url": "https://vavoo1.magnitude.workers.dev/play/specialboxbelgesel"
+        },
+        {
+            "ad": "tarihtv",
+            "url": "https://vavoo1.magnitude.workers.dev/play/tarihtv"
+        },
+        {
+            "ad": "yabantv",
+            "url": "https://vavoo1.magnitude.workers.dev/play/yabantv"
+        },
+        {
+            "ad": "koytv",
+            "url": "https://vavoo1.magnitude.workers.dev/play/koytv"
+        },
+         {
+            "ad": "anigo",
+            "url": "https://vavoo1.magnitude.workers.dev/play/anigo"
+        },
          {
             "ad": "davinci",
             "url": "https://vavoo1.magnitude.workers.dev/play/davinci"
@@ -309,10 +317,6 @@ if __name__ == "__main__":
         {
             "ad": "redboxani1",
             "url": "https://vavoo1.magnitude.workers.dev/play/redboxani1"
-        },
-        {
-            "ad": "fffff",
-            "url": "cccccc"
         }
     ]
     yayin_yakala_ve_kaydet(
