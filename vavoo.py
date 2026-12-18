@@ -8,7 +8,7 @@ from urllib.error import HTTPError, URLError
 from playwright.sync_api import sync_playwright
 
 # GitHub Ayarları
-GITHUB_TOKEN = "BURAYA_GITHUB_TOKEN_YAZIN"  # Repo yazma izni olan token
+GITHUB_TOKEN = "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"  # Repo yazma izni olan token
 GITHUB_REPO = "kadirsener1/aktif"
 GITHUB_DOSYA_YOLU = "channels.json"
 GITHUB_BRANCH = "main"
