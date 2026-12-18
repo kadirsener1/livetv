@@ -36,7 +36,7 @@ https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/maciz/beIN%
 #EXTINF:-1 tvg-id="bein-sports-2" tvg-name="BEIN SPORTS 2-A" group-title="Spor",BEIN SPORTS 2-A
 https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/atom/bein-sports-2.m3u8
 #EXTINF:-1 tvg-id="bein-sports-2" tvg-name="BEIN SPORTS 2-A" group-title="Spor",BEIN SPORTS 2-E
-http://edge02.cdn.omxx.net:80/live/tr/tr/unit/beIN_Sports_1/index.m3u8
+http://edge02.cdn.omxx.net:80/live/tr/tr/unit/beIN_Sports_2/index.m3u8
 #EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/11/10/H3ltQ8.png" group-title="Spor", BEIN SPORTS 2-M
 #EXTVLCOPT:http-referrer=https://mahsunsports34.xyz/
 https://andro.lordy253.click/checklist/androstreamlivebs2.m3u8
@@ -51,6 +51,8 @@ https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/maciz/beIN%
 
 #EXTINF:-1 tvg-id="bein-sports-3" tvg-name="BEIN SPORTS 3-A" group-title="Spor",BEIN SPORTS 3-A
 https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/atom/bein-sports-3.m3u8
+#EXTINF:-1 tvg-id="bein-sports-3" tvg-name="BEIN SPORTS 3-A" group-title="Spor",BEIN SPORTS 3-E
+http://edge02.cdn.omxx.net:80/live/tr/tr/unit/beIN_Sports_3/index.m3u8
 #EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/11/10/H3l7B6.png" group-title="Spor", BEIN SPORTS 3-M
 #EXTVLCOPT:http-referrer=https://mahsunsports34.xyz/
 https://andro.lordy253.click/checklist/androstreamlivebs3.m3u8
@@ -64,7 +66,8 @@ https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/maciz/beIN%
 
 #EXTINF:-1 tvg-id="bein-sports-4" tvg-name="BEIN SPORTS 4-A" group-title="Spor",BEIN SPORTS 4-A
 https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/atom/bein-sports-4.m3u8
-
+#EXTINF:-1 tvg-id="bein-sports-4" tvg-name="BEIN SPORTS 4-A" group-title="Spor",BEIN SPORTS 4-E
+http://edge02.cdn.omxx.net:80/live/tr/tr/unit/beIN_Sports_4/index.m3u8
 #EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/11/10/H3l4fZ.png" group-title="Spor", BEIN SPORTS 4-M
 #EXTVLCOPT:http-referrer=https://mahsunsports34.xyz/
 https://andro.lordy253.click/checklist/androstreamlivebs4.m3u8
@@ -81,6 +84,8 @@ https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/maciz/beIN%
 #EXTINF:-1 tvg-id="bein-sports-5" tvg-name="BEIN SPORTS 5-A" group-title="Spor",BEIN SPORTS 5-A
 https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/atom/bein-sports-5.m3u8
 
+#EXTINF:-1 tvg-id="bein-sports-5" tvg-name="BEIN SPORTS 5-A" group-title="Spor",BEIN SPORTS 5-E
+http://edge02.cdn.omxx.net:80/live/tr/tr/unit/beIN_Sports_5/index.m3u8
 #EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/11/10/H3lQdx.png" group-title="Spor", BEIN SPORTS 5-M
 #EXTVLCOPT:http-referrer=https://mahsunsports34.xyz/
 https://andro.lordy253.click/checklist/androstreamlivebs5.m3u8
@@ -417,25 +422,34 @@ https://andro.lordy253.click/checklist/androstreamliveexn6.m3u8
 https://andro.lordy253.click/checklist/androstreamliveexn7.m3u8
 
 
-#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/11/10/H33d28.png" group-title="Spor Vavoo", BEIN 1 SD (720P)
-#EXTVLCOPT:http-User-Agent=vavoo/2.6
-https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/vavoo/beinsport1sd.m3u8
 
-#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/11/10/H33d28.png" group-title="Spor Vavoo", BEIN 1 FEED (720P)
-#EXTVLCOPT:http-User-Agent=vavoo/2.6
-https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/vavoo/bein1feed720p.m3u8
+
+
 #EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/11/10/H33d28.png" group-title="Spor Vavoo", BEIN 1 360p (360P)
 #EXTVLCOPT:http-User-Agent=vavoo/2.6
 https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/vavoo/bein1sd360p.m3u8
-#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/11/10/H33d28.png" group-title="Spor Vavoo", BEIN SPORTS 1
+#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/11/10/H33d28.png" group-title="Spor Vavoo", BEIN SPORTS SD (480P)
 #EXTVLCOPT:http-User-Agent=vavoo/2.6
-https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/vavoo/beinsports1.m3u8
+https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/vavoo/bein1sd480p.m3u8
+#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/11/10/H33d28.png" group-title="Spor Vavoo", BEIN 1 SD (720P)
+#EXTVLCOPT:http-User-Agent=vavoo/2.6
+https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/vavoo/beinsport1sd.m3u8
+#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/11/10/H33d28.png" group-title="Spor Vavoo", BEIN 1 FEED (720P)
+#EXTVLCOPT:http-User-Agent=vavoo/2.6
+https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/vavoo/bein1feed720p.m3u8
+
 #EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/11/10/H33d28.png" group-title="Spor Vavoo", BEIN SPORTS 1 (720P)
 #EXTVLCOPT:http-User-Agent=vavoo/2.6
 https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/vavoo/beinsports1720p.m3u8
 #EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/11/10/H33d28.png" group-title="Spor Vavoo", BEIN SPORTS 1 (720PFEED)
 #EXTVLCOPT:http-User-Agent=vavoo/2.6
 https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/vavoo/beinsports1720pfeed.m3u8
+#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/11/10/H33d28.png" group-title="Spor Vavoo", BEIN SPORTS 1
+#EXTVLCOPT:http-User-Agent=vavoo/2.6
+https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/vavoo/beinsports1.m3u8
+#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/11/10/H33d28.png" group-title="Spor Vavoo", BEIN SPORTS 1 HD
+#EXTVLCOPT:http-User-Agent=vavoo/2.6
+https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/vavoo/beinsports1hd.m3u8
 #EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/11/10/H33d28.png" group-title="Spor Vavoo", BEIN SPORTS 1 [LIVE DURING EVENTS ONLY]
 #EXTVLCOPT:http-User-Agent=vavoo/2.6
 https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/vavoo/beinsports1liveduringeventsonly.m3u8
