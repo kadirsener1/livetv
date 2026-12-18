@@ -1,0 +1,135 @@
+name: Tüm Linkleri Guncelle
+
+on:
+  workflow_dispatch: # Sadece dışarıdan gelen (Cloudflare / Manuel) tetiklemeler
+
+permissions:
+  contents: write
+
+# atom.yml ile aynı grup: iki workflow aynı anda çalışıp push çakışması yapamaz
+concurrency:
+  group: link-update
+  cancel-in-progress: false
+
+jobs:
+  run-scrapers:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Set up Python 3.10
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.10'
+          cache: 'pip'
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          if [ -f requirements.txt ]; then pip install -r requirements.txt; fi
+
+      - name: Install Playwright Browsers
+        run: playwright install --with-deps chromium
+
+      - name: Configure Git
+        run: |
+          git config --global user.email "github-actions[bot]@users.noreply.github.com"
+          git config --global user.name "github-actions[bot]"
+
+      # --- 1. TV247TR ---
+      - name: Run tv247tr
+        continue-on-error: true
+        run: python tv247tr.py
+
+      # --- 2. Macizle ---
+      - name: Run Macizle
+        continue-on-error: true
+        run: python macizle.py
+
+      # --- 3. ATOM ---
+      - name: Run atom
+        run: |
+          python atom.py
+
+      # --- 4. MAHSUN ---
+      - name: Run mahsun
+        continue-on-error: true
+        run: python mahsun.py
+
+      # --- 5. VAVOO ---
+      - name: Run VAVOO
+        continue-on-error: true
+        run: python vavoo.py
+
+      # --- TEŞHİS (push'tan önce) ---
+      - name: Teşhis - git durumu
+        if: always()
+        run: |
+          echo "=== git status (kısa) ==="
+          git status --short | head -60
+          echo "=== .gitignore içinde m3u8/atom kuralı var mı? ==="
+          git check-ignore -v atom/ 2>/dev/null || echo "atom/ ignore edilmiyor"
+          git check-ignore -v atom/*.m3u8 2>/dev/null | head -5 || echo "atom/*.m3u8 ignore edilmiyor"
+          ls atom/*.m3u8 2>/dev/null | head -20 || echo "atom/ klasörü boş veya yok: $?"
+          echo "=== atom/ dosyaları git tarafından takip ediliyor mu? ==="
+          git ls-files atom/ | head -20 || true
+          echo "=== son 15 dk içinde yazılan .m3u8 dosyaları ==="
+          find . -name '*.m3u8' -mmin -15 2>/dev/null | head -30 || true
+
+      # --- TEK COMMIT + RETRY'Lİ PUSH + RENDER DEPLOY ---
+      - name: Commit & Push
+        if: always()
+        env:
+          RENDER_DEPLOY_HOOK: ${{ secrets.RENDER_DEPLOY_HOOK }}
+        run: |
+          git add -A
+          git add -f atom/ 2>/dev/null || true
+
+          if git diff --cached --quiet; then
+            echo "Değişiklik yok, push yapılmadı."
+            exit 0
+          fi
+
+          echo "--- commit edilecek dosyalar ---"
+          git diff --cached --name-only | head -80
+
+          # channels.json dosyasının değişip değişmediğini kaydet
+          CHANNELS_CHANGED=0
+          if git diff --cached --name-only | grep -qx "channels.json"; then
+            CHANNELS_CHANGED=1
+          fi
+
+          git commit -m "Tüm linkler güncellendi [skip ci]"
+
+          pushed=0
+          for i in 1 2 3; do
+            if git pull --rebase --autostash origin "${GITHUB_REF_NAME}" && git push origin "${GITHUB_REF_NAME}"; then
+              pushed=1
+              echo "Push başarılı."
+              break
+            fi
+            git rebase --abort 2>/dev/null || true
+            echo "Push denemesi $i başarısız, 5 sn sonra tekrar..."
+            sleep 5
+          done
+
+          if [ "$pushed" != "1" ]; then
+            echo "::error::Push 3 denemede başarısız oldu."
+            exit 1
+          fi
+
+          # Push başarılıysa ve channels.json değiştiyse Render'ı tetikle
+          if [ "$CHANNELS_CHANGED" = "1" ]; then
+            if [ -n "$RENDER_DEPLOY_HOOK" ]; then
+              echo "channels.json güncellendi, Render deploy tetikleniyor..."
+              curl -fsSL -X POST "$RENDER_DEPLOY_HOOK"
+              echo "Render deploy isteği gönderildi."
+            else
+              echo "::warning::RENDER_DEPLOY_HOOK secret tanımlı değil, deploy tetiklenemedi."
+            fi
+          else
+            echo "channels.json değişmediği için Render deploy atlandı."
+          fi
