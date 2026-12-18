@@ -1,8 +1,18 @@
+import base64
 import json
 import os
 import re
 import time
+import urllib.request
+from urllib.error import HTTPError, URLError
 from playwright.sync_api import sync_playwright
+
+# GitHub Ayarları
+GITHUB_TOKEN = "BURAYA_GITHUB_TOKEN_YAZIN"  # Repo yazma izni olan token
+GITHUB_REPO = "kadirsener1/aktif"
+GITHUB_DOSYA_YOLU = "channels.json"
+GITHUB_BRANCH = "main"
+RAW_JSON_URL = f"https://raw.githubusercontent.com/{GITHUB_REPO}/refs/heads/{GITHUB_BRANCH}/{GITHUB_DOSYA_YOLU}"
 
 
 def dosya_adi_temizle(ad):
@@ -10,21 +20,71 @@ def dosya_adi_temizle(ad):
     return temiz or "yayin"
 
 
-def json_yukle(dosya_yolu="channels.json"):
-    if os.path.exists(dosya_yolu):
-        try:
-            with open(dosya_yolu, "r", encoding="utf-8") as jf:
-                veri = json.load(jf)
-                if isinstance(veri, dict):
-                    return veri
-        except (json.JSONDecodeError, OSError):
-            pass
+def json_yukle():
+    try:
+        req = urllib.request.Request(
+            RAW_JSON_URL,
+            headers={"User-Agent": "Mozilla/5.0"}
+        )
+        with urllib.request.urlopen(req, timeout=10) as response:
+            veri = json.loads(response.read().decode("utf-8"))
+            if isinstance(veri, dict):
+                return veri
+    except (URLError, json.JSONDecodeError, Exception) as e:
+        print(f"[!] GitHub'dan mevcut liste okunamadı ({e}), sıfırdan başlanıyor...")
     return {}
 
 
-def json_kaydet(veri, dosya_yolu="channels.json"):
-    with open(dosya_yolu, "w", encoding="utf-8") as jf:
-        json.dump(veri, jf, ensure_ascii=False, indent=4)
+def json_kaydet(veri):
+    """Veriyi doğrudan GitHub reposundaki channels.json üzerine yazar."""
+    if not GITHUB_TOKEN or GITHUB_TOKEN == "BURAYA_GITHUB_TOKEN_YAZIN":
+        print("[!] HATA: GITHUB_TOKEN girilmediği için GitHub'a yazılamadı!")
+        return
+
+    api_url = f"https://api.github.com/repos/{GITHUB_REPO}/contents/{GITHUB_DOSYA_YOLU}"
+    headers = {
+        "Authorization": f"Bearer {GITHUB_TOKEN}",
+        "Accept": "application/vnd.github+json",
+        "X-GitHub-Api-Version": "2022-11-28",
+        "User-Agent": "Python-Stream-Updater",
+    }
+
+    # Mevcut dosyanın SHA bilgisini al
+    sha = None
+    try:
+        req = urllib.request.Request(f"{api_url}?ref={GITHUB_BRANCH}", headers=headers)
+        with urllib.request.urlopen(req, timeout=10) as res:
+            sha = json.loads(res.read().decode("utf-8")).get("sha")
+    except HTTPError as e:
+        if e.code != 404:
+            print(f"[!] GitHub dosya bilgisi alınamadı: {e.code}")
+            return
+
+    # JSON verisini Base64'e çevirip doğrudan GitHub'a yaz
+    json_metni = json.dumps(veri, ensure_ascii=False, indent=4)
+    icerik_base64 = base64.b64encode(json_metni.encode("utf-8")).decode("utf-8")
+
+    payload = {
+        "message": "channels.json güncellendi",
+        "content": icerik_base64,
+        "branch": GITHUB_BRANCH,
+    }
+    if sha:
+        payload["sha"] = sha
+
+    put_req = urllib.request.Request(
+        api_url,
+        data=json.dumps(payload).encode("utf-8"),
+        headers=headers,
+        method="PUT",
+    )
+
+    try:
+        with urllib.request.urlopen(put_req, timeout=15) as res:
+            if res.status in (200, 201):
+                print(f"[✓] Doğrudan GitHub üzerine yazıldı: {RAW_JSON_URL}")
+    except HTTPError as e:
+        print(f"[!] GitHub'a yazma hatası: {e.code} - {e.read().decode('utf-8')}")
 
 
 def yayin_yakala_ve_kaydet(
@@ -36,12 +96,12 @@ def yayin_yakala_ve_kaydet(
 ):
     os.makedirs(cikti_klasoru, exist_ok=True)
     engellenecek_kaynaklar = {"image", "media", "font", "stylesheet"}
-    json_dosya_yolu = "channels.json"
 
-    # Varsa eski channels.json verilerini yükle, yoksa boş sözlük başlat
-    tum_kanallar = json_yukle(json_dosya_yolu)
+    tum_kanallar = json_yukle()
     if tum_kanallar:
-        print(f"[*] Mevcut {json_dosya_yolu} yüklendi ({len(tum_kanallar)} kayıtlı kanal bulundu).")
+        print(f"[*] GitHub'dan mevcut {len(tum_kanallar)} kanal yüklendi.")
+
+    degisiklik_yapildi = False
 
     with sync_playwright() as p:
         browser = p.chromium.launch(
@@ -108,15 +168,11 @@ def yayin_yakala_ve_kaydet(
                 temiz_ad = dosya_adi_temizle(yayin_adi)
                 islem_durumu = "güncellendi" if temiz_ad in tum_kanallar else "eklendi"
 
-                # Aynı kanal varsa eski linklerin üzerine yazar, çift kayıt oluşturmaz
                 tum_kanallar[temiz_ad] = bulunan_yayinlar
-
-                # Kanal bulunur bulunmaz channels.json anlık güncellenir
-                json_kaydet(tum_kanallar, json_dosya_yolu)
-                print(f"[✓] '{temiz_ad}' {json_dosya_yolu} dosyasında {islem_durumu}.")
+                degisiklik_yapildi = True
+                print(f"[✓] '{temiz_ad}' bellekte {islem_durumu}.")
 
                 for akis_no, link in enumerate(bulunan_yayinlar, 1):
-                    # Birden fazla akış yakalanırsa çakışmaması için numaralandırılır
                     ek = "" if len(bulunan_yayinlar) == 1 else f"_{akis_no}"
                     dosya_yolu = os.path.join(cikti_klasoru, f"{temiz_ad}{ek}.m3u8")
 
@@ -128,11 +184,15 @@ def yayin_yakala_ve_kaydet(
 
                     print(f"[✓] Kaydedildi ({time.time() - baslangic:.1f}s): {dosya_yolu}")
             else:
-                print(f"[-] '{yayin_adi}' için akış bağlantısı bulunamadı, mevcut JSON kaydına dokunulmadı.")
+                print(f"[-] '{yayin_adi}' için akış bağlantısı bulunamadı, mevcut kayda dokunulmadı.")
 
         browser.close()
 
-    print(f"\n[✓] Tarama tamamlandı. Toplam {len(tum_kanallar)} kanal {json_dosya_yolu} içinde kayıtlı.")
+    # Tarama bitince doğrudan GitHub'daki channels.json dosyasını güncelle
+    if degisiklik_yapildi:
+        json_kaydet(tum_kanallar)
+
+    print(f"\n[✓] Tarama tamamlandı. Toplam {len(tum_kanallar)} kanal kayıtlı.")
 
 
 if __name__ == "__main__":
@@ -183,18 +243,4 @@ if __name__ == "__main__":
         {"ad": "beinsports1hdturkey", "url": "https://vavoo1.magnitude.workers.dev/play/beinsports1hdturkey"},
         {"ad": "beinsports720pfeed", "url": "https://vavoo1.magnitude.workers.dev/play/beinsports720pfeed"},
         {"ad": "beinsports8kfeed", "url": "https://vavoo1.magnitude.workers.dev/play/beinsports8kfeed"},
-        {"ad": "beinsportsfeedozelfeedyayin", "url": "https://vavoo1.magnitude.workers.dev/play/beinsportsfeedozelfeedyayin"},
-        {"ad": "beinsports4kfeedkutu", "url": "https://vavoo1.magnitude.workers.dev/play/beinsports4kfeedkutu"},
-        {"ad": "beinsports4kfeeduydu", "url": "https://vavoo1.magnitude.workers.dev/play/beinsports4kfeeduydu"},
-        {"ad": "davinci", "url": "https://vavoo1.magnitude.workers.dev/play/davinci"},
-        {"ad": "smartcocuk", "url": "https://vavoo1.magnitude.workers.dev/play/smartcocuk"},
-        {"ad": "redboxani1", "url": "https://vavoo1.magnitude.workers.dev/play/redboxani1"},
-        {"ad": "fffff", "url": "cccccc"},
-    ]
-    yayin_yakala_ve_kaydet(
-        HEDEFLER,
-        cikti_klasoru="vavoo",
-        maks_bekleme_suresi=10,
-        bulundugunda_erken_cik=True,
-        ek_bekleme_suresi=0.8,
-    )
+        {"ad": "beinsportsfeedozelfeedyayin", "url": "
