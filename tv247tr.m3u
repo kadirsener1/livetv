@@ -9,12 +9,14 @@ https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/tv247tr/BEI
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/maciz/beIN%20SPORTS%201%20HD.m3u8
 
-
 #EXTINF:-1 tvg-id="bein-sports-1" tvg-name="BEIN SPORTS 1-A" group-title="Spor",BEIN SPORTS 1-A
 https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/atom/bein-sports-1.m3u8
 #EXTINF:-1 tvg-name="beIN Sports 1" tvg-logo="https://resmim.net/cdn/2026/11/10/H33d28.png" group-title="Spor", BEIN SPORTS 1-50 fps-V
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 https://vavoo.alwaysdata.net/resolver.php?url=https://vavoo.to/vavoo-iptv/play/13524210538e192d878d20
+
+#EXTINF:-1 tvg-id="bein-sports-1" tvg-name="BEIN SPORTS 1-A" group-title="Spor",BEIN SPORTS 1-E
+http://edge02.cdn.omxx.net:80/live/tr/tr/unit/beIN_Sports_1/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/11/10/H33d28.png" group-title="Spor", BEIN SPORTS 1-M
 #EXTVLCOPT:http-referrer=https://mahsunsports34.xyz/
@@ -33,6 +35,8 @@ https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/maciz/beIN%
 
 #EXTINF:-1 tvg-id="bein-sports-2" tvg-name="BEIN SPORTS 2-A" group-title="Spor",BEIN SPORTS 2-A
 https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/atom/bein-sports-2.m3u8
+#EXTINF:-1 tvg-id="bein-sports-2" tvg-name="BEIN SPORTS 2-A" group-title="Spor",BEIN SPORTS 2-E
+http://edge02.cdn.omxx.net:80/live/tr/tr/unit/beIN_Sports_1/index.m3u8
 #EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/11/10/H3ltQ8.png" group-title="Spor", BEIN SPORTS 2-M
 #EXTVLCOPT:http-referrer=https://mahsunsports34.xyz/
 https://andro.lordy247.click/checklist/androstreamlivebs2.m3u8
