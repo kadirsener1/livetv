@@ -4,7 +4,8 @@ requests>=2.31.0
 urllib3>=2.0.0
 aiohttp
 python-multipart>=0.0.6
-fastapi
 uvicorn
-httpx
 requests
+fastapi
+httpx
+python-multipart
