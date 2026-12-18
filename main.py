@@ -15,6 +15,7 @@ CACHE_TTL_SEC = float(os.environ.get("CHANNEL_CACHE_TTL", "300.0"))
 
 GITHUB_TOKEN = os.environ.get("GITHUB_TOKEN")
 GITHUB_REPO = os.environ.get("GITHUB_REPO")
+RENDER_DEPLOY_HOOK = os.environ.get("RENDER_DEPLOY_HOOK")
 ADMIN_USER = os.environ.get("ADMIN_USER", "admin")
 ADMIN_PASS = os.environ.get("ADMIN_PASS", "iptv123")
 
@@ -126,6 +127,17 @@ async def get_channels_fast(force_refresh: bool = False) -> tuple[dict, dict]:
         return _raw_channels, _fast_lookup
 
 
+async def trigger_render_deploy():
+    """Render.com Deploy Hook URL'sine istek göndererek yeniden deploy başlatır."""
+    if not RENDER_DEPLOY_HOOK or not _http_session:
+        return
+    try:
+        async with _http_session.get(RENDER_DEPLOY_HOOK) as hook_res:
+            print(f"Render Deploy Tetiklendi: HTTP {hook_res.status}")
+    except Exception as hook_err:
+        print(f"Render Deploy Hook Hatası: {hook_err}")
+
+
 async def save_and_push_channels(channels: dict):
     global _raw_channels, _fast_lookup, _cache_ts, _github_etag
 
@@ -159,6 +171,7 @@ async def save_and_push_channels(channels: dict):
             async with _http_session.put(url, headers=headers, json=payload) as put_res:
                 if put_res.status in (200, 201):
                     _github_etag = put_res.headers.get("ETag")
+                    await trigger_render_deploy()
                 else:
                     txt = await put_res.text()
                     print(f"GitHub Push Error: {put_res.status} {txt[:200]}")
