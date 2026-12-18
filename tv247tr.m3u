@@ -801,8 +801,8 @@ https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/k
 #EXTINF:-1 tvg-logo="" group-title="Belgesel", KÖY TV-V
 #EXTVLCOPT:http-User-Agent=vavoo/2.6
 https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/vavoo/koytv.m3u8
-#EXTINF:-1 tvg-logo="" group-title="Belgesel", TARIM TV
-https://aktif-alpha.vercel.app/play/tarımtv
+#EXTINF:-1 tvg-logo="" group-title="Belgesel", TARIM TV aytv
+https://aktif-alpha.vercel.app/play/atv
 #EXTINF:-1 tvg-logo="" group-title="Belgesel", TOPRAK TV
 https://streams.uzunmuhalefet.com/stream/54fd8806-0142-4839-930e-aa1d662ad866.m3u8
 #EXTINF:-1 tvg-logo="https://agrotvcomtr.teimg.com/agrotv-com-tr/uploads/2024/09/100x400-1.png" group-title="Belgesel", AGRO TV
