@@ -4,27 +4,35 @@ import re
 import time
 from playwright.sync_api import sync_playwright
 
+# channels.json dosyasını kesin olarak bu .py dosyasının bulunduğu klasöre kaydeder
+BETIK_DIZINI = os.path.dirname(os.path.abspath(__file__))
+VARSAYILAN_JSON_YOLU = os.path.join(BETIK_DIZINI, "channels.json")
+
 
 def dosya_adi_temizle(ad):
     temiz = re.sub(r'[\\/:*?"<>|]+', "_", ad).strip("._ ")
     return temiz or "yayin"
 
 
-def json_yukle(dosya_yolu="channels.json"):
+def json_yukle(dosya_yolu=VARSAYILAN_JSON_YOLU):
     if os.path.exists(dosya_yolu):
         try:
             with open(dosya_yolu, "r", encoding="utf-8") as jf:
                 veri = json.load(jf)
                 if isinstance(veri, dict):
                     return veri
-        except (json.JSONDecodeError, OSError):
-            pass
+        except (json.JSONDecodeError, OSError) as e:
+            print(f"[!] Mevcut JSON okunamadı ({e}), sıfırdan başlatılıyor.")
     return {}
 
 
-def json_kaydet(veri, dosya_yolu="channels.json"):
-    with open(dosya_yolu, "w", encoding="utf-8") as jf:
-        json.dump(veri, jf, ensure_ascii=False, indent=4)
+def json_kaydet(veri, dosya_yolu=VARSAYILAN_JSON_YOLU):
+    try:
+        with open(dosya_yolu, "w", encoding="utf-8") as jf:
+            json.dump(veri, jf, ensure_ascii=False, indent=4)
+            jf.flush()
+    except OSError as e:
+        print(f"[!] JSON yazma hatası ({dosya_yolu}): {e}")
 
 
 def yayin_yakala_ve_kaydet(
@@ -34,14 +42,18 @@ def yayin_yakala_ve_kaydet(
     bulundugunda_erken_cik=True,
     ek_bekleme_suresi=0.8,
 ):
-    os.makedirs(cikti_klasoru, exist_ok=True)
+    cikti_yolu = os.path.join(BETIK_DIZINI, cikti_klasoru)
+    os.makedirs(cikti_yolu, exist_ok=True)
     engellenecek_kaynaklar = {"image", "media", "font", "stylesheet"}
-    json_dosya_yolu = "channels.json"
+    json_dosya_yolu = VARSAYILAN_JSON_YOLU
 
-    # Varsa eski channels.json verilerini yükle, yoksa boş sözlük başlat
+    # Varsa eski channels.json verilerini yükle, yoksa boş sözlük başlat ve dosyayı oluştur
     tum_kanallar = json_yukle(json_dosya_yolu)
     if tum_kanallar:
-        print(f"[*] Mevcut {json_dosya_yolu} yüklendi ({len(tum_kanallar)} kayıtlı kanal bulundu).")
+        print(f"[*] Mevcut JSON yüklendi ({len(tum_kanallar)} kayıt): {json_dosya_yolu}")
+    else:
+        json_kaydet(tum_kanallar, json_dosya_yolu)
+        print(f"[*] Yeni JSON dosyası oluşturuldu: {json_dosya_yolu}")
 
     with sync_playwright() as p:
         browser = p.chromium.launch(
@@ -116,9 +128,8 @@ def yayin_yakala_ve_kaydet(
                 print(f"[✓] '{temiz_ad}' {json_dosya_yolu} dosyasında {islem_durumu}.")
 
                 for akis_no, link in enumerate(bulunan_yayinlar, 1):
-                    # Birden fazla akış yakalanırsa çakışmaması için numaralandırılır
                     ek = "" if len(bulunan_yayinlar) == 1 else f"_{akis_no}"
-                    dosya_yolu = os.path.join(cikti_klasoru, f"{temiz_ad}{ek}.m3u8")
+                    dosya_yolu = os.path.join(cikti_yolu, f"{temiz_ad}{ek}.m3u8")
 
                     with open(dosya_yolu, "w", encoding="utf-8") as f:
                         f.write("#EXTM3U\n")
