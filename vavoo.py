@@ -1,4 +1,3 @@
-from datetime import datetime
 import json
 import os
 import re
@@ -108,17 +107,13 @@ def yayin_yakala_ve_kaydet(
             if bulunan_yayinlar:
                 temiz_ad = dosya_adi_temizle(yayin_adi)
                 islem_durumu = "güncellendi" if temiz_ad in tum_kanallar else "eklendi"
-                guncelleme_zamani = datetime.now().strftime("%Y-%m-%d %H:%M:%S")
 
-                # Aynı kanal varsa eski kaydın üzerine yazar, çift kayıt oluşturmaz
-                tum_kanallar[temiz_ad] = {
-                    "linkler": bulunan_yayinlar,
-                    "son_guncelleme": guncelleme_zamani,
-                }
+                # Aynı kanal varsa eski linklerin üzerine yazar, çift kayıt oluşturmaz
+                tum_kanallar[temiz_ad] = bulunan_yayinlar
 
                 # Kanal bulunur bulunmaz channels.json anlık güncellenir
                 json_kaydet(tum_kanallar, json_dosya_yolu)
-                print(f"[✓] '{temiz_ad}' {json_dosya_yolu} dosyasında {islem_durumu} ({guncelleme_zamani}).")
+                print(f"[✓] '{temiz_ad}' {json_dosya_yolu} dosyasında {islem_durumu}.")
 
                 for akis_no, link in enumerate(bulunan_yayinlar, 1):
                     # Birden fazla akış yakalanırsa çakışmaması için numaralandırılır
