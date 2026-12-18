@@ -243,4 +243,18 @@ if __name__ == "__main__":
         {"ad": "beinsports1hdturkey", "url": "https://vavoo1.magnitude.workers.dev/play/beinsports1hdturkey"},
         {"ad": "beinsports720pfeed", "url": "https://vavoo1.magnitude.workers.dev/play/beinsports720pfeed"},
         {"ad": "beinsports8kfeed", "url": "https://vavoo1.magnitude.workers.dev/play/beinsports8kfeed"},
-        {"ad": "beinsportsfeedozelfeedyayin", "url": "
+        {"ad": "beinsportsfeedozelfeedyayin", "url": "https://vavoo1.magnitude.workers.dev/play/beinsportsfeedozelfeedyayin"},
+        {"ad": "beinsports4kfeedkutu", "url": "https://vavoo1.magnitude.workers.dev/play/beinsports4kfeedkutu"},
+        {"ad": "beinsports4kfeeduydu", "url": "https://vavoo1.magnitude.workers.dev/play/beinsports4kfeeduydu"},
+        {"ad": "davinci", "url": "https://vavoo1.magnitude.workers.dev/play/davinci"},
+        {"ad": "smartcocuk", "url": "https://vavoo1.magnitude.workers.dev/play/smartcocuk"},
+        {"ad": "redboxani1", "url": "https://vavoo1.magnitude.workers.dev/play/redboxani1"},
+        {"ad": "fffff", "url": "cccccc"},
+    ]
+    yayin_yakala_ve_kaydet(
+        HEDEFLER,
+        cikti_klasoru="vavoo",
+        maks_bekleme_suresi=10,
+        bulundugunda_erken_cik=True,
+        ek_bekleme_suresi=0.8,
+    )
