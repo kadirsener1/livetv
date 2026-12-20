@@ -260,6 +260,11 @@ https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/vavoo/euros
 #EXTVLCOPT:http-referrer=https://mahsunsports34.xyz/
 https://andro.lordy265.click/checklist/androstreamlivees2.m3u8
 
+
+#EXTINF:-1 tvg-logo="http://bluelogo8991.duckdns.org:2095/LOGO.YENI/FR/SPORT/EUROSPORT.1.png" group-title="Spor", İDMAN TV-V
+#EXTVLCOPT:http-User-Agent=vavoo/2.6
+https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/vavoo/idmantv.m3u8
+
 #EXTINF:-1 tvg-logo="https://www.diaicon.xyz/wp-content/uploads/2024/12/trt-spor-hd.png" group-title="TR Spor", TRT SPOR*
 https://tv-trtspor1.medya.trt.com.tr/master_1080.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/VWygoj9.png" group-title="TR Spor", TRT SPOR YILDIZ
