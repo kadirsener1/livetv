@@ -319,25 +319,25 @@ https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/vavoo/idman
 https://tv-trtspor1.medya.trt.com.tr/master_1080.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/VWygoj9.png" group-title="TR Spor", TRT SPOR YILDIZ
 https://tv-trtspor2.medya.trt.com.tr/master_1440p.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/UGbdQLv.png" group-title="TR Spor", BEİN SPORTS HABER-YT
+#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/12/20/HOqSKk.png" group-title="TR Spor", BEİN SPORTS HABER-YT
 https://mirti68.alwaysdata.net/youtube/youtube.php?ID=i7UpPgxfZZ8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/UGbdQLv.png" group-title="TR Spor", BEİN SPORTS HABER-FBX
+#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/12/20/HOqSKk.png" group-title="TR Spor", BEİN SPORTS HABER-FBX
 https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/beinsportshaber.m3u8
-#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/10/28/Hwtzw6.png" group-title="TR Spor", A SPOR
+#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/12/20/HOqXjT.png" group-title="TR Spor", A SPOR
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/aspor/aspor.m3u8
-#EXTINF:-1 tvg-logo="https://cdn4472.apexsworker.com/logo/32.jpg" group-title="TR Spor",A SPOR-Mİ
+#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/12/20/HOqXjT.png" group-title="TR Spor",A SPOR-Mİ
 #EXTVLCOPT:http-referrer=https://macizle1.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/maciz/A%20SPOR.m3u8
 
-#EXTINF:-1 tvg-id="a-spor" tvg-name="A SPOR-A" group-title="TR Spor",A SPOR-A
+#EXTINF:-1 tvg-id="a-spor" tvg-logo="https://resmim.net/cdn/2026/12/20/HOqXjT.png" group-title="TR Spor",A SPOR-A
 https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/atom/a-spor.m3u8
 
-#EXTINF:-1 tvg-logo="LOGO" group-title="TR Spor", TİVİBU SPOR
+#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/12/20/HOq3kQ.png" group-title="TR Spor", TİVİBU SPOR
 https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/tivibusporhd.m3u8
 
 
-#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/12/20/HOF7Fb.png" group-title="TR Spor", TİVİBU SPOR-M
+#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/12/20/HOq3kQ.png" group-title="TR Spor", TİVİBU SPOR-M
 #EXTVLCOPT:http-referrer=https://mahsunsports34.xyz/
 https://andro.fatherhasarrived.site/checklist/androstreamlivets.m3u8
 
