@@ -1,9 +1,7 @@
 name: Update Boss TV Streams
 
 on:
-  schedule:
-    - cron: "0 */6 * * *"
-  workflow_dispatch:
+  workflow_dispatch: # Sadece dışarıdan gelen (Cloudflare / Manuel) tetiklemeler
 
 permissions:
   contents: write
