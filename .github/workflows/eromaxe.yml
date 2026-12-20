@@ -1,9 +1,7 @@
 name: eromax Update test IPTV Playlist
 
 on:
-  workflow_dispatch: # Manuel olarak da tetiklenebilir
-  schedule:
-    - cron: '0 */2 * * *' # Her 2 saatte bir otomatik çalışır (Cloudflare worker ile senkronize)
+  workflow_dispatch: # Sadece dışarıdan gelen (Cloudflare / Manuel) tetiklemeler
 
 jobs:
   update-playlist:
