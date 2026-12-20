@@ -317,6 +317,10 @@ if __name__ == "__main__":
         {
             "ad": "redboxani1",
             "url": "https://vavoo1.magnitude.workers.dev/play/redboxani1"
+        },
+        {
+            "ad": "idmantv",
+            "url": "https://izlego.minikirppis-com.workers.dev/ID=2368422760ba45ce579307"
         }
     ]
     yayin_yakala_ve_kaydet(
