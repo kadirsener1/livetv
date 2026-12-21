@@ -20,10 +20,6 @@ https://dt-vod-beinsports.akamaized.net/b/b8/6960/ligtvcomtr_tauri_ozt_20262027_
 #EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/12/20/HOpV6M.png" group-title="İNFO", BİLGİ
 https://clips.kick.com/clips/17/clip_01M535NWA4ZV5XGHSP0BPYRHRM/playlist.m3u8
 
-#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/11/10/H33d28.png" group-title="Spor", BEİN SPORTS 1-OND2
-#EXTVLCOPT:http-referrer=https://ondemand.st
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F77badd3359.m3u8&name=beIN%20Sports%201%20Turkey
 #EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/11/10/H33d28.png" group-title="Spor", BEİN SPORTS 1-TV
 https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/tv247tr/BEIN_SPORTS_1-TV.m3u8
 
@@ -52,14 +48,6 @@ https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/mahsun/BEIN
 #EXTINF:-1 tvg-logo="" group-title="Spor", ----------------
 https://
 
-#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/11/10/H3ltQ8.png" group-title="Spor", BEİN SPORTS 2-OND22
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://ondemand.st/
-#EXT-X-USER-AGENT:Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36
-#EXT-X-REFERER:https://ondemand.st/
-#EXT-X-ORIGIN:https://ondemand.st/
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fd29d844992.m3u8&name=beIN%20Sports%202%20Turkey
-
 #EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/11/10/H3ltQ8.png" group-title="Spor", BEİN SPORTS 2-TV
 https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/tv247tr/BEIN_SPORTS_2-TV.m3u8
 
@@ -80,8 +68,6 @@ https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/mahsun/BEIN
 #EXTINF:-1 tvg-logo="" group-title="Spor", ----------------
 https://
 
-#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/11/10/H3l7B6.png" group-title="Spor", BEİN SPORTS 3-OND
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F181684206c.m3u8&name=beIN%20Sports%203%20Turkey
 #EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/11/10/H3l7B6.png" group-title="Spor", BEİN SPORTS 3-TV
 https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/tv247tr/BEIN_SPORTS_3-TV.m3u8
 
