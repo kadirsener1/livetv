@@ -1,12 +1,12 @@
 # -*- coding: utf-8 -*-
 """
-tvdiziler.tv -> tvdiziler.m3u8
+tvdiziler.tv -> tv247tr.m3u
 
 Neden bu sürüm?
-  * Bölüm numarası korunur  -> "Taşacak Bu Deniz 40. Bölüm"
-  * Tek bir "Yeni Bölümler" grubu -> player'ın "Yeni Bölümler" sekmesi dolar
-  * Ana sayfa + AJAX arşivi  -> yeni diziler 36'lık pencereden kaçmaz
-  * Hata olursa eski dosya bozulmaz, iş "failed" olur
+- Bölüm numarası korunur  -> "Taşacak Bu Deniz 40. Bölüm"
+- Mevcut tv247tr.m3u içindeki eski "Yeni Bölümler" kayıtlarını siler
+- Yeni bölümleri listenin en sonuna ekler, diğer kanallara dokunmaz
+- Hata olursa eski dosya bozulmaz, iş "failed" olur
 """
 
 from __future__ import annotations
@@ -26,9 +26,9 @@ from requests.adapters import HTTPAdapter
 from urllib3.util.retry import Retry
 
 BASE = "https://tvdiziler.tv"
-PLAYLIST = "tvdiziler.m3u8"
-# True -> "Yeni Bölümler | Dizi Adı" (eski davranış, dizi bazlı grup)
-# False -> tek "Yeni Bölümler" grubu (önerilen: player'ın "Yeni Bölümler" sekmesi dolar)
+PLAYLIST = os.environ.get("OUTPUT", "tv247tr.m3u")
+# True -> "Yeni Bölümler | Dizi Adı" (dizi bazlı grup)
+# False -> tek "Yeni Bölümler" grubu
 GRUP_PER_DIZI = True
 GRUP_ADI = "Yeni Bölümler"
 
@@ -119,7 +119,6 @@ def tarih_bul(kart) -> datetime | None:
     t = kart.find("time")
     if not t:
         return None
-    # 1) attribute'lar
     for attr in ("datetime", "title"):
         deger = (t.get(attr) or "").strip()
         if not deger:
@@ -129,7 +128,6 @@ def tarih_bul(kart) -> datetime | None:
                 return datetime.strptime(deger, fmt)
             except ValueError:
                 continue
-    # 2) Türkçe metin: "28 Kasım 2026"
     metin = t.get_text(" ", strip=True)
     m = re.search(r"(\d{1,2})\s+([A-Za-zÇŞĞİÖÜçşğioöü]+)\s+(\d{4})", metin)
     if m:
@@ -140,7 +138,6 @@ def tarih_bul(kart) -> datetime | None:
                 return datetime(int(yil), ay_no, int(gun))
             except ValueError:
                 pass
-    # 3) Bugün / Dün
     if "bugün" in metin.casefold():
         return datetime.now().replace(hour=23, minute=59, second=59, microsecond=0)
     if "dün" in metin.casefold():
@@ -176,24 +173,21 @@ def kart_oku(a_tag) -> Bolum | None:
         return None
 
     kart = a_tag
-    for _ in range(4):  # <li> / .poster-xs / .poster-media seviyesine çık
+    for _ in range(4):
         if kart.parent is None:
             break
         kart = kart.parent
         if kart.name in ("li", "article") or "poster" in " ".join(kart.get("class", [])):
             break
 
-    # Dizi adı: önce itemprop="name", yoksa ilk h2
     ad_el = kart.find(attrs={"itemprop": "name"}) or kart.find("h2")
     dizi = dizi_adini_temizle(ad_el.get_text(" ", strip=True) if ad_el else "")
 
-    # Bölüm metni: <p> içindeki "40.Bölüm izle"
     p_el = kart.find("p")
     metin = p_el.get_text(" ", strip=True) if p_el else ""
     bolum_no = bolum_no_bul(metin) or bolum_no_bul(a_tag.get_text(" ", strip=True))
 
     if not dizi or dizi == "Dizi":
-        # son çare: slug'dan üret
         dizi = dizi_adini_temizle(slug.rsplit("-bolum", 1)[0].replace("-", " ").title())
 
     img = kart.find("img")
@@ -203,7 +197,7 @@ def kart_oku(a_tag) -> Bolum | None:
             img.get("data-src") or img.get("src") or img.get("data-lazy-src") or ""
         )
     if not logo:
-        return None  # logolu olmayan (menü/footer) bağlantıları at
+        return None
 
     return Bolum(slug=slug, dizi=dizi, bolum_no=bolum_no, logo=logo, tarih=tarih_bul(kart))
 
@@ -258,7 +252,7 @@ def ajax_bolumleri(s: requests.Session, sayfa: int) -> list[Bolum]:
 
 
 def youtube_id_bul(metin: str) -> str | None:
-    '''Bir HTML/URL icinden YouTube video ID'sini cikarir.'''
+    """Bir HTML/URL icinden YouTube video ID'sini cikarir."""
     if not metin:
         return None
     kalip_listesi = (
@@ -282,12 +276,10 @@ def ham_video_bul(s: requests.Session, slug: str) -> str | None:
             return None
         html = r.text
 
-        # (link, başlık) çiftleri: "Tek Part" > "1.Part" > ilk
         oynaticilar = re.findall(
             r'data-hhs="([^"]+)"[^>]*?title="([^"]*)"', html
         ) or [(m, "") for m in re.findall(r'data-hhs="([^"]+)"', html)]
 
-        # YouTube embed dogrudan detail sayfasinda olabilir
         yt_detail = youtube_id_bul(html)
         if not oynaticilar:
             if yt_detail:
@@ -307,7 +299,6 @@ def ham_video_bul(s: requests.Session, slug: str) -> str | None:
         if not secili:
             secili = oynaticilar[0][0]
 
-        # data-hhs dogrudan YouTube linki olabilir
         yt_secili = youtube_id_bul(secili)
         if yt_secili:
             return "https://www.youtube.com/watch?v=" + yt_secili
@@ -326,7 +317,6 @@ def ham_video_bul(s: requests.Session, slug: str) -> str | None:
             return None
         player_html = pr.text
 
-        # YouTube embed (Gonul Dagi, Taskacak eski bolumler vb.)
         yt = youtube_id_bul(player_html)
         if yt:
             return "https://www.youtube.com/watch?v=" + yt
@@ -359,20 +349,17 @@ def topla(s: requests.Session, sayfa_sayisi: int = SAYFA_SAYISI) -> list[Bolum]:
         adaylar += ajax_bolumleri(s, sayfa)
         time.sleep(ISTEK_ARASI)
 
-    # tekilleştir: önce slug, sonra (dizi, bölüm). Zengin olanı (tarih/bölüm no) tut.
     by_slug: dict[str, Bolum] = {}
     for b in adaylar:
         mevcut = by_slug.get(b.slug)
         if mevcut is None:
             by_slug[b.slug] = b
         else:
-            # daha iyi olanı seç
             if (b.tarih is not None and mevcut.tarih is None) or (
                 b.bolum_no is not None and mevcut.bolum_no is None
             ):
                 by_slug[b.slug] = b
 
-    # slug farklı ama (dizi, bölüm) aynı olanları da tekilleştir
     gorulen: set[tuple] = set()
     temiz: list[Bolum] = []
     for b in by_slug.values():
@@ -382,7 +369,6 @@ def topla(s: requests.Session, sayfa_sayisi: int = SAYFA_SAYISI) -> list[Bolum]:
         gorulen.add(anahtar)
         temiz.append(b)
 
-    # yeni -> eski
     temiz.sort(
         key=lambda b: (b.tarih or datetime.min, b.bolum_no or 0),
         reverse=True,
@@ -390,17 +376,84 @@ def topla(s: requests.Session, sayfa_sayisi: int = SAYFA_SAYISI) -> list[Bolum]:
     return temiz
 
 
+def diger_kanallari_koru(lines: list[str]) -> list[str]:
+    """
+    Mevcut tv247tr.m3u satirlarini tarar:
+    - group-title degeri "Yeni Bölümler" olan veya "Yeni Bölümler | ..." ile baslayan
+      eski dizi kayitlarini (#EXTINF + ara #EXT... satirlari + URL + bosluk) cikarir.
+    - Diger tum kanallari ve ust bilgileri (#EXTM3U vb.) hic bozmadan korur.
+    """
+    kept_lines: list[str] = []
+    i = 0
+    n = len(lines)
+
+    while i < n:
+        raw_line = lines[i].rstrip("\r\n")
+        stripped = raw_line.lstrip()
+
+        if stripped.startswith("#EXTINF"):
+            m_group = re.search(r'group-title="([^"]*)"', raw_line)
+            group_val = m_group.group(1) if m_group else ""
+
+            block_end = i + 1
+            while block_end < n:
+                nxt = lines[block_end].strip()
+                if nxt == "" or nxt.startswith("#"):
+                    if nxt.startswith("#EXTINF"):
+                        break
+                    block_end += 1
+                else:
+                    block_end += 1
+                    if block_end < n and lines[block_end].strip() == "":
+                        block_end += 1
+                    break
+
+            if group_val == GRUP_ADI or group_val.startswith(GRUP_ADI + " | "):
+                i = block_end
+                continue
+            else:
+                for k in range(i, block_end):
+                    kept_lines.append(lines[k].rstrip("\r\n"))
+                i = block_end
+        else:
+            kept_lines.append(raw_line)
+            i += 1
+
+    # Sondaki fazla boş satırları temizle
+    while kept_lines and kept_lines[-1].strip() == "":
+        kept_lines.pop()
+
+    if not kept_lines or not kept_lines[0].lstrip().startswith("#EXTM3U"):
+        kept_lines.insert(0, "#EXTM3U")
+
+    return kept_lines
+
+
 def yaz(bolumler: list[Bolum]) -> None:
+    existing_lines: list[str] = []
+    if os.path.exists(PLAYLIST):
+        with open(PLAYLIST, encoding="utf-8") as f:
+            existing_lines = f.read().splitlines()
+
+    kept_lines = diger_kanallari_koru(existing_lines)
+
+    new_lines: list[str] = []
+    for b in bolumler:
+        grup = "Yeni Bölümler" if not GRUP_PER_DIZI else f"Yeni Bölümler | {b.dizi}"
+        new_lines.append(
+            f'#EXTINF:-1 tvg-id="{b.slug}" tvg-name="{b.ad}" '
+            f'tvg-logo="{b.logo}" group-title="{grup}",{b.ad}'
+        )
+        new_lines.append("#EXTVLCOPT:http-referrer=https://tvdiziler.tv/")
+        new_lines.append(b.video)
+
+    # Yeni bölümleri listenin en sonuna ekle
+    final_lines = kept_lines + new_lines
+    content = "\n".join(final_lines).rstrip("\n") + "\n"
+
     gecici = PLAYLIST + ".tmp"
     with open(gecici, "w", encoding="utf-8", newline="\n") as f:
-        f.write("#EXTM3U\n")
-        for b in bolumler:
-            f.write(
-                f'#EXTINF:-1 tvg-id="{b.slug}" tvg-name="{b.ad}" '
-                f'tvg-logo="{b.logo}" group-title="{"Yeni Bölümler" if not GRUP_PER_DIZI else "Yeni Bölümler | " + b.dizi}", {b.ad}\n'
-            )
-            f.write("#EXTVLCOPT:http-referrer=https://tvdiziler.tv/\n")
-            f.write(f"{b.video}\n\n")
+        f.write(content)
     os.replace(gecici, PLAYLIST)
 
 
@@ -436,13 +489,13 @@ def main() -> int:
         print(
             f"HATA: sadece {len(hazir)} kayıt bulundu (eşik {MIN_KAYIT}). "
             "Site yapısı değişmiş veya istekler engellenmiş olabilir. "
-            "Mevcut m3u8 KORUNDU.",
+            f"Mevcut {PLAYLIST} KORUNDU.",
             file=sys.stderr,
         )
         return 1
 
     yaz(hazir)
-    print(f"{len(hazir)} bölüm {PLAYLIST} dosyasına yazıldı.")
+    print(f"{len(hazir)} bölüm {PLAYLIST} dosyasının en sonuna yazıldı (diğer kanallar korundu).")
     return 0
 
 
