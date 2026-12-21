@@ -1,0 +1,53 @@
+name: tvdiziler guncelle
+
+on:
+  schedule:
+    - cron: "*/30 * * * *"   # her 30 dakikada
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: tvdiziler
+  cancel-in-progress: true
+
+jobs:
+  scrape:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Bagimliliklar
+        run: pip install requests beautifulsoup4
+
+      - name: Calistir
+        env:
+          PYTHONIOENCODING: utf-8
+        run: python tvdiziler_bot.py
+
+      - name: Degisiklik var mi?
+        id: diff
+        run: |
+          if [ -n "$(git status --porcelain tv247tr.m3u)" ]; then
+            echo "changed=true" >> $GITHUB_OUTPUT
+          else
+            echo "changed=false" >> $GITHUB_OUTPUT
+          fi
+
+      - name: Commit ve push
+        if: steps.diff.outputs.changed == 'true'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add tv247tr.m3u
+          git commit -m "chore: tv247tr m3u guncelle"
+          git pull --rebase
+          git push
