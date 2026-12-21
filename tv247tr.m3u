@@ -859,6 +859,11 @@ https://raw.githubusercontent.com/kadirsener1/catcast/refs/heads/main/catcast/fa
 https://raw.githubusercontent.com/kadirsener1/catcast/refs/heads/main/catcast/fanatikprimebizimkiler.m3u8
 #EXTINF:-1 tvg-logo="" group-title="Sinema", Fanatik Prime Avrupa Yakası
 https://raw.githubusercontent.com/kadirsener1/catcast/refs/heads/main/catcast/fanatikprimeavrupayakasi.m3u8
+
+
+#EXTINF:-1 tvg-logo="" group-title="Belgesel", NATIONAL GEOGRAPHIC-VV
+#EXTVLCOPT:http-User-Agent=vavoo/2.6
+https://vavoo.alwaysdata.net/resolver.php?url=https://vavoo.to/vavoo-iptv/play/1514492628e6d09b31660c
 #EXTINF:-1 tvg-logo="" group-title="Belgesel", NATIONAL GEOGRAPHIC-V
 #EXTVLCOPT:http-User-Agent=vavoo/2.6
 https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/vavoo/natgeo.m3u8
