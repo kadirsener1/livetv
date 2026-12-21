@@ -1,4 +1,20 @@
 #EXTM3U
+#EXTINF:-1 tvg-id="superlig_amedspor-3-0-goztepe-mac-ozeti" tvg-name="Amed Sportif Faaliyetler Göztepe" tvg-logo="https://media01.tr.beinsports.com/img/highlights/1515879.jpg" group-title="Süper Lig Özetleri",Amed Sportif Faaliyetler Göztepe (Maç Özeti)
+https://dt-vod-beinsports.akamaized.net/1/02/0777/ligtvcomtr_tauri_ozt_20262027_16_amed_goz_16h_18ara_ip.mp4?hdnts=test~hmac=2c7e463584e68e56486c0e2a12ab02f5f83671f194ddf5212e569d52c051e80c
+#EXTINF:-1 tvg-id="superlig_besiktas-3-0-caykur-rizespor-mac-ozeti" tvg-name="Beşiktaş Çaykur Rizespor" tvg-logo="https://media02.tr.beinsports.com/img/highlights/1515880.jpg" group-title="Süper Lig Özetleri",Beşiktaş Çaykur Rizespor (Maç Özeti)
+https://dt-vod-beinsports.akamaized.net/2/5f/e28f/ligtvcomtr_tauri_ozt_20262027_16_bjk_rize_16h_20ara_ip.mp4?hdnts=test~hmac=2c7e463584e68e56486c0e2a12ab02f5f83671f194ddf5212e569d52c051e80c
+#EXTINF:-1 tvg-id="superlig_galatasaray-1-1-corendon-alanyaspor-mac-ozeti" tvg-name="Galatasaray Corendon Alanyaspor" tvg-logo="https://media03.tr.beinsports.com/img/highlights/1515881.jpg" group-title="Süper Lig Özetleri",Galatasaray Corendon Alanyaspor (Maç Özeti)
+https://dt-vod-beinsports.akamaized.net/5/f6/c043/ligtvcomtr_tauri_ozt_20262027_16_gs_ala_19ara_ip.mp4?hdnts=test~hmac=2c7e463584e68e56486c0e2a12ab02f5f83671f194ddf5212e569d52c051e80c
+#EXTINF:-1 tvg-id="superlig_genclerbirligi-2-1-corumspor-mac-ozeti" tvg-name="Gençlerbirliği Arca Çorum FK" tvg-logo="https://media01.tr.beinsports.com/img/highlights/1515882.jpg" group-title="Süper Lig Özetleri",Gençlerbirliği Arca Çorum FK (Maç Özeti)
+https://dt-vod-beinsports.akamaized.net/a/c7/d947/ligtvcomtr_tauri_ozt_20262027_16_genc_cor_20ara_ip.mp4?hdnts=test~hmac=2c7e463584e68e56486c0e2a12ab02f5f83671f194ddf5212e569d52c051e80c
+#EXTINF:-1 tvg-id="superlig_istanbul-basaksehir-1-1-bsb-erzurumspor-mac-ozeti" tvg-name="İstanbul Başakşehir Erzurumspor FK" tvg-logo="https://media02.tr.beinsports.com/img/highlights/1515883.jpg" group-title="Süper Lig Özetleri",İstanbul Başakşehir Erzurumspor FK (Maç Özeti)
+https://dt-vod-beinsports.akamaized.net/2/d0/baba/ligtvcomtr_tauri_ozt_20262027_16_bas_erz_19ara_ip.mp4?hdnts=test~hmac=2c7e463584e68e56486c0e2a12ab02f5f83671f194ddf5212e569d52c051e80c
+#EXTINF:-1 tvg-id="superlig_ittifak-holding-konyaspor-1-0-eyupspor-mac-ozeti" tvg-name="Tümosan Konyaspor Eyüpspor" tvg-logo="https://media01.tr.beinsports.com/img/highlights/1515885.jpg" group-title="Süper Lig Özetleri",Tümosan Konyaspor Eyüpspor (Maç Özeti)
+https://dt-vod-beinsports.akamaized.net/4/92/c223/ligtvcomtr_tauri_ozt_20262027_16_kon_eyup_16h_19ara_ip.mp4?hdnts=test~hmac=2c7e463584e68e56486c0e2a12ab02f5f83671f194ddf5212e569d52c051e80c
+#EXTINF:-1 tvg-id="superlig_kasimpasa-0-0-fenerbahce-mac-ozeti" tvg-name="Kasımpaşa Fenerbahçe" tvg-logo="https://media03.tr.beinsports.com/img/highlights/1515884.jpg" group-title="Süper Lig Özetleri",Kasımpaşa Fenerbahçe (Maç Özeti)
+https://dt-vod-beinsports.akamaized.net/2/03/7c00/ligtvcomtr_tauri_ozt_20262027_16_kas_fb_16h_18ara_ip.mp4?hdnts=test~hmac=2c7e463584e68e56486c0e2a12ab02f5f83671f194ddf5212e569d52c051e80c
+#EXTINF:-1 tvg-id="superlig_samsunspor-1-1-gaziantep-fk-mac-ozeti" tvg-name="Samsunspor Gaziantep FK" tvg-logo="https://media02.tr.beinsports.com/img/highlights/1515886.jpg" group-title="Süper Lig Özetleri",Samsunspor Gaziantep FK (Maç Özeti)
+https://dt-vod-beinsports.akamaized.net/b/b8/6960/ligtvcomtr_tauri_ozt_20262027_16_sam_gazi_20ara_ip.mp4?hdnts=test~hmac=2c7e463584e68e56486c0e2a12ab02f5f83671f194ddf5212e569d52c051e80c
 
 #EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/12/20/HOpV6M.png" group-title="İNFO", BİLGİ
 https://clips.kick.com/clips/17/clip_01M535NWA4ZV5XGHSP0BPYRHRM/playlist.m3u8
