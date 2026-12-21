@@ -1,5 +1,13 @@
 #EXTM3U
 #EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/12/20/HOpV6M.png" group-title="İNFO", BİLGİ
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://taraftarium1095.xyz/
+#EXT-X-USER-AGENT:Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36
+#EXT-X-REFERER:https://taraftarium1095.xyz/
+#EXT-X-ORIGIN:https://taraftarium1095.xyz
+https://g1b.d72577a9dd0ec74.cfd/patron/mono.m3u8
+
+#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/12/20/HOpV6M.png" group-title="İNFO", BİLGİ
 https://clips.kick.com/clips/17/clip_01M535NWA4ZV5XGHSP0BPYRHRM/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/11/10/H33d28.png" group-title="Spor", BEİN SPORTS 1-TV
