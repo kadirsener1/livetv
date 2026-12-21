@@ -1,4 +1,4 @@
-name: Mahsun Update List
+name: Mahsun Update List_1
 on:
   workflow_dispatch: # Sadece dışarıdan gelen (Cloudflare / Manuel) tetiklemeleri kabul eder
 
