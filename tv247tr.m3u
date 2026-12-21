@@ -1,5 +1,8 @@
 #EXTM3U
 
+#EXTINF:-1 tvg-id="superlig_amedspor-3-0-goztepe-mac-ozeti" tvg-name="Amed Sportif Faaliyetler Göztepe" tvg-logo="https://media01.tr.beinsports.com/img/highlights/1515879.jpg" group-title="Süper Lig Özetleri",Amed Sportif Faaliyetler Göztepe (Maç Özeti)
+https://dt-vod-beinsports.akamaized.net/1/02/0777/ligtvcomtr_tauri_ozt_20262027_16_amed_goz_16h_18ara_ip.mp4?hdnts=test~hmac=2c7e463584e68e56486c0e2a12ab02f5f83671f194ddf5212e569d52c051e80c
+
 #EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/12/20/HOpV6M.png" group-title="İNFO", BİLGİ
 https://clips.kick.com/clips/17/clip_01M535NWA4ZV5XGHSP0BPYRHRM/playlist.m3u8
 
