@@ -1,3 +1,4 @@
 #EXTM3U
-#EXTINF:-1 group-title="Spor",TABİİ SPOR-M
+#EXT-X-VERSION:3
+#EXT-X-STREAM-INF:BANDWIDTH=2254921,FRAME-RATE=50,RESOLUTION=1280x720,CODECS="avc1.640020,mp4a.40.2"
 https://andro.fatherhasarrived.site/checklist/androstreamlivetb.m3u8
