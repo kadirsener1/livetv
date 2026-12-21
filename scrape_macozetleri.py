@@ -1,10 +1,12 @@
 #!/usr/bin/env python3
 """
-BeIN Sports Super Lig mac ozetlerini cekip macozetleri.m3u8 playlist'ini gunceller.
+BeIN Sports Super Lig mac ozetlerini cekip tv247tr.m3u playlist'inin basina ekler.
+Sadece group-title="Süper Lig Özetleri" olan eski kayitlari silip yenilerini en basa yazar,
+listedeki diger kanallara dokunmaz.
 
 Kullanim:
     python scrape_macozetleri.py
-    OUTPUT=/path/to/macozetleri.m3u8 python scrape_macozetleri.py
+    OUTPUT=/path/to/tv247tr.m3u python scrape_macozetleri.py
 """
 import html
 import json
@@ -91,60 +93,69 @@ def parse_match(path):
     return slug, tvg_id, name or slug, display, video_url or "", thumb or ""
 
 
-def is_placeholder(entry):
-    url = entry.get("url", "")
-    name = entry.get("tvg_name", "")
+def is_placeholder_url(url, name="", tvg_id=""):
     if any(m in url for m in PLACEHOLDER_MARKERS):
         return True
-    if name.startswith("Süper Lig Maçı ") and "super-lig-maci-" in entry.get("tvg_id", ""):
+    if name.startswith("Süper Lig Maçı ") and "super-lig-maci-" in tvg_id:
         return True
     return False
 
 
-def parse_existing(lines):
-    entries = []
+def filter_other_channels(lines):
+    """
+    Mevcut M3U satirlarini tarar:
+    - group-title="Süper Lig Özetleri" olan kanallari cikarir.
+    - Diger tum kanallari ve ust bilgileri (#EXTM3U vb.) korur.
+    - #EXTM3U basliginin hemen altini (ekleme noktasi) dondurur.
+    """
+    kept_lines = []
     i = 0
     n = len(lines)
+
     while i < n:
-        line = lines[i].rstrip("\n")
-        if line.lstrip().startswith("#EXTINF"):
-            tvg_id = (re.search(r'tvg-id="([^"]*)"', line) or [None, ""])[1] if False else None
-            m_id = re.search(r'tvg-id="([^"]*)"', line)
-            m_name = re.search(r'tvg-name="([^"]*)"', line)
-            m_logo = re.search(r'tvg-logo="([^"]*)"', line)
-            display = line.split(",", 1)[-1].strip() if "," in line else ""
-            j = i + 1
-            while j < n and lines[j].strip() == "":
-                j += 1
-            url = lines[j].strip() if j < n else ""
-            entries.append({
-                "tvg_id": m_id.group(1) if m_id else "",
-                "tvg_name": m_name.group(1) if m_name else "",
-                "logo": m_logo.group(1) if m_logo else "",
-                "display": display,
-                "url": url,
-            })
-            i = j + 1 if j < n else n
+        raw_line = lines[i].rstrip("\r\n")
+        stripped = raw_line.lstrip()
+
+        if stripped.startswith("#EXTINF"):
+            m_group = re.search(r'group-title="([^"]*)"', raw_line)
+            group_val = m_group.group(1) if m_group else ""
+
+            block_end = i + 1
+            while block_end < n:
+                nxt = lines[block_end].strip()
+                if nxt == "" or nxt.startswith("#"):
+                    if nxt.startswith("#EXTINF"):
+                        break
+                    block_end += 1
+                else:
+                    block_end += 1
+                    break
+
+            if group_val == GROUP:
+                i = block_end
+                continue
+            else:
+                for k in range(i, block_end):
+                    kept_lines.append(lines[k].rstrip("\r\n"))
+                i = block_end
         else:
+            kept_lines.append(raw_line)
             i += 1
-    return entries
+
+    # #EXTM3U basligi yoksa en basa ekle, varsa hemen altindan ekleme yap
+    if not kept_lines or not kept_lines[0].lstrip().startswith("#EXTM3U"):
+        kept_lines.insert(0, "#EXTM3U")
+
+    insert_idx = 1
+    return kept_lines, insert_idx
 
 
 def main():
-    out_path = os.environ.get("OUTPUT", "macozetleri.m3u8")
+    out_path = os.environ.get("OUTPUT", "tv247tr.m3u")
 
-    # load existing
-    existing_entries = []
-    if os.path.exists(out_path):
-        with open(out_path, encoding="utf-8") as f:
-            existing_entries = parse_existing(f.read().splitlines())
-
-    # keep real existing entries (drop placeholders)
-    kept = [e for e in existing_entries if not is_placeholder(e)]
-    kept_ids = {e["tvg_id"] for e in kept}
-
-    # scrape
+    # Yeni maç özetlerini çek
     new_entries = []
+    seen_ids = set()
     try:
         paths = get_summary_paths()
     except Exception as e:
@@ -157,20 +168,12 @@ def main():
         except Exception as e:
             print("ERROR parsing", path, e, file=sys.stderr)
             continue
-        if not video_url:
-            print("WARN no video url:", path, file=sys.stderr)
+        if not video_url or is_placeholder_url(video_url, name, tvg_id):
+            print("WARN no valid video url:", path, file=sys.stderr)
             continue
-        if tvg_id in kept_ids:
-            # update url/logo in case changed
-            for e in kept:
-                if e["tvg_id"] == tvg_id:
-                    e["url"] = video_url
-                    if thumb:
-                        e["logo"] = thumb
-                    e["tvg_name"] = name
-                    e["display"] = display
+        if tvg_id in seen_ids:
             continue
-        kept_ids.add(tvg_id)
+        seen_ids.add(tvg_id)
         new_entries.append({
             "tvg_id": tvg_id,
             "tvg_name": name,
@@ -179,22 +182,37 @@ def main():
             "url": video_url,
         })
 
-    # new first
-    all_entries = new_entries + kept
+    # Mevcut tv247tr.m3u dosyasını oku ve sadece Süper Lig Özetleri grubunu temizle
+    existing_lines = []
+    if os.path.exists(out_path):
+        with open(out_path, encoding="utf-8") as f:
+            existing_lines = f.read().splitlines()
 
-    # write
-    lines = ["#EXTM3U"]
-    for e in all_entries:
-        lines.append(
+    kept_lines, insert_idx = filter_other_channels(existing_lines)
+
+    # Yeni özet satırlarını oluştur
+    new_lines = []
+    for e in new_entries:
+        new_lines.append(
             '#EXTINF:-1 tvg-id="{tid}" tvg-name="{tn}" tvg-logo="{logo}" '
             'group-title="{group}",{disp}'.format(
-                tid=e["tvg_id"], tn=e["tvg_name"], logo=e["logo"],
-                group=GROUP, disp=e["display"]))
-        lines.append(e["url"])
-    content = "\n".join(lines) + "\n"
+                tid=e["tvg_id"],
+                tn=e["tvg_name"],
+                logo=e["logo"],
+                group=GROUP,
+                disp=e["display"],
+            )
+        )
+        new_lines.append(e["url"])
+
+    # Yeni özetleri #EXTM3U satırının hemen altına (listenin en başına) yerleştir
+    final_lines = kept_lines[:insert_idx] + new_lines + kept_lines[insert_idx:]
+
+    content = "\n".join(final_lines).rstrip("\n") + "\n"
     with open(out_path, "w", encoding="utf-8", newline="\n") as f:
         f.write(content)
-    print("Wrote", len(all_entries), "entries to", out_path)
+
+    print(f"Updated {out_path}: wrote {len(new_entries)} '{GROUP}' entries at top (other channels preserved).")
 
 
 if __name__ == "__main__":
