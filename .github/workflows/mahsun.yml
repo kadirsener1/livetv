@@ -1,0 +1,43 @@
+name: Mahsun Update List
+on:
+  workflow_dispatch: # Sadece dışarıdan gelen (Cloudflare / Manuel) tetiklemeleri kabul eder
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Repo Checkout
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0   # Çakışmaları önlemek için geçmişi çeker
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install requests urllib3
+
+      - name: Run script
+        run: python mahsun.py
+
+      - name: Commit and push
+        run: |
+          git config --global user.name "github-actions[bot]"
+          git config --global user.email "github-actions[bot]@users.noreply.github.com"
+          
+          # mahsun klasörü altındaki tüm değişiklikleri ekler
+          git add mahsun/
+          
+          # Eğer linklerde değişiklik yapıldıysa commit ve push yapar
+          if git diff --staged --quiet; then
+            echo "Değişiklik yok, push işlemi atlandı."
+          else
+            git commit -m "Liste Güncellendi (mahsun/) [skip ci]"
+            git pull --rebase origin main
+            git push origin main
+          fi
