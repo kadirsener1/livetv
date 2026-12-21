@@ -179,6 +179,10 @@ if __name__ == "__main__":
             "url": "https://vavoo1.magnitude.workers.dev/play/beinsports1hd"
         },
         {
+            "ad": "beinsports1hd",
+            "url": "https://vavoo1.magnitude.workers.dev/play/beinsporthaber"
+        },
+        {
             "ad": "ssport1",
             "url": "https://vavoo1.magnitude.workers.dev/play/ssport1"
         },
