@@ -183,7 +183,10 @@ def save_channels_to_m3u8(output_dir, channel_streams):
 
         with open(file_path, "w", encoding="utf-8") as f:
             f.write("#EXTM3U\n")
-            f.write(f'#EXTINF:-1 group-title="Spor",{cname}\n')
+            f.write("#EXT-X-VERSION:3\n")
+            f.write(
+                '#EXT-X-STREAM-INF:BANDWIDTH=2254921,FRAME-RATE=50,RESOLUTION=1280x720,CODECS="avc1.640020,mp4a.40.2"\n'
+            )
             f.write(f"{stream_url.strip()}\n")
 
         created_count += 1
