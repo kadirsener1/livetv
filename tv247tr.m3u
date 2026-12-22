@@ -1,6 +1,6 @@
 #EXTM3U
 
-#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/12/20/HOpV6M.png" group-title="İNFO", BİLGİ
+#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/12/20/HOpV6M.png" group-title="ⓘ İNFO", BİLGİ
 https://clips.kick.com/clips/17/clip_01M535NWA4ZV5XGHSP0BPYRHRM/playlist.m3u8
 
 #EXTINF:-1 tvg-id="superlig_amedspor-3-0-goztepe-mac-ozeti" tvg-name="Amed Sportif Faaliyetler Göztepe" tvg-logo="https://resmim.net/cdn/2026/12/22/HQqy8k.png" group-title="Süper Lig Özetleri",Amed Sportif Faaliyetler Göztepe (Maç Özeti)
@@ -163,71 +163,71 @@ https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/mahsun/BEIN
 #EXTINF:-1 tvg-logo="" group-title="⚽ SPOR KANALLARI", ----------------
 https://
 
-#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/12/20/HOFfmx.png" group-title="S Sport",S SPORT 1-Mİ
+#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/12/20/HOFfmx.png" group-title="⚽ S SPORT KANALLARI",S SPORT 1-Mİ
 #EXTVLCOPT:http-referrer=https://macizle1.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/maciz/S%20SPORT%201.m3u8
 
-#EXTINF:-1 tvg-id="s-sport" tvg-logo="https://resmim.net/cdn/2026/12/20/HOFfmx.png" group-title="S Sport",S SPORT-A
+#EXTINF:-1 tvg-id="s-sport" tvg-logo="https://resmim.net/cdn/2026/12/20/HOFfmx.png" group-title="⚽ S SPORT KANALLARI",S SPORT-A
 https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/atom/s-sport.m3u8
 
-#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/12/20/HOFfmx.png" group-title="S Sport", S SPORT 1-M
+#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/12/20/HOFfmx.png" group-title="⚽ S SPORT KANALLARI", S SPORT 1-M
 #EXTVLCOPT:http-referrer=https://mahsunsports34.xyz/
 https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/mahsun/S%20SPORT%201-M.m3u8
 
-#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/12/20/HOFfmx.png" group-title="S Sport",S SPORT 1-V
+#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/12/20/HOFfmx.png" group-title="⚽ S SPORT KANALLARI",S SPORT 1-V
 #EXTVLCOPT:http-User-Agent=vavoo/2.6
 https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/vavoo/ssport1.m3u8
 
-#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/12/20/HOFfmx.png" group-title="S Sport",S SPORT 1-VY0
+#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/12/20/HOFfmx.png" group-title="⚽ S SPORT KANALLARI",S SPORT 1-VY0
 #EXTVLCOPT:http-User-Agent=vavoo/2.6
 https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/vavoo/ssport1y0.m3u8
 
-#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/12/20/HOFfmx.png" group-title="S Sport",S SPORT 1-VY1
+#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/12/20/HOFfmx.png" group-title="⚽ S SPORT KANALLARI",S SPORT 1-VY1
 #EXTVLCOPT:http-User-Agent=vavoo/2.6
 https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/vavoo/ssport1y1.m3u8
 
-#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/12/20/HOFfmx.png" group-title="S Sport",S SPORT 1-VY2
+#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/12/20/HOFfmx.png" group-title="⚽ S SPORT KANALLARI",S SPORT 1-VY2
 #EXTVLCOPT:http-User-Agent=vavoo/2.6
 https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/vavoo/ssport1y2.m3u8
 
-#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/12/20/HOFfmx.png" group-title="S Sport",S SPORT 1-VY3
+#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/12/20/HOFfmx.png" group-title="⚽ S SPORT KANALLARI",S SPORT 1-VY3
 #EXTVLCOPT:http-User-Agent=vavoo/2.6
 https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/vavoo/ssport1y3.m3u8
-#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/12/20/HOFfmx.png" group-title="S Sport",S SPORT 1-VY4
+#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/12/20/HOFfmx.png" group-title="⚽ S SPORT KANALLARI",S SPORT 1-VY4
 #EXTVLCOPT:http-User-Agent=vavoo/2.6
 https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/vavoo/ssport1y4.m3u8
-#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/12/20/HOFfmx.png" group-title="S Sport",S SPORT 1-VY5
+#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/12/20/HOFfmx.png" group-title="⚽ S SPORT KANALLARI",S SPORT 1-VY5
 #EXTVLCOPT:http-User-Agent=vavoo/2.6
 https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/vavoo/ssport1y5.m3u8
 
-#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/12/20/HOFfmx.png" group-title="S Sport",S SPORT 1-VY6
+#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/12/20/HOFfmx.png" group-title="⚽ S SPORT KANALLARI",S SPORT 1-VY6
 #EXTVLCOPT:http-User-Agent=vavoo/2.6
 https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/vavoo/ssport1y6.m3u8
 
 
 
-#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/12/20/HOFfmx.png" group-title="S Sport",S SPORT PLUS-Mİ
+#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/12/20/HOFfmx.png" group-title="⚽ S SPORT KANALLARI",S SPORT PLUS-Mİ
 #EXTVLCOPT:http-referrer=https://macizle1.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/maciz/S%20SPORT%20PLUS.m3u8
 
-#EXTINF:-1 tvg-logo="" group-title="S Sport", ----------------
+#EXTINF:-1 tvg-logo="" group-title="⚽ S SPORT KANALLARI", ----------------
 https://
 
-#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/12/20/HOFX7G.png" group-title="S Sport",S SPORT 2-Mİ
+#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/12/20/HOFX7G.png" group-title="⚽ S SPORT KANALLARI",S SPORT 2-Mİ
 #EXTVLCOPT:http-referrer=https://macizle1.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/maciz/S%20SPORT%202.m3u8
 
-#EXTINF:-1 tvg-id="s-sport-2" tvg-logo="https://resmim.net/cdn/2026/12/20/HOFX7G.png" group-title="S Sport",S SPORT 2-A
+#EXTINF:-1 tvg-id="s-sport-2" tvg-logo="https://resmim.net/cdn/2026/12/20/HOFX7G.png" group-title="⚽ S SPORT KANALLARI",S SPORT 2-A
 https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/atom/s-sport-2.m3u8
 
-#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/12/20/HOFX7G.png" group-title="S Sport", S SPORT 2-M
+#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/12/20/HOFX7G.png" group-title="⚽ S SPORT KANALLARI", S SPORT 2-M
 #EXTVLCOPT:http-referrer=https://mahsunsports34.xyz/
 https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/mahsun/S%20SPORT%202-M.m3u8
 
-#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/12/20/HOFX7G.png" group-title="S Sport", S SPORT 2-V
+#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/12/20/HOFX7G.png" group-title="⚽ S SPORT KANALLARI", S SPORT 2-V
 #EXTVLCOPT:http-User-Agent=vavoo/2.6
 https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/vavoo/ssport2.m3u8
 
@@ -339,57 +339,57 @@ https://
 #EXTVLCOPT:http-User-Agent=vavoo/2.6
 https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/vavoo/idmantv.m3u8
 
-#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/12/20/HOqY0H.png" group-title="TR Spor", TRT SPOR*
+#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/12/20/HOqY0H.png" group-title="⚽ TR SPOR KANALLARI", TRT SPOR*
 https://tv-trtspor1.medya.trt.com.tr/master_1080.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/VWygoj9.png" group-title="TR Spor", TRT SPOR YILDIZ
+#EXTINF:-1 tvg-logo="https://i.imgur.com/VWygoj9.png" group-title="⚽ TR SPOR KANALLARI", TRT SPOR YILDIZ
 https://tv-trtspor2.medya.trt.com.tr/master_1440p.m3u8
-#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/12/20/HOqSKk.png" group-title="TR Spor", BEİN SPORTS HABER-V
+#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/12/20/HOqSKk.png" group-title="⚽ TR SPOR KANALLARI", BEİN SPORTS HABER-V
 https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/vavoo/beinsporthaber.m3u8
-#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/12/20/HOqSKk.png" group-title="TR Spor", BEİN SPORTS HABER-FBX
+#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/12/20/HOqSKk.png" group-title="⚽ TR SPOR KANALLARI", BEİN SPORTS HABER-FBX
 https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/beinsportshaber.m3u8
-#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/12/20/HOqXjT.png" group-title="TR Spor", A SPOR
+#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/12/20/HOqXjT.png" group-title="⚽ TR SPOR KANALLARI", A SPOR
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/aspor/aspor.m3u8
-#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/12/20/HOqXjT.png" group-title="TR Spor",A SPOR-MİM
+#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/12/20/HOqXjT.png" group-title="⚽ TR SPOR KANALLARI",A SPOR-MİM
 #EXTVLCOPT:http-referrer=https://macizle1.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/maciz/A%20SPOR.m3u8
 
-#EXTINF:-1 tvg-id="a-spor" tvg-logo="https://resmim.net/cdn/2026/12/20/HOqXjT.png" group-title="TR Spor",A SPOR-A
+#EXTINF:-1 tvg-id="a-spor" tvg-logo="https://resmim.net/cdn/2026/12/20/HOqXjT.png" group-title="⚽ TR SPOR KANALLARI",A SPOR-A
 https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/atom/a-spor.m3u8
 
-#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/12/20/HOq3kQ.png" group-title="TR Spor", TİVİBU SPOR
+#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/12/20/HOq3kQ.png" group-title="⚽ TR SPOR KANALLARI", TİVİBU SPOR
 https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/tivibusporhd.m3u8
 
 
-#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/12/20/HOq3kQ.png" group-title="TR Spor", TİVİBU SPOR-M
+#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/12/20/HOq3kQ.png" group-title="⚽ TR SPOR KANALLARI", TİVİBU SPOR-M
 #EXTVLCOPT:http-referrer=https://mahsunsports34.xyz/
 https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/mahsun/TİVİBU%20SPOR-M.m3u8
 
-#EXTINF:-1 tvg-logo="https://www.htspor.com/images/manifest/social-share-logo.png" group-title="TR Spor", HT Spor
+#EXTINF:-1 tvg-logo="https://www.htspor.com/images/manifest/social-share-logo.png" group-title="⚽ TR SPOR KANALLARI", HT Spor
 https://ciner.daioncdn.net/ht-spor/ht-spor.m3u8?app=web
-#EXTINF:-1 tvg-logo="" group-title="TR Spor", SIFIR TV
+#EXTINF:-1 tvg-logo="" group-title="⚽ TR SPOR KANALLARI", SIFIR TV
 https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/sifirtvhd.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/CYTEuoR.png" group-title="TR Spor", Ekol Sports
+#EXTINF:-1 tvg-logo="https://i.imgur.com/CYTEuoR.png" group-title="⚽ TR SPOR KANALLARI", Ekol Sports
 https://ekoltv-live.ercdn.net/ekolsport/ekolsport_1080p.m3u8?autoplay=1
-#EXTINF:-1 tvg-logo="https://i.imgur.com/qBVqtYd.png" group-title="TR Spor", FB tv
+#EXTINF:-1 tvg-logo="https://i.imgur.com/qBVqtYd.png" group-title="⚽ TR SPOR KANALLARI", FB tv
 https://fbtv.fenerbahce.org/fenerbahcetv.stream/chunklist.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/3zHdkYG.png" group-title="TR Spor", Tjk Tv
+#EXTINF:-1 tvg-logo="https://i.imgur.com/3zHdkYG.png" group-title="⚽ TR SPOR KANALLARI", Tjk Tv
 https://tjktv-live.tjk.org/tjktv.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/3zHdkYG.png" group-title="TR Spor", Tjk Tv2
+#EXTINF:-1 tvg-logo="https://i.imgur.com/3zHdkYG.png" group-title="⚽ TR SPOR KANALLARI", Tjk Tv2
 https://tjktv-live.tjk.org/tjktv2/tjktv2.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/3zHdkYG.png" group-title="TR Spor", TAY TV
+#EXTINF:-1 tvg-logo="https://i.imgur.com/3zHdkYG.png" group-title="⚽ TR SPOR KANALLARI", TAY TV
 https://duhnet.hipodrom.com/S2/HLS_LIVE/mislitaynp/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/qBVqtYd.png" group-title="TR Spor", Bric ve Satranc
+#EXTINF:-1 tvg-logo="https://i.imgur.com/qBVqtYd.png" group-title="⚽ TR SPOR KANALLARI", Bric ve Satranc
 http://139.162.182.79/live/test/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/3zHdkYG.png" group-title="TR Spor", FİFA +
+#EXTINF:-1 tvg-logo="https://i.imgur.com/3zHdkYG.png" group-title="⚽ TR SPOR KANALLARI", FİFA +
 https://a62dad94.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWV1X0ZJRkFQbHVzRW5nbGlzaF9ITFM/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/3zHdkYG.png" group-title="TR Spor", RED BULL TV
+#EXTINF:-1 tvg-logo="https://i.imgur.com/3zHdkYG.png" group-title="⚽ TR SPOR KANALLARI", RED BULL TV
 https://freqsyndlin.redbull.com/1723/rbtv/hls/master/playlist_1920x1080.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/3zHdkYG.png" group-title="TR Spor", HORSE&COUNTRY EN
+#EXTINF:-1 tvg-logo="https://i.imgur.com/3zHdkYG.png" group-title="⚽ TR SPOR KANALLARI", HORSE&COUNTRY EN
 https://hnc-free-viewlift.amagi.tv/playlist720_p.m3u8
-#EXTINF:-1 group-title="TR Spor" tvg-logo="https://i.imgur.com/FabFP5A.png" tvg-id="Dummy" , Trace Sports Stars
+#EXTINF:-1 group-title="⚽ TR SPOR KANALLARI" tvg-logo="https://i.imgur.com/FabFP5A.png" tvg-id="Dummy" , Trace Sports Stars
 https://lightning-tracesport-samsungau.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/3zHdkYG.png" group-title="TR Spor", Fight Box
+#EXTINF:-1 tvg-logo="https://i.imgur.com/3zHdkYG.png" group-title="⚽ TR SPOR KANALLARI", Fight Box
 http://iptv.prosto.tv:7000/ch118/video.m3u8
 
 
@@ -577,58 +577,58 @@ https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/vavoo/beins
 
 
 
-#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/10/28/HwtvL2.png" group-title="Ulusal", TRT 1 2K
+#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/10/28/HwtvL2.png" group-title="🌐 ULUSAL KANALLAR", TRT 1 2K
 https://tv-trt1.medya.trt.com.tr/master_1440.m3u8
-#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/10/28/HwtvL2.png" group-title="Ulusal", TRT 1 FHD
+#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/10/28/HwtvL2.png" group-title="🌐 ULUSAL KANALLAR", TRT 1 FHD
 https://tv-trt1.medya.trt.com.tr/master_1080.m3u8
-#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/10/28/HwtvL2.png" group-title="Ulusal", TRT 1 HD
+#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/10/28/HwtvL2.png" group-title="🌐 ULUSAL KANALLAR", TRT 1 HD
 https://tv-trt1.medya.trt.com.tr/master_720.m3u8
-#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/10/28/Hwt218.png" group-title="Ulusal", TRT 2
+#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/10/28/Hwt218.png" group-title="🌐 ULUSAL KANALLAR", TRT 2
 https://tv-trt2.medya.trt.com.tr/master_1080.m3u8
-#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/10/28/Hwxg3Q.png" group-title="Ulusal", Kanal D
+#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/10/28/Hwxg3Q.png" group-title="🌐 ULUSAL KANALLAR", Kanal D
 https://ackaxsqacw.turknet.ercdn.net/ozfkfbbjba/kanald/kanald_1080p.m3u8
-#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/12/21/HQO2Yc.png" group-title="Ulusal", ATV
+#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/12/21/HQO2Yc.png" group-title="🌐 ULUSAL KANALLAR", ATV
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/atv/atv.m3u8
 
-#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/12/21/HQO2Yc.png" group-title="Ulusal", ATV FHD-V
+#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/12/21/HQO2Yc.png" group-title="🌐 ULUSAL KANALLAR", ATV FHD-V
 #EXTVLCOPT:http-User-Agent=vavoo/2.6
 https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/vavoo/atv.m3u8
-#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/12/21/HQO2Yc.png" group-title="Ulusal", ATV FHD-V2
+#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/12/21/HQO2Yc.png" group-title="🌐 ULUSAL KANALLAR", ATV FHD-V2
 #EXTVLCOPT:http-User-Agent=vavoo/2.6
 https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/vavoo/atv2.m3u8
-#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/12/21/HQOv6R.png" group-title="Ulusal", Show Tv
+#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/12/21/HQOv6R.png" group-title="🌐 ULUSAL KANALLAR", Show Tv
 https://rmtftbjlne.turknet.ercdn.net/bpeytmnqyp/showtv/showtv_1080p.m3u8
-#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/10/28/Hwx7EZ.png" group-title="Ulusal", Star Tv
+#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/10/28/Hwx7EZ.png" group-title="🌐 ULUSAL KANALLAR", Star Tv
 http://dygvideo.dygdigital.com/live/hls/startv4puhu?m3u8
-#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/10/28/HwxrDR.png" group-title="Ulusal", Now Tv
+#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/10/28/HwxrDR.png" group-title="🌐 ULUSAL KANALLAR", Now Tv
 https://uycyyuuzyh.turknet.ercdn.net/nphindgytw/nowtv/nowtv_720p.m3u8
-#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/10/28/HwxrDR.png" group-title="Ulusal", Now Tv-FBX
+#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/10/28/HwxrDR.png" group-title="🌐 ULUSAL KANALLAR", Now Tv-FBX
 https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/nowhd.m3u8
-#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/10/28/HwxrDR.png" group-title="Ulusal", NOW FHD-V
+#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/10/28/HwxrDR.png" group-title="🌐 ULUSAL KANALLAR", NOW FHD-V
 #EXTVLCOPT:http-User-Agent=vavoo/2.6
 https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/vavoo/now.m3u8
-#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/10/28/HwxrDR.png" group-title="Ulusal", NOW FHD-V2
+#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/10/28/HwxrDR.png" group-title="🌐 ULUSAL KANALLAR", NOW FHD-V2
 #EXTVLCOPT:http-User-Agent=vavoo/2.6
 https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/vavoo/now2.m3u8
-#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/10/29/HCY8Hy.png" group-title="Ulusal", Tv 8
+#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/10/29/HCY8Hy.png" group-title="🌐 ULUSAL KANALLAR", Tv 8
 https://tv8.daioncdn.net/tv8/tv8_1080p.m3u8?&sid=7uwoyq6usvp2&app=7ddc255a-ef47-4e81-ab14-c0e5f2949788&ce=2
-#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/10/29/HCYk8R.png" group-title="Ulusal", TV 8.5
+#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/10/29/HCYk8R.png" group-title="🌐 ULUSAL KANALLAR", TV 8.5
 https://tv8.daioncdn.net/tv8bucuk/tv8bucuk_480p.m3u8?&sid=7tra76g4cefx&app=bf58ab52-4865-4c81-b223-26b41009801e&ce=3
-#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/c/ce/Kanal_7_logosu.png" group-title="Ulusal", Kanal 7
+#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/c/ce/Kanal_7_logosu.png" group-title="🌐 ULUSAL KANALLAR", Kanal 7
 https://yurhnwtpys.turknet.ercdn.net/cvmbjbpmdx/kanal7/kanal7_1080p.m3u8
-#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/12/21/HQOF0q.png" group-title="Ulusal", BEYAZ TV
+#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/12/21/HQOF0q.png" group-title="🌐 ULUSAL KANALLAR", BEYAZ TV
 https://beyaztv-live.daioncdn.net/beyaztv/beyaztv_1080p.m3u8
-#EXTINF:-1 tvg-logo="" group-title="Ulusal", DMAX
+#EXTINF:-1 tvg-logo="" group-title="🌐 ULUSAL KANALLAR", DMAX
 https://dogus.daioncdn.net/dmax/dmax.m3u8?ce=3&app=5a02c599-d17e-4982-9b04-090934d51af7&token=dUtLcFk4TkM1YjBOWlFIa1huL0UrMUYvcjhEcStnVU1TZUpsOVo5QXV4ST0=.m3u8
-#EXTINF:-1 tvg-logo="" group-title="Ulusal", TLC TV
+#EXTINF:-1 tvg-logo="" group-title="🌐 ULUSAL KANALLAR", TLC TV
 https://dogus.daioncdn.net/tlc/tlc.m3u8?ce=3&app=1aca0aa1-06e3-41ff-a8e5-38d7df475469&token=V1JHMUZBdGFOV0k2d2szUm5hVzA4RFdmejliTEVnQkZEQWNEN29qNzJ6Yz0=.m3u8
-#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/12/21/HQQZln.png" group-title="Ulusal", Tv 360
+#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/12/21/HQQZln.png" group-title="🌐 ULUSAL KANALLAR", Tv 360
 https://turkmedya-live.ercdn.net/tv360/tv360.m3u8
-#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/12/21/HQQMvj.png" group-title="Ulusal", A2
+#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/12/21/HQQMvj.png" group-title="🌐 ULUSAL KANALLAR", A2
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/a2tv/a2tv_1080p.m3u8
-#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/c/ce/Kanal_7_logosu.png" group-title="Ulusal", TEVE2
+#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/c/ce/Kanal_7_logosu.png" group-title="🌐 ULUSAL KANALLAR", TEVE2
 https://demiroren.daioncdn.net/teve2/teve2.m3u8?ce=3&app=6aab838a-437e-4a1b-bbd0-e30f79cdbbbd&
-#EXTINF:-1 tvg-id="39" tvg-logo="https://feo.kablowebtv.com/resize/168A635D265A4328C2883FB4CD8FF/0/0/Vod/HLS/00a59236-8875-4555-a97c-94b7633e14fa.png" group-title="Ulusal", TRT GENÇ
+#EXTINF:-1 tvg-id="39" tvg-logo="https://feo.kablowebtv.com/resize/168A635D265A4328C2883FB4CD8FF/0/0/Vod/HLS/00a59236-8875-4555-a97c-94b7633e14fa.png" group-title="🌐 ULUSAL KANALLAR", TRT GENÇ
 https://tv-trtgenc.medya.trt.com.tr/master.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/6b/TRT_Haber_logosu_%282013-2020%29.png" group-title="📰 HABER KANALLARI", TRT HABER
 https://tv-trthaber.medya.trt.com.tr/master.m3u8
@@ -735,189 +735,189 @@ https://603c568fccdf5.streamlock.net/live2/dhaweb2/playlist.m3u8
 https://live01.iha.tv/webabone/live/chunks.m3u8
 #EXTINF:-1 tvg-logo="https://vipotv.com/wp-content/uploads/2019/05/24tv.png" group-title="📰 HABER KANALLARI", İHA 2
 https://live01.iha.tv/webabone/live2/chunks.m3u8
-#EXTINF:-1 tvg-id="1" tvg-logo="https://feo.kablowebtv.com/resize/168A635D265A4328C2883FB4CD8FF/0/0/Vod/HLS/22c5fe05-d70b-4c68-98fb-03bae4870e81.png" group-title="Sinema", Sinema Tv
+#EXTINF:-1 tvg-id="1" tvg-logo="https://feo.kablowebtv.com/resize/168A635D265A4328C2883FB4CD8FF/0/0/Vod/HLS/22c5fe05-d70b-4c68-98fb-03bae4870e81.png" group-title="🎬 SİNEMA KANALLARI", Sinema Tv
 http://65.108.239.207/sinema/index.m3u8
-#EXTINF:-1 tvg-id="1" tvg-logo="https://itv224226.tmp.tivibu.com.tr:6430/images/poster/20250801839032.png" group-title="Sinema", Sinema Tv 2
+#EXTINF:-1 tvg-id="1" tvg-logo="https://itv224226.tmp.tivibu.com.tr:6430/images/poster/20250801839032.png" group-title="🎬 SİNEMA KANALLARI", Sinema Tv 2
 http://65.108.239.207/sinema2/index.m3u8
-#EXTINF:-1 tvg-id="2" tvg-logo="https://feo.kablowebtv.com/resize/168A635D265A4328C2883FB4CD8FF/500/500/channels/logos/bd434731-0e47-4a37-997e-49f71340fcc6.png" group-title="Sinema", Sinema Aksiyon
+#EXTINF:-1 tvg-id="2" tvg-logo="https://feo.kablowebtv.com/resize/168A635D265A4328C2883FB4CD8FF/500/500/channels/logos/bd434731-0e47-4a37-997e-49f71340fcc6.png" group-title="🎬 SİNEMA KANALLARI", Sinema Aksiyon
 http://65.108.239.207/sinemaaksiyon/index.m3u8
-#EXTINF:-1 tvg-id="sinemaaksiyon2" tvg-logo="https://img.dsmartgo.com.tr/content/M/RG/22895/Thumbnail.png" tvg-name="Sinema Aksiyon 2" group-title="Sinema", Sinema Aksiyon 2
+#EXTINF:-1 tvg-id="sinemaaksiyon2" tvg-logo="https://img.dsmartgo.com.tr/content/M/RG/22895/Thumbnail.png" tvg-name="Sinema Aksiyon 2" group-title="🎬 SİNEMA KANALLARI", Sinema Aksiyon 2
 http://65.108.239.207/sinemaaksiyon2/index.m3u8
-#EXTINF:-1 tvg-id="3" tvg-logo="https://feo.kablowebtv.com/resize/168A635D265A4328C2883FB4CD8FF/500/500/channels/logos/ae3d90a0-37ee-4e48-a6bc-1375e5f1329a.png" group-title="Sinema", Sinema Yerli
+#EXTINF:-1 tvg-id="3" tvg-logo="https://feo.kablowebtv.com/resize/168A635D265A4328C2883FB4CD8FF/500/500/channels/logos/ae3d90a0-37ee-4e48-a6bc-1375e5f1329a.png" group-title="🎬 SİNEMA KANALLARI", Sinema Yerli
 http://65.108.239.207/sinemayerli/index.m3u8
-#EXTINF:-1 tvg-id="4" tvg-logo="https://feo.kablowebtv.com/resize/168A635D265A4328C2883FB4CD8FF/500/500/channels/logos/c8283b71-81f8-4fc6-8e48-6bb8f7f49ad7.png" group-title="Sinema", Sinema Aile
+#EXTINF:-1 tvg-id="4" tvg-logo="https://feo.kablowebtv.com/resize/168A635D265A4328C2883FB4CD8FF/500/500/channels/logos/c8283b71-81f8-4fc6-8e48-6bb8f7f49ad7.png" group-title="🎬 SİNEMA KANALLARI", Sinema Aile
 http://65.108.239.207/sinemaaile/index.m3u8
-#EXTINF:-1 tvg-id="5" tvg-logo="https://feo.kablowebtv.com/resize/168A635D265A4328C2883FB4CD8FF/500/500/channels/logos/8d9fbebd-cade-492d-9cb4-6522cb558794.png" group-title="Sinema", Sinema 1001
+#EXTINF:-1 tvg-id="5" tvg-logo="https://feo.kablowebtv.com/resize/168A635D265A4328C2883FB4CD8FF/500/500/channels/logos/8d9fbebd-cade-492d-9cb4-6522cb558794.png" group-title="🎬 SİNEMA KANALLARI", Sinema 1001
 http://65.108.239.207/sinema1001/index.m3u8
-#EXTINF:-1 tvg-id="5" tvg-logo="https://itv224226.tmp.tivibu.com.tr:6430/images/poster/20250801838773.png" group-title="Sinema", Sinema 1002
+#EXTINF:-1 tvg-id="5" tvg-logo="https://itv224226.tmp.tivibu.com.tr:6430/images/poster/20250801838773.png" group-title="🎬 SİNEMA KANALLARI", Sinema 1002
 http://65.108.239.207/sinema1002/index.m3u8
-#EXTINF:-1 tvg-id="6" tvg-logo="https://feo.kablowebtv.com/resize/168A635D265A4328C2883FB4CD8FF/500/500/channels/logos/4145ea10-96ad-400d-8870-f22a075f4add.png" group-title="Sinema", Sinema Komedi
+#EXTINF:-1 tvg-id="6" tvg-logo="https://feo.kablowebtv.com/resize/168A635D265A4328C2883FB4CD8FF/500/500/channels/logos/4145ea10-96ad-400d-8870-f22a075f4add.png" group-title="🎬 SİNEMA KANALLARI", Sinema Komedi
 http://65.108.239.207/sinemakomedi/index.m3u8
-#EXTINF:-1 tvg-id="sinemaaile2" tvg-logo="https://mediacms01.digiturkplay.com/channel_logo/Bein_Movies_Action_HD_yeni.png" tvg-name="Sinema Aile 2" group-title="Sinema", Bein Movies Action HD
+#EXTINF:-1 tvg-id="sinemaaile2" tvg-logo="https://mediacms01.digiturkplay.com/channel_logo/Bein_Movies_Action_HD_yeni.png" tvg-name="Sinema Aile 2" group-title="🎬 SİNEMA KANALLARI", Bein Movies Action HD
 http://65.108.239.207/bsaction1/index.m3u8
-#EXTINF:-1 tvg-id="72" tvg-name="BS STARS" tvg-logo="https://mediacms01.digiturkplay.com/channel_logo/Bein_Movies_Stars_HD_yeni.png" group-title="Sinema", Bein Movies Stars HD
+#EXTINF:-1 tvg-id="72" tvg-name="BS STARS" tvg-logo="https://mediacms01.digiturkplay.com/channel_logo/Bein_Movies_Stars_HD_yeni.png" group-title="🎬 SİNEMA KANALLARI", Bein Movies Stars HD
 http://65.108.239.207/bsstars/index.m3u8?token=WbvG4CpE9S4KI8vmXLtsQw&tms=1771162595
-#EXTINF:-1 tvg-id="filmscreen" tvg-logo="https://mediacms01.digiturkplay.com/channel_logo/Bein_Movies_Family_HD_yeni.png" tvg-name="Film Screen (Aktif)" group-title="Sinema", Bein Movies Family HD
+#EXTINF:-1 tvg-id="filmscreen" tvg-logo="https://mediacms01.digiturkplay.com/channel_logo/Bein_Movies_Family_HD_yeni.png" tvg-name="Film Screen (Aktif)" group-title="🎬 SİNEMA KANALLARI", Bein Movies Family HD
 http://65.108.239.207/bsfamily/index.m3u8
-#EXTINF:-1 tvg-id="epicdrama" tvg-logo="https://mediacms01.digiturkplay.com/channel_logo/Bein_Movies_Premiere_HD_yeni.png" tvg-name="Epic Drama (Devre Dışı)" group-title="Sinema", Bein Movies Premiere HD
+#EXTINF:-1 tvg-id="epicdrama" tvg-logo="https://mediacms01.digiturkplay.com/channel_logo/Bein_Movies_Premiere_HD_yeni.png" tvg-name="Epic Drama (Devre Dışı)" group-title="🎬 SİNEMA KANALLARI", Bein Movies Premiere HD
 http://65.108.239.207/bspremier1/index.m3u8
-#EXTINF:-1 tvg-id="sinemakomedi2" tvg-logo="https://mediacms01.digiturkplay.com/channel_logo/Bein_Movies_Turk_HD_yeni.png"" tvg-name="Sinema Komedi 2" group-title="Sinema", Bein Movies Turk HD
+#EXTINF:-1 tvg-id="sinemakomedi2" tvg-logo="https://mediacms01.digiturkplay.com/channel_logo/Bein_Movies_Turk_HD_yeni.png"" tvg-name="Sinema Komedi 2" group-title="🎬 SİNEMA KANALLARI", Bein Movies Turk HD
 http://65.108.239.207/bsturk/index.m3u8
-#EXTINF:-1 tvg-id="73" tvg-name="Bein Series HD" tvg-logo="https://w1.pngwing.com/pngs/910/513/png-transparent-network-bein-series-logo-bein-channels-network-bein-media-group-bein-sports-1-lyngsat-organization.png" group-title="Sinema", Bein Series 1 HD
+#EXTINF:-1 tvg-id="73" tvg-name="Bein Series HD" tvg-logo="https://w1.pngwing.com/pngs/910/513/png-transparent-network-bein-series-logo-bein-channels-network-bein-media-group-bein-sports-1-lyngsat-organization.png" group-title="🎬 SİNEMA KANALLARI", Bein Series 1 HD
 http://65.108.239.207/bsseries1/index.m3u8
-#EXTINF:-1 tvg-id="73" tvg-name="Bein Series HD" tvg-logo="https://w1.pngwing.com/pngs/910/513/png-transparent-network-bein-series-logo-bein-channels-network-bein-media-group-bein-sports-1-lyngsat-organization.png" group-title="Sinema", Bein Series 2 HD
+#EXTINF:-1 tvg-id="73" tvg-name="Bein Series HD" tvg-logo="https://w1.pngwing.com/pngs/910/513/png-transparent-network-bein-series-logo-bein-channels-network-bein-media-group-bein-sports-1-lyngsat-organization.png" group-title="🎬 SİNEMA KANALLARI", Bein Series 2 HD
 http://65.108.239.207/bsseries2/index.m3u8
-#EXTINF:-1 tvg-id="73" tvg-name="Bein Series HD" tvg-logo="https://w1.pngwing.com/pngs/910/513/png-transparent-network-bein-series-logo-bein-channels-network-bein-media-group-bein-sports-1-lyngsat-organization.png" group-title="Sinema", Bein Series 3 HD
+#EXTINF:-1 tvg-id="73" tvg-name="Bein Series HD" tvg-logo="https://w1.pngwing.com/pngs/910/513/png-transparent-network-bein-series-logo-bein-channels-network-bein-media-group-bein-sports-1-lyngsat-organization.png" group-title="🎬 SİNEMA KANALLARI", Bein Series 3 HD
 http://65.108.239.207/bsseries3/index.m3u8
-#EXTINF:-1 tvg-id="73" tvg-name="Bein Series HD" tvg-logo="https://w1.pngwing.com/pngs/910/513/png-transparent-network-bein-series-logo-bein-channels-network-bein-media-group-bein-sports-1-lyngsat-organization.png" group-title="Sinema", Bein Series 4 HD
+#EXTINF:-1 tvg-id="73" tvg-name="Bein Series HD" tvg-logo="https://w1.pngwing.com/pngs/910/513/png-transparent-network-bein-series-logo-bein-channels-network-bein-media-group-bein-sports-1-lyngsat-organization.png" group-title="🎬 SİNEMA KANALLARI", Bein Series 4 HD
 http://65.108.239.207/bsseries4/index.m3u8
-#EXTINF:-1 tvg-id="70" tvg-name="BS BOX OFFİCE 1" tvg-logo="https://www.digiturkburada.com.tr/kanal3/kanal-buyuk/bein-box-office-1-hd-buyuk.png" group-title="Sinema", BS BOX OFFİCE 1
+#EXTINF:-1 tvg-id="70" tvg-name="BS BOX OFFİCE 1" tvg-logo="https://www.digiturkburada.com.tr/kanal3/kanal-buyuk/bein-box-office-1-hd-buyuk.png" group-title="🎬 SİNEMA KANALLARI", BS BOX OFFİCE 1
 http://65.108.239.207/box1/index.m3u8
-#EXTINF:-1 tvg-id="69" tvg-name="BS BOX OFFİCE 2" tvg-logo="https://www.digiturkburada.com.tr/kanal3/kanal-buyuk/bein-box-office-2-hd-buyuk.png" group-title="Sinema", BS BOX OFFİCE 2
+#EXTINF:-1 tvg-id="69" tvg-name="BS BOX OFFİCE 2" tvg-logo="https://www.digiturkburada.com.tr/kanal3/kanal-buyuk/bein-box-office-2-hd-buyuk.png" group-title="🎬 SİNEMA KANALLARI", BS BOX OFFİCE 2
 http://65.108.239.207/box2/index.m3u8
-#EXTINF:-1 tvg-id="68" tvg-name="BS BOX OFFİCE 3" tvg-logo="https://www.digiturkburada.com.tr/kanal3/kanal-buyuk/bein-box-office-3-hd-buyuk.png" group-title="Sinema", BS BOX OFFİCE 3
+#EXTINF:-1 tvg-id="68" tvg-name="BS BOX OFFİCE 3" tvg-logo="https://www.digiturkburada.com.tr/kanal3/kanal-buyuk/bein-box-office-3-hd-buyuk.png" group-title="🎬 SİNEMA KANALLARI", BS BOX OFFİCE 3
 http://65.108.239.207/box3/index.m3u8
-#EXTINF:-1 tvg-id="67" tvg-name="Moviesmart Turk" tvg-logo="https://i.ibb.co/YDmkmpj/dsmartturk.png" group-title="Sinema", Moviesmart Turk
+#EXTINF:-1 tvg-id="67" tvg-name="Moviesmart Turk" tvg-logo="https://i.ibb.co/YDmkmpj/dsmartturk.png" group-title="🎬 SİNEMA KANALLARI", Moviesmart Turk
 http://65.108.239.207/mvturk/index.m3u8?token=WbvG4CpE9S4KI8vmXLtsQw&tms=1771162595
-#EXTINF:-1 tvg-logo="" group-title="Sinema", FX
+#EXTINF:-1 tvg-logo="" group-title="🎬 SİNEMA KANALLARI", FX
 https://saran-live.ercdn.net/fx/index.m3u8
-#EXTINF:-1 tvg-logo="" group-title="Sinema", FIX TV
+#EXTINF:-1 tvg-logo="" group-title="🎬 SİNEMA KANALLARI", FIX TV
 https://yayin.venomlink.com/live/mystream/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/YC4FPSR2/In-Shot-20250209-215704320.png" group-title="Sinema", TABİİ TV
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/YC4FPSR2/In-Shot-20250209-215704320.png" group-title="🎬 SİNEMA KANALLARI", TABİİ TV
 https://ceokzokgtd.erbvr.com/tabiitv/tabiitv.m3u8
-#EXTINF:-1 tvg-logo="https://cosmobluemedia.com/wp-content/uploads/elementor/thumbs/film-screen-1-qgrlrm8vb8gjhoo4j5h6ctontf0f0n1yff1uhjsrci.png" group-title="Sinema", FILMSCREEN
+#EXTINF:-1 tvg-logo="https://cosmobluemedia.com/wp-content/uploads/elementor/thumbs/film-screen-1-qgrlrm8vb8gjhoo4j5h6ctontf0f0n1yff1uhjsrci.png" group-title="🎬 SİNEMA KANALLARI", FILMSCREEN
 https://edge-e3.evrideo.tv/f2dcbecf-5af0-47db-a82e-032112050a23_1000027346_HLS/manifest.m3u8
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/59Cd5mGN/viasat-epic-drama.png" group-title="Sinema", VİASAT EPİC DRAMA
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/59Cd5mGN/viasat-epic-drama.png" group-title="🎬 SİNEMA KANALLARI", VİASAT EPİC DRAMA
 http://mag.tivi-one-iptv.net:80/play/live.php?mac=00:1A:79:C0:8F:65&stream=1471701&extension=ts&play_token=POSWGUQYoB
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/rwM3jDB6/akkaontvust.png" group-title="Sinema", AKKON TV
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/rwM3jDB6/akkaontvust.png" group-title="🎬 SİNEMA KANALLARI", AKKON TV
 https://ip.akkontv.com:3205/stream/play.m3u8
-#EXTINF:-1 tvg-logo="https://www.shutterstock.com/image-vector/movie-time-600nw-324455369.jpg" group-title="Sinema", PLAYSINEMA
+#EXTINF:-1 tvg-logo="https://www.shutterstock.com/image-vector/movie-time-600nw-324455369.jpg" group-title="🎬 SİNEMA KANALLARI", PLAYSINEMA
 https://ip100.radyotelekomtv.com:3784/stream/play.m3u8
-#EXTINF:-1 tvg-logo="https://www.shutterstock.com/image-vector/movie-time-600nw-324455369.jpg" group-title="Sinema", SDMSINEMA
+#EXTINF:-1 tvg-logo="https://www.shutterstock.com/image-vector/movie-time-600nw-324455369.jpg" group-title="🎬 SİNEMA KANALLARI", SDMSINEMA
 https://host.onlineradyotv.net:8081/sdmtv/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-logo="" group-title="Sinema", SDM TV
+#EXTINF:-1 tvg-logo="" group-title="🎬 SİNEMA KANALLARI", SDM TV
 https://host.onlineradyotv.net:8081/sdmtv/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-logo="" group-title="Sinema", MUĞLA TÜRK
+#EXTINF:-1 tvg-logo="" group-title="🎬 SİNEMA KANALLARI", MUĞLA TÜRK
 https://edge1.socialsmart.tv/muglaturk/bant1/chunks.m3u8
-#EXTINF:-1 tvg-logo="" group-title="Sinema", RİZE TÜRK
+#EXTINF:-1 tvg-logo="" group-title="🎬 SİNEMA KANALLARI", RİZE TÜRK
 https://yayin.rizeturk.com:3777/hybrid/play.m3u8
-#EXTINF:-1 tvg-logo="" group-title="Sinema", ISVICRE TV
+#EXTINF:-1 tvg-logo="" group-title="🎬 SİNEMA KANALLARI", ISVICRE TV
 https://tivi44.ozelip.com:3269/stream/play.m3u8
-#EXTINF:-1 tvg-logo="" group-title="Sinema", CİNE1
+#EXTINF:-1 tvg-logo="" group-title="🎬 SİNEMA KANALLARI", CİNE1
 https://canliyayin.cine1.com.tr/memfs/cbaef080-a742-4644-9e9e-2b9f6a5103c3_output_0.m3u8
-#EXTINF:-1 tvg-logo="" group-title="Sinema", DENİZ POSTASI
+#EXTINF:-1 tvg-logo="" group-title="🎬 SİNEMA KANALLARI", DENİZ POSTASI
 https://live.artidijitalmedya.com/artidijital_denizpostasi/denizpostasi/chunks.m3u8
-#EXTINF:-1 tvg-logo="" group-title="Sinema", TİVİ6
+#EXTINF:-1 tvg-logo="" group-title="🎬 SİNEMA KANALLARI", TİVİ6
 https://live.artidijitalmedya.com/artidijital_tivi6/tivi6/chunks.m3u8
-#EXTINF:-1 tvg-logo="" group-title="Sinema", TVB
+#EXTINF:-1 tvg-logo="" group-title="🎬 SİNEMA KANALLARI", TVB
 https://ip44.radyotelekomtv.com:3958/hybrid/play.m3u8
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/5jd1nmms/38876648-ico.png" group-title="Sinema", TELEON
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/5jd1nmms/38876648-ico.png" group-title="🎬 SİNEMA KANALLARI", TELEON
 https://cdn-teleonchannels.yayin.com.tr/teleonchannels/teleonchannels/chunklist_w2028408927.m3u8
-#EXTINF:-1 tvg-logo="https://www.bikanal.com/frontend/img/logo.webp" group-title="Sinema", Bİ KANAL
+#EXTINF:-1 tvg-logo="https://www.bikanal.com/frontend/img/logo.webp" group-title="🎬 SİNEMA KANALLARI", Bİ KANAL
 https://bikanal-live.ercdn.net/bikanal/bikanal.m3u8
-#EXTINF:-1 tvg-logo="https://trakyaturktv.com/uploads/2023/10/settings/6519f50f032b3-1696199951-202310-238.png" group-title="Sinema", TRAKYA TÜRK
+#EXTINF:-1 tvg-logo="https://trakyaturktv.com/uploads/2023/10/settings/6519f50f032b3-1696199951-202310-238.png" group-title="🎬 SİNEMA KANALLARI", TRAKYA TÜRK
 https://live.euromediacenter.com/trakyaturk/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/63XJx09W/37659691-ico.png" group-title="Sinema", SİRİUS TV
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/63XJx09W/37659691-ico.png" group-title="🎬 SİNEMA KANALLARI", SİRİUS TV
 https://raw.githubusercontent.com/Elvin4K/restream/refs/heads/pro4k/1siriustv.m3u8
-#EXTINF:-1 tvg-logo="https://www.cine5tv.com/wp-content/uploads/2025/10/cinelogo.png" group-title="Sinema", CİNE5 TV
+#EXTINF:-1 tvg-logo="https://www.cine5tv.com/wp-content/uploads/2025/10/cinelogo.png" group-title="🎬 SİNEMA KANALLARI", CİNE5 TV
 https://host.onlineradyotv.net:8081/cine5tv/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/d0YrbxXS/12029-removebg-preview.png" group-title="Sinema", TELEZEN
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/d0YrbxXS/12029-removebg-preview.png" group-title="🎬 SİNEMA KANALLARI", TELEZEN
 https://raw.githubusercontent.com/ibrahim9071/kick/refs/heads/main/streams/telezentvchannel.m3u8
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/RFjW271w/37606681-ico.png" group-title="Sinema", BAŞKA TV
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/RFjW271w/37606681-ico.png" group-title="🎬 SİNEMA KANALLARI", BAŞKA TV
 https://raw.githubusercontent.com/ibrahim9071/kick/refs/heads/main/streams/baska-tv.m3u8
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/MH2xWgkV/38510246-ico.png" group-title="Sinema", GÖPSEN TV
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/MH2xWgkV/38510246-ico.png" group-title="🎬 SİNEMA KANALLARI", GÖPSEN TV
 https://canli.gopsentv.com:3604/stream/play.m3u8
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/dV3mvSwf/38332657-ico.png" group-title="Sinema", YANSIMA SİNEMA TV
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/dV3mvSwf/38332657-ico.png" group-title="🎬 SİNEMA KANALLARI", YANSIMA SİNEMA TV
 http://162.212.179.32/akamaissh101/ssh101/ysmtvmedya/chunks.m3u8
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/ZnfBM4Bb/38842185-ico.png" group-title="Sinema", YANSIMA NOSTALJİ TV
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/ZnfBM4Bb/38842185-ico.png" group-title="🎬 SİNEMA KANALLARI", YANSIMA NOSTALJİ TV
 http://162.212.179.32/akamaissh101/ssh101/ymdanstv/chunks.m3u8
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/kGYfx25t/38333816-ico.png" group-title="Sinema", DİGİNET SİNEMA
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/kGYfx25t/38333816-ico.png" group-title="🎬 SİNEMA KANALLARI", DİGİNET SİNEMA
 https://a8.radyotelekom.com.tr:3276/stream/play.m3u8
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/NjHpHfvc/TRT-logo-(2018-)-svg.webp" group-title="Sinema", TRT NOSTALJİ
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/NjHpHfvc/TRT-logo-(2018-)-svg.webp" group-title="🎬 SİNEMA KANALLARI", TRT NOSTALJİ
 https://playlist.fasttvcdn.com/pl/rfrk9821hdy9dayo8wfyha/dizi-tv/playlist/0.m3u8
-#EXTINF:-1 tvg-logo="" group-title="Sinema", ŞABAN TV
+#EXTINF:-1 tvg-logo="" group-title="🎬 SİNEMA KANALLARI", ŞABAN TV
 https://stream41.radyotelekom.com.tr/stream/m3u8/a94fc44623d98b825183db41afd87634/a94fc44623d98b825183db41afd87634.m3u8
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/4ySpcvvF/37593099-ico.png" group-title="Sinema", CENNET MAHALLESİ TV
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/4ySpcvvF/37593099-ico.png" group-title="🎬 SİNEMA KANALLARI", CENNET MAHALLESİ TV
 https://playlist.fasttvcdn.com/pl/3k4ks1xutgm1fve4w1r6vq/cennetmahallesi/playlist/0.m3u8
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/PqQZynzK/38368227-ico.png" group-title="Sinema", FLUX TV
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/PqQZynzK/38368227-ico.png" group-title="🎬 SİNEMA KANALLARI", FLUX TV
 https://a8.radyotelekom.com.tr:3232/stream/play.m3u8
-#EXTINF:-1 tvg-logo="" group-title="Sinema", Fanatik Max Yeşilçam
+#EXTINF:-1 tvg-logo="" group-title="🎬 SİNEMA KANALLARI", Fanatik Max Yeşilçam
 https://raw.githubusercontent.com/kadirsener1/catcast/refs/heads/main/catcast/fanatikmaxyesilcam.m3u8
-#EXTINF:-1 tvg-logo="" group-title="Sinema", Fanatik Max Korku
+#EXTINF:-1 tvg-logo="" group-title="🎬 SİNEMA KANALLARI", Fanatik Max Korku
 https://raw.githubusercontent.com/kadirsener1/catcast/refs/heads/main/catcast/fanatikmaxkorku.m3u8
-#EXTINF:-1 tvg-logo="" group-title="Sinema", Fanatik Max Deadpool
+#EXTINF:-1 tvg-logo="" group-title="🎬 SİNEMA KANALLARI", Fanatik Max Deadpool
 https://raw.githubusercontent.com/kadirsener1/catcast/refs/heads/main/catcast/fanatikmaxdeadpool.m3u8
-#EXTINF:-1 tvg-logo="" group-title="Sinema", Fanatik Max Dağ
+#EXTINF:-1 tvg-logo="" group-title="🎬 SİNEMA KANALLARI", Fanatik Max Dağ
 https://raw.githubusercontent.com/kadirsener1/catcast/refs/heads/main/catcast/fanatikmaxdag.m3u8
-#EXTINF:-1 tvg-logo="" group-title="Sinema", Fanatik Prime Kurtlar Vadisi
+#EXTINF:-1 tvg-logo="" group-title="🎬 SİNEMA KANALLARI", Fanatik Prime Kurtlar Vadisi
 https://raw.githubusercontent.com/kadirsener1/catcast/refs/heads/main/catcast/fanatikprimekurtlarvadisi.m3u8
-#EXTINF:-1 tvg-logo="" group-title="Sinema", Fanatik Prime Eşref Tek
+#EXTINF:-1 tvg-logo="" group-title="🎬 SİNEMA KANALLARI", Fanatik Prime Eşref Tek
 https://raw.githubusercontent.com/kadirsener1/catcast/refs/heads/main/catcast/fanatikprimeesreftek.m3u8
-#EXTINF:-1 tvg-logo="" group-title="Sinema", Fanatik Prime Bizimkiler
+#EXTINF:-1 tvg-logo="" group-title="🎬 SİNEMA KANALLARI", Fanatik Prime Bizimkiler
 https://raw.githubusercontent.com/kadirsener1/catcast/refs/heads/main/catcast/fanatikprimebizimkiler.m3u8
-#EXTINF:-1 tvg-logo="" group-title="Sinema", Fanatik Prime Avrupa Yakası
+#EXTINF:-1 tvg-logo="" group-title="🎬 SİNEMA KANALLARI", Fanatik Prime Avrupa Yakası
 https://raw.githubusercontent.com/kadirsener1/catcast/refs/heads/main/catcast/fanatikprimeavrupayakasi.m3u8
 
 
-#EXTINF:-1 tvg-logo="" group-title="Belgesel", NATIONAL GEOGRAPHIC-VV
+#EXTINF:-1 tvg-logo="" group-title="🧭 BELGESEL KANALLARI", NATIONAL GEOGRAPHIC-VV
 #EXTVLCOPT:http-User-Agent=vavoo/2.6
 https://vavoo.alwaysdata.net/resolver.php?url=https://vavoo.to/vavoo-iptv/play/1514492628e6d09b31660c
-#EXTINF:-1 tvg-logo="" group-title="Belgesel", NATIONAL GEOGRAPHIC-V
+#EXTINF:-1 tvg-logo="" group-title="🧭 BELGESEL KANALLARI", NATIONAL GEOGRAPHIC-V
 #EXTVLCOPT:http-User-Agent=vavoo/2.6
 https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/vavoo/natgeo.m3u8
-#EXTINF:-1 tvg-logo="" group-title="Belgesel", NATIONAL GEOGRAPHIC WILD-V
+#EXTINF:-1 tvg-logo="" group-title="🧭 BELGESEL KANALLARI", NATIONAL GEOGRAPHIC WILD-V
 #EXTVLCOPT:http-User-Agent=vavoo/2.6
 https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/vavoo/natgeowild.m3u8
-#EXTINF:-1 group-title="Belgesel", DİSCOVERY CHANNEL-V
+#EXTINF:-1 group-title="🧭 BELGESEL KANALLARI", DİSCOVERY CHANNEL-V
 #EXTVLCOPT:http-User-Agent=vavoo/2.6
 https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/vavoo/discovery.m3u8
-#EXTINF:-1 tvg-logo="" group-title="Belgesel", INVESTIGATION DISCOVERY
+#EXTINF:-1 tvg-logo="" group-title="🧭 BELGESEL KANALLARI", INVESTIGATION DISCOVERY
 http://65.108.239.207/discs/index
-#EXTINF:-1 tvg-logo="" group-title="Belgesel", INVESTIGATION DISCOVERY-V
+#EXTINF:-1 tvg-logo="" group-title="🧭 BELGESEL KANALLARI", INVESTIGATION DISCOVERY-V
 #EXTVLCOPT:http-User-Agent=vavoo/2.6
 https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/vavoo/id.m3u8
-#EXTINF:-1 group-title="Belgesel", BBC EARTH-V
+#EXTINF:-1 group-title="🧭 BELGESEL KANALLARI", BBC EARTH-V
 #EXTVLCOPT:http-User-Agent=vavoo/2.6
 https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/vavoo/bbcearth.m3u8
-#EXTINF:-1 tvg-logo="" group-title="Belgesel", VİASAT HİSTORY
+#EXTINF:-1 tvg-logo="" group-title="🧭 BELGESEL KANALLARI", VİASAT HİSTORY
 #EXTVLCOPT:http-User-Agent=vavoo/2.6
 https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/vavoo/viasathistory.m3u8
-#EXTINF:-1 tvg-logo="" group-title="Belgesel", LOVE NATURE-V
+#EXTINF:-1 tvg-logo="" group-title="🧭 BELGESEL KANALLARI", LOVE NATURE-V
 #EXTVLCOPT:http-User-Agent=vavoo/2.6
 https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/vavoo/lovenature.m3u8
 
-#EXTINF:-1 tvg-logo="" group-title="Belgesel", SPECİAL BOX BELGESEL-V
+#EXTINF:-1 tvg-logo="" group-title="🧭 BELGESEL KANALLARI", SPECİAL BOX BELGESEL-V
 #EXTVLCOPT:http-User-Agent=vavoo/2.6
 https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/vavoo/specialboxbelgesel.m3u8
 
-#EXTINF:-1 tvg-logo="" group-title="Belgesel", TARİH TV-V
+#EXTINF:-1 tvg-logo="" group-title="🧭 BELGESEL KANALLARI", TARİH TV-V
 #EXTVLCOPT:http-User-Agent=vavoo/2.6
 https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/vavoo/tarihtv.m3u8
-#EXTINF:-1 tvg-logo="" group-title="Belgesel", TRT BELGESEL
+#EXTINF:-1 tvg-logo="" group-title="🧭 BELGESEL KANALLARI", TRT BELGESEL
 https://tv-trtbelgesel.medya.trt.com.tr/master_1080.m3u8
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/xTTxc9G3/Bein-gurme-removebg-preview.png" group-title="Belgesel", beIN GURME-V
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/xTTxc9G3/Bein-gurme-removebg-preview.png" group-title="🧭 BELGESEL KANALLARI", beIN GURME-V
 #EXTVLCOPT:http-User-Agent=vavoo/2.6
 https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/vavoo/beingurme.m3u8
-#EXTINF:-1 group-title="Belgesel", BEİN İZ-V
+#EXTINF:-1 group-title="🧭 BELGESEL KANALLARI", BEİN İZ-V
 #EXTVLCOPT:http-User-Agent=vavoo/2.6
 https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/vavoo/beiniz.m3u8
-#EXTINF:-1 tvg-logo="" group-title="Belgesel", ÇİFTÇİ TV
+#EXTINF:-1 tvg-logo="" group-title="🧭 BELGESEL KANALLARI", ÇİFTÇİ TV
 https://live.artidijitalmedya.com/artidijital_ciftcitv/ciftcitv/playlist.m3u8
-#EXTINF:-1 tvg-logo="" group-title="Belgesel", YABAN TV-V
+#EXTINF:-1 tvg-logo="" group-title="🧭 BELGESEL KANALLARI", YABAN TV-V
 #EXTVLCOPT:http-User-Agent=vavoo/2.6
 https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/vavoo/yabantv.m3u8
-#EXTINF:-1 tvg-logo="" group-title="Belgesel", KÖY TV
+#EXTINF:-1 tvg-logo="" group-title="🧭 BELGESEL KANALLARI", KÖY TV
 https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/koytv.m3u8
-#EXTINF:-1 tvg-logo="" group-title="Belgesel", KÖY TV-V
+#EXTINF:-1 tvg-logo="" group-title="🧭 BELGESEL KANALLARI", KÖY TV-V
 #EXTVLCOPT:http-User-Agent=vavoo/2.6
 https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/vavoo/koytv.m3u8
-#EXTINF:-1 tvg-logo="" group-title="Belgesel", TARIM TV
+#EXTINF:-1 tvg-logo="" group-title="🧭 BELGESEL KANALLARI", TARIM TV
 https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/vavoo/tarimtv.m3u8
-#EXTINF:-1 tvg-logo="" group-title="Belgesel", TOPRAK TV
+#EXTINF:-1 tvg-logo="" group-title="🧭 BELGESEL KANALLARI", TOPRAK TV
 https://streams.uzunmuhalefet.com/stream/54fd8806-0142-4839-930e-aa1d662ad866.m3u8
-#EXTINF:-1 tvg-logo="https://agrotvcomtr.teimg.com/agrotv-com-tr/uploads/2024/09/100x400-1.png" group-title="Belgesel", AGRO TV
+#EXTINF:-1 tvg-logo="https://agrotvcomtr.teimg.com/agrotv-com-tr/uploads/2024/09/100x400-1.png" group-title="🧭 BELGESEL KANALLARI", AGRO TV
 https://agro.fatihdemirsoy.com:8181/memfs/efe70a0b-aea8-48f3-bfda-72fff7f48a7b_output_0.m3u8?session=WiBL6q6PzoRV7DTJZaMvmo
-#EXTINF:-1 tvg-logo="" group-title="Belgesel", Nature Time FR
+#EXTINF:-1 tvg-logo="" group-title="🧭 BELGESEL KANALLARI", Nature Time FR
 https://bamusa-naturetime-emea-fra-rakuten.amagi.tv/playlist1080_pl.m3u8
 #EXTINF:-1 tvg-logo="http://bluelogo8991.duckdns.org:2095/LOGO.YENI/TR/COCUKK/TRT.COCUK.png" group-title="😊 ÇOCUK KANALLARI", Trt Çocuk
 https://tv-trtcocuk.medya.trt.com.tr/master.m3u8
@@ -972,1395 +972,1395 @@ https://raw.githubusercontent.com/kadirsener1/catcast/refs/heads/main/catcast/fa
 https://raw.githubusercontent.com/kadirsener1/catcast/refs/heads/main/catcast/fanatikkidspepee.m3u8
 #EXTINF:-1 tvg-logo="" group-title="😊 ÇOCUK KANALLARI", Fanatik Kids Caillou
 https://raw.githubusercontent.com/kadirsener1/catcast/refs/heads/main/catcast/fanatikkidscaillou.m3u8
-#EXTINF:-1 group-title="Müzik" tvg-logo="https://cdn-i.pr.trt.com.tr/trtportal/17936234.png" tvg-id="" , TRT MÜZİK
+#EXTINF:-1 group-title="🎵 MÜZİK KANALLARI" tvg-logo="https://cdn-i.pr.trt.com.tr/trtportal/17936234.png" tvg-id="" , TRT MÜZİK
 https://tv-trtmuzik.medya.trt.com.tr/master_1080.m3u8
-#EXTINF:-1 group-title="Müzik" tvg-logo="https://i.ibb.co/fxRrKmB/dream-turk.png" tvg-id="DreamTurk.tr" , DREAM TÜRK
+#EXTINF:-1 group-title="🎵 MÜZİK KANALLARI" tvg-logo="https://i.ibb.co/fxRrKmB/dream-turk.png" tvg-id="DreamTurk.tr" , DREAM TÜRK
 https://live.duhnet.tv/S2/HLS_LIVE/dreamturknp/playlist.m3u8
-#EXTINF:-1 group-title="Müzik" tvg-logo="https://upload.wikimedia.org/wikipedia/tr/archive/5/55/20140429232956%21Kral_TV_logosu.png" tvg-id="kralpop.tr" , KRAL POP
+#EXTINF:-1 group-title="🎵 MÜZİK KANALLARI" tvg-logo="https://upload.wikimedia.org/wikipedia/tr/archive/5/55/20140429232956%21Kral_TV_logosu.png" tvg-id="kralpop.tr" , KRAL POP
 http://dygvideo.dygdigital.com/live/hls/kralpop
-#EXTINF:-1 group-title="Müzik" tvg-logo="https://cdn.powergroup.com.tr/image/500x500/powerapp/channels/v3/logo_35.png" tvg-id="Dummy" , POWER TÜRK
+#EXTINF:-1 group-title="🎵 MÜZİK KANALLARI" tvg-logo="https://cdn.powergroup.com.tr/image/500x500/powerapp/channels/v3/logo_35.png" tvg-id="Dummy" , POWER TÜRK
 https://livetv.powerapp.com.tr/powerturkTV/powerturkhd.smil/playlists.m3u8
-#EXTINF:-1 group-title="Müzik" tvg-logo="https://i.imgur.com/18zjk3q.png" tvg-id="Dummy" , NUMBER 1 TÜRK
+#EXTINF:-1 group-title="🎵 MÜZİK KANALLARI" tvg-logo="https://i.imgur.com/18zjk3q.png" tvg-id="Dummy" , NUMBER 1 TÜRK
 https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/broadcast_5c9e187770143.smil/playlist.m3u8
-#EXTINF:-1 group-title="Müzik" tvg-logo="https://pic.rutube.ru/video/a0/75/a075757aa5433c764f49cb9636b8443f.png" tvg-id="Dummy" , TATLISES TV
+#EXTINF:-1 group-title="🎵 MÜZİK KANALLARI" tvg-logo="https://pic.rutube.ru/video/a0/75/a075757aa5433c764f49cb9636b8443f.png" tvg-id="Dummy" , TATLISES TV
 https://cdn-4turkpop.yayin.com.tr/4turkpop/4turkpop/playlist.m3u8
-#EXTINF:-1 group-title="Müzik" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/4/4d/Music_logo.png" tvg-id="Dummy" , EZGI TV
+#EXTINF:-1 group-title="🎵 MÜZİK KANALLARI" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/4/4d/Music_logo.png" tvg-id="Dummy" , EZGI TV
 https://live.euromediacenter.com/ezgitv/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Müzik" tvg-logo="https://i.ibb.co/wy1H8jM/pturkttaze.png" tvg-id="Dummy" , POWER TÜRK TAPTAZE
+#EXTINF:-1 group-title="🎵 MÜZİK KANALLARI" tvg-logo="https://i.ibb.co/wy1H8jM/pturkttaze.png" tvg-id="Dummy" , POWER TÜRK TAPTAZE
 http://livetv.powerapp.com.tr/pturktaptaze/taptaze.smil/playlist.m3u8
-#EXTINF:-1 group-title="Müzik" tvg-logo="https://i.imgur.com/slwbux7.png" tvg-id="" , NUMBER 1 AŞK
+#EXTINF:-1 group-title="🎵 MÜZİK KANALLARI" tvg-logo="https://i.imgur.com/slwbux7.png" tvg-id="" , NUMBER 1 AŞK
 http://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/u_stream_5c9e18f9cea15_1/chunklist.m3u8
-#EXTINF:-1 group-title="Müzik" tvg-logo="https://cdn.powergroup.com.tr/image/500x500/powerapp/channels/v3/logo_2577.png" tvg-id="" , POWER SLOW
+#EXTINF:-1 group-title="🎵 MÜZİK KANALLARI" tvg-logo="https://cdn.powergroup.com.tr/image/500x500/powerapp/channels/v3/logo_2577.png" tvg-id="" , POWER SLOW
 https://livetv.powerapp.com.tr/pturkslow/slow.smil/playlist.m3u8
-#EXTINF:-1 group-title="Müzik" tvg-logo="https://i.ibb.co/FgCW885/pturkakustik.png" tvg-id="Dummy" , POWER TÜRK AKUSTİK
+#EXTINF:-1 group-title="🎵 MÜZİK KANALLARI" tvg-logo="https://i.ibb.co/FgCW885/pturkakustik.png" tvg-id="Dummy" , POWER TÜRK AKUSTİK
 http://livetv.powerapp.com.tr/pturkakustik/akustik.smil/playlist.m3u8
-#EXTINF:-1 group-title="Müzik" tvg-logo="https://i.imgur.com/rYtbAGZ.png" tvg-id="Dummy" , MÜZİK TV
+#EXTINF:-1 group-title="🎵 MÜZİK KANALLARI" tvg-logo="https://i.imgur.com/rYtbAGZ.png" tvg-id="Dummy" , MÜZİK TV
 https://streams.uzunmuhalefet.com/stream/ba3f9a6d-85a8-4100-b716-95b98a2a3ab3.m3u8
-#EXTINF:-1 group-title="Müzik" tvg-logo="https://i.imgur.com/rYtbAGZ.png" tvg-id="Dummy" , NUMBER 1 RAP
+#EXTINF:-1 group-title="🎵 MÜZİK KANALLARI" tvg-logo="https://i.imgur.com/rYtbAGZ.png" tvg-id="Dummy" , NUMBER 1 RAP
 https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/u_stream_5c9e198784bdc_1/playlist.m3u8
-#EXTINF:-1 group-title="Müzik" tvg-logo="https://i.imgur.com/02cDIBi.png" tvg-id="http://stream.tvcdn.net/muzik/number-one-tv.m3u8" , NUMBER 1
+#EXTINF:-1 group-title="🎵 MÜZİK KANALLARI" tvg-logo="https://i.imgur.com/02cDIBi.png" tvg-id="http://stream.tvcdn.net/muzik/number-one-tv.m3u8" , NUMBER 1
 https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/broadcast_5c9e17cd59e8b.smil/playlist.m3u8
-#EXTINF:-1 group-title="Müzik" tvg-logo="https://cdn.powergroup.com.tr/image/500x500/powerapp/channels/v3/logo_44.png" tvg-id="Dummy" , POWER TV
+#EXTINF:-1 group-title="🎵 MÜZİK KANALLARI" tvg-logo="https://cdn.powergroup.com.tr/image/500x500/powerapp/channels/v3/logo_44.png" tvg-id="Dummy" , POWER TV
 https://live.artidijitalmedya.com/artidijital_powertv/powertv/playlist.m3u8
-#EXTINF:-1 group-title="Müzik" tvg-logo="https://cdn.powergroup.com.tr/image/360x360/powerapp/channels/v3/logo_2556.png" tvg-id="Dummy" , POWER DANCE
+#EXTINF:-1 group-title="🎵 MÜZİK KANALLARI" tvg-logo="https://cdn.powergroup.com.tr/image/360x360/powerapp/channels/v3/logo_2556.png" tvg-id="Dummy" , POWER DANCE
 http://livetv.powerapp.com.tr/dance/dance.smil/playlist.m3u8
-#EXTINF:-1 group-title="Müzik" tvg-logo="https://i.imgur.com/ZM4PSyq.png" tvg-id="Dummy" , NUMBER 1 DANCE
+#EXTINF:-1 group-title="🎵 MÜZİK KANALLARI" tvg-logo="https://i.imgur.com/ZM4PSyq.png" tvg-id="Dummy" , NUMBER 1 DANCE
 https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/u_stream_5c9e2aa8acf44_1/playlist.m3u8
-#EXTINF:-1 group-title="Müzik" tvg-logo="https://i.ibb.co/VLQ6cmV/plove.png" tvg-id="Dummy" , POWER LOVE
+#EXTINF:-1 group-title="🎵 MÜZİK KANALLARI" tvg-logo="https://i.ibb.co/VLQ6cmV/plove.png" tvg-id="Dummy" , POWER LOVE
 http://livetv.powerapp.com.tr/plove/love.smil/playlist.m3u8
-#EXTINF:-1 group-title="Müzik" tvg-logo="https://i.ibb.co/VLQ6cmV/plove.png" tvg-id="Dummy" , CHİLL TV
+#EXTINF:-1 group-title="🎵 MÜZİK KANALLARI" tvg-logo="https://i.ibb.co/VLQ6cmV/plove.png" tvg-id="Dummy" , CHİLL TV
 https://playlist.fasttvcdn.com/pl/rfrk9821hdy9dayo8wfyha/chill-tv/playlist.m3u8
-#EXTINF:-1 group-title="Müzik" tvg-logo="https://cdn-i.pr.trt.com.tr/trtportal/17936234.png" tvg-id="" , TMB TV
+#EXTINF:-1 group-title="🎵 MÜZİK KANALLARI" tvg-logo="https://cdn-i.pr.trt.com.tr/trtportal/17936234.png" tvg-id="" , TMB TV
 https://str.yodacdn.net/tmb_tr_app/index.m3u8
-#EXTINF:-1 group-title="Müzik" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/4/4d/Music_logo.png" tvg-id="Dummy" , KNTV-AZ
+#EXTINF:-1 group-title="🎵 MÜZİK KANALLARI" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/4/4d/Music_logo.png" tvg-id="Dummy" , KNTV-AZ
 https://cdn4.yayin.com.tr/kntv/video.m3u8
-#EXTINF:-1 group-title="Müzik" tvg-logo="https://cdn-i.pr.trt.com.tr/trtportal/17936234.png" tvg-id="" , FASHION ONE
+#EXTINF:-1 group-title="🎵 MÜZİK KANALLARI" tvg-logo="https://cdn-i.pr.trt.com.tr/trtportal/17936234.png" tvg-id="" , FASHION ONE
 https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/u_stream_5c9e2ee6997cb_1/playlist.m3u8
-#EXTINF:-1 tvg-logo="" group-title="Müzik", Fanatik Music Nostalji
+#EXTINF:-1 tvg-logo="" group-title="🎵 MÜZİK KANALLARI", Fanatik Music Nostalji
 https://raw.githubusercontent.com/kadirsener1/catcast/refs/heads/main/catcast/fanatikmusicnostalji.m3u8
-#EXTINF:-1 tvg-logo="" group-title="Müzik", Fanatik Music Rojda
+#EXTINF:-1 tvg-logo="" group-title="🎵 MÜZİK KANALLARI", Fanatik Music Rojda
 https://raw.githubusercontent.com/kadirsener1/catcast/refs/heads/main/catcast/fanatikmusicrojda.m3u8
-#EXTINF:-1 tvg-logo="" group-title="Müzik", Fanatik Music Neşet Ertaş
+#EXTINF:-1 tvg-logo="" group-title="🎵 MÜZİK KANALLARI", Fanatik Music Neşet Ertaş
 https://raw.githubusercontent.com/kadirsener1/catcast/refs/heads/main/catcast/fanatikmusicnesetertas.m3u8
-#EXTINF:1 group-title="Radyolar", ASPOR
+#EXTINF:1 group-title="📻 RADYO KANALLARI", ASPOR
 http://trkvz-radyolar.ercdn.net/asporradyo/playlist.m3u8
-#EXTINF:1 group-title="Radyolar", GİMSA RADYO
+#EXTINF:1 group-title="📻 RADYO KANALLARI", GİMSA RADYO
 http://yayin1.canliyayin.org:9482/stream
-#EXTINF:1 group-title="Radyolar", LİDER FM - 87.5 ALEMİN LİDERİ
+#EXTINF:1 group-title="📻 RADYO KANALLARI", LİDER FM - 87.5 ALEMİN LİDERİ
 https://wowza1.radyotvonline.com/shoutcast/liderfm.stream/chunklist_w1344400302.m3u8
-#EXTINF:1 group-title="Radyolar", . Abdulbasit Abdulsamad
+#EXTINF:1 group-title="📻 RADYO KANALLARI", . Abdulbasit Abdulsamad
 https://radio.mp3islam.com/listen/abdulbasit/radio.mp3
-#EXTINF:1 group-title="Radyolar", .Al quran radio
+#EXTINF:1 group-title="📻 RADYO KANALLARI", .Al quran radio
 https://n0a.radiojar.com/0tpy1h0kxtzuv?rj-ttl=5&rj-tok=AAABhdgGORQA-2acfyF3_4WY2g
-#EXTINF:1 group-title="Radyolar", (93.0) IGDIR FM
+#EXTINF:1 group-title="📻 RADYO KANALLARI", (93.0) IGDIR FM
 https://yayin.yayindakiler.com:4158/;
-#EXTINF:1 group-title="Radyolar", 101.1Megasite
+#EXTINF:1 group-title="📻 RADYO KANALLARI", 101.1Megasite
 http://37.247.98.8/stream/30/
-#EXTINF:1 group-title="Radyolar", 101.4 HATAY TEMPO FM
+#EXTINF:1 group-title="📻 RADYO KANALLARI", 101.4 HATAY TEMPO FM
 https://sslyayin.netyayin.net:1215/stream
-#EXTINF:1 group-title="Radyolar", 102.1 Arabeskin Merkezi Fm
+#EXTINF:1 group-title="📻 RADYO KANALLARI", 102.1 Arabeskin Merkezi Fm
 https://canli.arabeskinmerkezi.com:9180/listen.pls
-#EXTINF:1 group-title="Radyolar", 107.4 Radio Voyage
+#EXTINF:1 group-title="📻 RADYO KANALLARI", 107.4 Radio Voyage
 https://dygedge.radyotvonline.net/radyovoyage/playlist.m3u8?listenerid=29d0a6a85b59cea2ca801b70d2a3ebaf&awparams=companionAds%3Atrue
-#EXTINF:1 group-title="Radyolar", 90 lar Pop
+#EXTINF:1 group-title="📻 RADYO KANALLARI", 90 lar Pop
 https://moondigitaledge.radyotvonline.net/radyolanddoksanlar/playlist.m3u8
-#EXTINF:1 group-title="Radyolar", 90LAR
+#EXTINF:1 group-title="📻 RADYO KANALLARI", 90LAR
 https://moondigitaledge.radyotvonline.net/90lar/playlist.m3u8
-#EXTINF:1 group-title="Radyolar", 90LAR RADYO HOME
+#EXTINF:1 group-title="📻 RADYO KANALLARI", 90LAR RADYO HOME
 https://moondigitaledge.radyotvonline.net/90lar/playlist.m3u8
-#EXTINF:1 group-title="Radyolar", 90lar turkey
+#EXTINF:1 group-title="📻 RADYO KANALLARI", 90lar turkey
 http://37.247.98.8/stream/166/
-#EXTINF:1 group-title="Radyolar", 95.1 TEMPO RADYO HATAY
+#EXTINF:1 group-title="📻 RADYO KANALLARI", 95.1 TEMPO RADYO HATAY
 https://sslyayin.netyayin.net/tempo/stream
-#EXTINF:1 group-title="Radyolar", a HABER
+#EXTINF:1 group-title="📻 RADYO KANALLARI", a HABER
 https://trkvz-radyolar.ercdn.net/ahaberradyo/playlist.m3u8
-#EXTINF:1 group-title="Radyolar", A Haber Radyo
+#EXTINF:1 group-title="📻 RADYO KANALLARI", A Haber Radyo
 https://trkvz-radyolar.ercdn.net/ahaberradyo/playlist.m3u8
-#EXTINF:1 group-title="Radyolar", a PARA
+#EXTINF:1 group-title="📻 RADYO KANALLARI", a PARA
 https://trkvz-radyolar.ercdn.net/apararadyo/playlist.m3u8
-#EXTINF:1 group-title="Radyolar", A spor
+#EXTINF:1 group-title="📻 RADYO KANALLARI", A spor
 #EXTVLCOPT:http-referrer=https://cdnlivetv.tv/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36
 https://cdnlivetv.tv/secure/api/v1/6a288d2781d8192bb76cb354/playlist.m3u8?token=NmEyODhkMjc4MWQ4MTkyYmI3NmNiMzU0OjE3OTEyODQ2NTgzNTI6Y2RubGl2ZXR2LnR2OmM3ZDdlODQwMTM3YWI4ODguNzFmOWI5OGQxNDgwYzkyNjg0NjgyZmZlNWMyOWJkZGIzNzNiMDI1Njk3NjFhZGExMzE4N2NjMzE1NTI1MjU2NA
-#EXTINF:1 group-title="Radyolar", Abuzer FM
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Abuzer FM
 http://live.radyotvonline.com:9030/;stream.nsv
-#EXTINF:1 group-title="Radyolar", AÇS Radyo
+#EXTINF:1 group-title="📻 RADYO KANALLARI", AÇS Radyo
 https://ip169.ozelip.com:10838/
-#EXTINF:1 group-title="Radyolar", ADANA FM
+#EXTINF:1 group-title="📻 RADYO KANALLARI", ADANA FM
 https://host.onlineradyotv.net:2020/stream/adanafm
-#EXTINF:1 group-title="Radyolar", AFN 360 Incirlik
+#EXTINF:1 group-title="📻 RADYO KANALLARI", AFN 360 Incirlik
 http://playerservices.streamtheworld.com/m3u/AFNE_ICK.m3u
-#EXTINF:1 group-title="Radyolar", AFN İNCİRLİK
+#EXTINF:1 group-title="📻 RADYO KANALLARI", AFN İNCİRLİK
 https://playerservices.streamtheworld.com/api/livestream-redirect/AFNE_ICK.mp3
-#EXTINF:1 group-title="Radyolar", Ahaber
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Ahaber
 http://trkvz-radyolar.ercdn.net/ahaberradyo/chunklist.m3u8
-#EXTINF:1 group-title="Radyolar", Akra FM
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Akra FM
 https://d3r5bwwuab2v60.cloudfront.net/akracanli2/_definst_/livestream_aac/playlist.m3u8
-#EXTINF:1 group-title="Radyolar", AKTİF FM
+#EXTINF:1 group-title="📻 RADYO KANALLARI", AKTİF FM
 https://radyo.yayindakiler.com:3164/stream
-#EXTINF:1 group-title="Radyolar", ALEM FM
+#EXTINF:1 group-title="📻 RADYO KANALLARI", ALEM FM
 https://edge1.radyotvonline.net/shoutcast/play/alemfm
-#EXTINF:1 group-title="Radyolar", Alem FM
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Alem FM
 http://turkmedya.radyotvonline.com/turkmedya/alemfm.stream/playlist.m3u8
-#EXTINF:1 group-title="Radyolar", Alem Fm
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Alem Fm
 https://turkmedya.radyotvonline.net/alemfmaac
-#EXTINF:1 group-title="Radyolar", ALTIN SARKILAR
+#EXTINF:1 group-title="📻 RADYO KANALLARI", ALTIN SARKILAR
 http://37.247.98.8/listen.pls?sid=25
-#EXTINF:1 group-title="Radyolar", ALTIN ŞARKILAR
+#EXTINF:1 group-title="📻 RADYO KANALLARI", ALTIN ŞARKILAR
 https://moondigitalmaster.radyotvonline.net/altinsarkilar/playlist.m3u8
-#EXTINF:1 group-title="Radyolar", andromeda radio
+#EXTINF:1 group-title="📻 RADYO KANALLARI", andromeda radio
 https://radyo1.radyo-dinle.tc/andromedaradio/stream
-#EXTINF:1 group-title="Radyolar", andromedaradio
+#EXTINF:1 group-title="📻 RADYO KANALLARI", andromedaradio
 https://radyo1.radyo-dinle.tc/andromedaradio/stream
-#EXTINF:1 group-title="Radyolar", Ankara Havalari
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Ankara Havalari
 http://37.247.98.8/listen.pls?sid=30
-#EXTINF:1 group-title="Radyolar", ANTAKYA RENK FM HATAY
+#EXTINF:1 group-title="📻 RADYO KANALLARI", ANTAKYA RENK FM HATAY
 https://radyo.yayindakiler.com:3016/renk
-#EXTINF:1 group-title="Radyolar", Apacik Radyo
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Apacik Radyo
 http://stream.34bit.net/ar.aac
-#EXTINF:1 group-title="Radyolar", Arabesk FM
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Arabesk FM
 http://yayin.arabeskfm.biz:8042/
-#EXTINF:1 group-title="Radyolar", Arkadas Radyo
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Arkadas Radyo
 http://yayin2.yayindakiler.com:4134/;stream.nsv
-#EXTINF:1 group-title="Radyolar", Aşk FM
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Aşk FM
 http://yayin.asymedya.com:8020/;
-#EXTINF:1 group-title="Radyolar", Avrasya Türk Radyo
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Avrasya Türk Radyo
 https://sslyayin.netyayin.net:10909/
-#EXTINF:1 group-title="Radyolar", Axa Rojava
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Axa Rojava
 https://stream.zeno.fm/h6mn2c8ha8zuv
-#EXTINF:1 group-title="Radyolar", Azadi Fm
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Azadi Fm
 https://amed.ozelip.com/8040/;
-#EXTINF:1 group-title="Radyolar", baba radyo
+#EXTINF:1 group-title="📻 RADYO KANALLARI", baba radyo
 http://officialbabaradyo.radyotvonline.net/babaofficial
-#EXTINF:1 group-title="Radyolar", Baba Radyo
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Baba Radyo
 http://46.20.7.116/
-#EXTINF:1 group-title="Radyolar", Baby Joy
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Baby Joy
 https://23623.live.streamtheworld.com/SC009_SO1AAC.aac?dist=https%3A%2F%2Fkarnaval.com%2Fradyolar%2Fbabyjoy&tdsdk=js-2.9&swm=false&pname=TDSdk&pversion=2.9&banners=300x250&gender=F&age=34_45&ses=AB&title=B%2CSM%2CEH&burst-time=15&sbmid=7cd2cdcf-161d-4c67-9e51-411cedc6bfe8
-#EXTINF:1 group-title="Radyolar", BABYLAND TURKEY
+#EXTINF:1 group-title="📻 RADYO KANALLARI", BABYLAND TURKEY
 https://moondigitaledge.radyotvonline.net/babyland/playlist.m3u8
-#EXTINF:1 group-title="Radyolar", BANAZ DOST FM
+#EXTINF:1 group-title="📻 RADYO KANALLARI", BANAZ DOST FM
 https://sssx.radyosfer.com/banazdostfm/stream
-#EXTINF:1 group-title="Radyolar", Banko Fm 1
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Banko Fm 1
 http://yayin.netradyom.com:9910/RADYOBANKO
-#EXTINF:1 group-title="Radyolar", BARIŞ FM
+#EXTINF:1 group-title="📻 RADYO KANALLARI", BARIŞ FM
 https://sslyayin.netyayin.net:10990/
-#EXTINF:1 group-title="Radyolar", Barış FM 103.2
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Barış FM 103.2
 https://barisfm.ozelip.com:9588/stream
-#EXTINF:1 group-title="Radyolar", Barış Radyo 104.8
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Barış Radyo 104.8
 https://yayin2.canliyayin.org:9350/stream?/;stream.mp3
-#EXTINF:1 group-title="Radyolar", BATI RADYO
+#EXTINF:1 group-title="📻 RADYO KANALLARI", BATI RADYO
 https://sslyayin.netyayin.net:10902/
-#EXTINF:1 group-title="Radyolar", Batı Radyo
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Batı Radyo
 https://sslyayin.netyayin.net:10902/
-#EXTINF:1 group-title="Radyolar", BAU RADYO
+#EXTINF:1 group-title="📻 RADYO KANALLARI", BAU RADYO
 https://ssl120.radyotelekom.com.tr/8106/stream.mp3
-#EXTINF:1 group-title="Radyolar", Bayram FM
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Bayram FM
 https://sslyayin.netyayin.net/3442/stream/;stream.mp3
-#EXTINF:1 group-title="Radyolar", BAYRAM FM TURKEY
+#EXTINF:1 group-title="📻 RADYO KANALLARI", BAYRAM FM TURKEY
 https://sslyayin.netyayin.net/3442/stream
-#EXTINF:1 group-title="Radyolar", Best FM
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Best FM
 https://ssldyg.radyotvonline.com/best/bestfm.stream/playlist.m3u8
-#EXTINF:1 group-title="Radyolar", BEST HİT
+#EXTINF:1 group-title="📻 RADYO KANALLARI", BEST HİT
 https://wowza3.radyotvonline.com/best/bestteen.stream/playlist.m3u8
-#EXTINF:1 group-title="Radyolar", BEST KINA
+#EXTINF:1 group-title="📻 RADYO KANALLARI", BEST KINA
 https://wowza3.radyotvonline.com/best/bestkina.stream/playlist.m3u8
-#EXTINF:1 group-title="Radyolar", BEST RAP
+#EXTINF:1 group-title="📻 RADYO KANALLARI", BEST RAP
 https://wowza3.radyotvonline.com/best/bestgicir.stream/playlist.m3u8
-#EXTINF:1 group-title="Radyolar", BEST SLOW
+#EXTINF:1 group-title="📻 RADYO KANALLARI", BEST SLOW
 https://hepsibest.radyotvonline.net/bestslow
-#EXTINF:1 group-title="Radyolar", BesteFM
+#EXTINF:1 group-title="📻 RADYO KANALLARI", BesteFM
 https://stream.zeno.fm/tnvnovtgozstv
-#EXTINF:1 group-title="Radyolar", BesteFM Mix
+#EXTINF:1 group-title="📻 RADYO KANALLARI", BesteFM Mix
 https://yayin.radyomadyo.com:8002/
-#EXTINF:1 group-title="Radyolar", Beyaz TV
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Beyaz TV
 https://beyaztv-live.daioncdn.net/beyaztv/beyaztv_1080p.m3u8
-#EXTINF:1 group-title="Radyolar", BİGA FM
+#EXTINF:1 group-title="📻 RADYO KANALLARI", BİGA FM
 https://radyo.yayin.com.tr:5896/
-#EXTINF:1 group-title="Radyolar", BİLECİK FM TURKEY
+#EXTINF:1 group-title="📻 RADYO KANALLARI", BİLECİK FM TURKEY
 http://bilecikfm.kesintisizyayin.com:9980/
-#EXTINF:1 group-title="Radyolar", Bitlis FM 98.8
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Bitlis FM 98.8
 https://ssl22.radyotelekom.com:8172/;
-#EXTINF:1 group-title="Radyolar", Bizim Radyo
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Bizim Radyo
 https://ip132.ozelip.com:7017/
-#EXTINF:1 group-title="Radyolar", BloombergHTradyo
+#EXTINF:1 group-title="📻 RADYO KANALLARI", BloombergHTradyo
 https://ciner-live.ercdn.net/bloombergradyo/bloombergradyo_1.m3u8
-#EXTINF:1 group-title="Radyolar", Bodrum Fm
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Bodrum Fm
 https://live.bodrumfm.org/stream.mp3
-#EXTINF:1 group-title="Radyolar", BOĞAZ FM
+#EXTINF:1 group-title="📻 RADYO KANALLARI", BOĞAZ FM
 https://radyo.yayin.com.tr:5938/
-#EXTINF:1 group-title="Radyolar", Borusan Klasik
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Borusan Klasik
 http://provisioning.streamtheworld.com/pls/BORUSAN_KLASIKAAC.pls
-#EXTINF:1 group-title="Radyolar", BRTK
+#EXTINF:1 group-title="📻 RADYO KANALLARI", BRTK
 http://sc.brtk.net:8000/
-#EXTINF:1 group-title="Radyolar", BURDUR FM
+#EXTINF:1 group-title="📻 RADYO KANALLARI", BURDUR FM
 https://sssx.radyosfer.com/burdurfm/stream
-#EXTINF:1 group-title="Radyolar", BURSA FM
+#EXTINF:1 group-title="📻 RADYO KANALLARI", BURSA FM
 https://radyo.yayin.com.tr:1055/
-#EXTINF:1 group-title="Radyolar", Can Radyo
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Can Radyo
 http://yayin1.yayindakiler.com:3124/;
-#EXTINF:1 group-title="Radyolar", Can Tv
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Can Tv
 https://livetv.canbroadcast.com:7443/canlican/tv.m3u8
-#EXTINF:1 group-title="Radyolar", Cantürk Radyo
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Cantürk Radyo
 https://moondigitaledge2.radyotvonline.net/cnnturk/playlist.m3u8?listeningSessionID=669e367246737fe5_6249184_Zq120UIn__0000001w2Bs&downloadSessionID=0
-#EXTINF:1 group-title="Radyolar", CEMRE FM
+#EXTINF:1 group-title="📻 RADYO KANALLARI", CEMRE FM
 https://yayin2.canliyayin.org:8024/
-#EXTINF:1 group-title="Radyolar", ÇEŞME VİKİNG RADYO
+#EXTINF:1 group-title="📻 RADYO KANALLARI", ÇEŞME VİKİNG RADYO
 https://ip169.ozelip.com/8432/stream
-#EXTINF:1 group-title="Radyolar", ÇINAR FM
+#EXTINF:1 group-title="📻 RADYO KANALLARI", ÇINAR FM
 https://sslyayin.netyayin.net:10992/
-#EXTINF:1 group-title="Radyolar", CLASSICLAND TURKEY
+#EXTINF:1 group-title="📻 RADYO KANALLARI", CLASSICLAND TURKEY
 https://moondigitaledge.radyotvonline.net/classicland/playlist.m3u8
-#EXTINF:1 group-title="Radyolar", Cnn Türk Radyo
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Cnn Türk Radyo
 https://moondigitaledge2.radyotvonline.net/cnnturk/playlist.m3u8?listeningSessionID=669e367246737fe5_6249184_Zq120UIn__0000001w2Bs&downloadSessionID=0
-#EXTINF:1 group-title="Radyolar", Coastiva Radio
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Coastiva Radio
 https://radio.coastiva.travel/listen/coastiva_radio/radio.mp3
-#EXTINF:1 group-title="Radyolar", COFFEE PROJECT RADYO
+#EXTINF:1 group-title="📻 RADYO KANALLARI", COFFEE PROJECT RADYO
 https://radyo.yayin.com.tr:5926/
-#EXTINF:1 group-title="Radyolar", DADA RADYO
+#EXTINF:1 group-title="📻 RADYO KANALLARI", DADA RADYO
 http://stream.laut.fm/dadaradio
-#EXTINF:1 group-title="Radyolar", Dadaş Fm Erzurum
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Dadaş Fm Erzurum
 https://sslyayin.netyayin.net:8084/stream/;stream.mp3
-#EXTINF:1 group-title="Radyolar", Damar Turk FM
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Damar Turk FM
 https://live.radyositesihazir.com:10997/;
-#EXTINF:1 group-title="Radyolar", DAMAR TURK FM
+#EXTINF:1 group-title="📻 RADYO KANALLARI", DAMAR TURK FM
 https://live.radyositesihazir.com:10997/
-#EXTINF:1 group-title="Radyolar", Damarın Merkezi Fm
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Damarın Merkezi Fm
 https://canli.arabeskinmerkezi.com:9180/listen.pls
-#EXTINF:1 group-title="Radyolar", DamarTurk FM
+#EXTINF:1 group-title="📻 RADYO KANALLARI", DamarTurk FM
 https://live.radyositesihazir.com:10997/stream?type=http&nocache=99881
-#EXTINF:1 group-title="Radyolar", Danceland
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Danceland
 https://likeradiostream.com/danceland
-#EXTINF:1 group-title="Radyolar", DanceLand Anthems
+#EXTINF:1 group-title="📻 RADYO KANALLARI", DanceLand Anthems
 https://likeradiostream.com/dancelandanthems
-#EXTINF:1 group-title="Radyolar", Danceland turkey
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Danceland turkey
 https://moondigitaledge.radyotvonline.net/danceland/playlist.m3u8
-#EXTINF:1 group-title="Radyolar", DateLine IP
+#EXTINF:1 group-title="📻 RADYO KANALLARI", DateLine IP
 https://stream.datelineip.com/hls/datelineip/live.m3u8
-#EXTINF:1 group-title="Radyolar", DEDEMİN RADYOSU
+#EXTINF:1 group-title="📻 RADYO KANALLARI", DEDEMİN RADYOSU
 https://anadolu.liderhost.com.tr/9002/stream
-#EXTINF:1 group-title="Radyolar", Denge Gundeme
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Denge Gundeme
 http://kesintisizyayin.com:1656/
-#EXTINF:1 group-title="Radyolar", DENİZ FM
+#EXTINF:1 group-title="📻 RADYO KANALLARI", DENİZ FM
 https://sssx.radyosfer.com/denizfm/stream
-#EXTINF:1 group-title="Radyolar", DERYA FM
+#EXTINF:1 group-title="📻 RADYO KANALLARI", DERYA FM
 https://yayin.turkhosted.com:6032/
-#EXTINF:1 group-title="Radyolar", Dijital radyo
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Dijital radyo
 https://anadolu.liderhost.com.tr:10961/;
-#EXTINF:1 group-title="Radyolar", dinamo.fm caffe
+#EXTINF:1 group-title="📻 RADYO KANALLARI", dinamo.fm caffe
 http://channels.dinamo.fm/caffe-mp3
-#EXTINF:1 group-title="Radyolar", dinamo.fm deep
+#EXTINF:1 group-title="📻 RADYO KANALLARI", dinamo.fm deep
 http://channels.dinamo.fm/deep-mp3
-#EXTINF:1 group-title="Radyolar", dinamo.fm discotheque
+#EXTINF:1 group-title="📻 RADYO KANALLARI", dinamo.fm discotheque
 http://channels.dinamo.fm/discotheque-mp3
-#EXTINF:1 group-title="Radyolar", dinamo.fm fluent
+#EXTINF:1 group-title="📻 RADYO KANALLARI", dinamo.fm fluent
 http://channels.dinamo.fm/fluent-mp3
-#EXTINF:1 group-title="Radyolar", dinamo.fm legacy
+#EXTINF:1 group-title="📻 RADYO KANALLARI", dinamo.fm legacy
 http://channels.dinamo.fm/legacy-mp3
-#EXTINF:1 group-title="Radyolar", dinamo.fm live from minimuzikhol
+#EXTINF:1 group-title="📻 RADYO KANALLARI", dinamo.fm live from minimuzikhol
 http://channels.dinamo.fm/mmradyo-mp3
-#EXTINF:1 group-title="Radyolar", dinamo.fm locodyno
+#EXTINF:1 group-title="📻 RADYO KANALLARI", dinamo.fm locodyno
 http://channels.dinamo.fm/locodyno-mp3
-#EXTINF:1 group-title="Radyolar", dinamo.fm sleep
+#EXTINF:1 group-title="📻 RADYO KANALLARI", dinamo.fm sleep
 http://channels.dinamo.fm/sleep-mp3
-#EXTINF:1 group-title="Radyolar", dinamo.fm smog
+#EXTINF:1 group-title="📻 RADYO KANALLARI", dinamo.fm smog
 http://channels.dinamo.fm/smog-mp3
-#EXTINF:1 group-title="Radyolar", Discoland
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Discoland
 https://moondigitaledge.radyotvonline.net/discoland/playlist.m3u8
-#EXTINF:1 group-title="Radyolar", Diyanet Kur'an Radyo
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Diyanet Kur'an Radyo
 https://eustr73.mediatriple.net/videoonlylive/mtikoimxnztxlive/broadcast_5e3c14192aa92.smil/playlist.m3u8
-#EXTINF:1 group-title="Radyolar", Diyanet Radyo
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Diyanet Radyo
 https://eustr73.mediatriple.net/videoonlylive/mtikoimxnztxlive/broadcast_5e3c1171d7d2a.smil/playlist.m3u8
-#EXTINF:1 group-title="Radyolar", Diyarbakır Çağrı FM
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Diyarbakır Çağrı FM
 https://live.cagrifm.com.tr/cagrifm
-#EXTINF:1 group-title="Radyolar", DO U FM
+#EXTINF:1 group-title="📻 RADYO KANALLARI", DO U FM
 https://sslyayin.netyayin.net:10935/
-#EXTINF:1 group-title="Radyolar", DOĞAN 21
+#EXTINF:1 group-title="📻 RADYO KANALLARI", DOĞAN 21
 https://radyo.yayindakiler.com:3024/
-#EXTINF:1 group-title="Radyolar", Doğan 22
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Doğan 22
 http://yayin1.yayindakiler.com:3024/;
-#EXTINF:1 group-title="Radyolar", Doğu Radyo
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Doğu Radyo
 http://198.7.59.28:8146/
-#EXTINF:1 group-title="Radyolar", DOLU RADYO
+#EXTINF:1 group-title="📻 RADYO KANALLARI", DOLU RADYO
 https://sslyayin.radyoyayini.com:7070/
-#EXTINF:1 group-title="Radyolar", Dost
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Dost
 http://yayin1.yayindakiler.com:3156/
-#EXTINF:1 group-title="Radyolar", Dost FM
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Dost FM
 http://yayin.dostfm.com:8920/;.mp3?no_dl
-#EXTINF:1 group-title="Radyolar", Dost Radyo
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Dost Radyo
 http://yayin1.yayindakiler.com:3156/;
-#EXTINF:1 group-title="Radyolar", DT NOSTALJİ
+#EXTINF:1 group-title="📻 RADYO KANALLARI", DT NOSTALJİ
 https://canli.dtnostalji.com.tr/9999/stream
-#EXTINF:1 group-title="Radyolar", DÜNYADAN SESLER
+#EXTINF:1 group-title="📻 RADYO KANALLARI", DÜNYADAN SESLER
 https://stream.radiojar.com/cg24hdbwa0hvv
-#EXTINF:1 group-title="Radyolar", Easyland
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Easyland
 https://moondigitaledge.radyotvonline.net/easyland/playlist.m3u8
-#EXTINF:1 group-title="Radyolar", Edizfm
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Edizfm
 https://edizfm.ozelip.com/8030/stream
-#EXTINF:1 group-title="Radyolar", efkar
+#EXTINF:1 group-title="📻 RADYO KANALLARI", efkar
 https://playerservices.streamtheworld.com/api/livestream-redirect/EFKAR.mp3
-#EXTINF:1 group-title="Radyolar", EFSANE 4LÜ TURKEY
+#EXTINF:1 group-title="📻 RADYO KANALLARI", EFSANE 4LÜ TURKEY
 https://moondigitalmaster.radyotvonline.net/efsane4lu/playlist.m3u8
-#EXTINF:1 group-title="Radyolar", EFSANE HOME
+#EXTINF:1 group-title="📻 RADYO KANALLARI", EFSANE HOME
 http://37.247.98.8/stream/24/
-#EXTINF:1 group-title="Radyolar", EGE HAVALARI TURKEY
+#EXTINF:1 group-title="📻 RADYO KANALLARI", EGE HAVALARI TURKEY
 https://moondigitalmaster.radyotvonline.net/egehavalari/playlist.m3u8
-#EXTINF:1 group-title="Radyolar", EGE KAMPÜS
+#EXTINF:1 group-title="📻 RADYO KANALLARI", EGE KAMPÜS
 https://stream.ege.edu.tr/hls/rek.m3u8
-#EXTINF:1 group-title="Radyolar", Elazığ Mavi Radyo
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Elazığ Mavi Radyo
 https://yayin.turkhosted.com/6066/stream
-#EXTINF:1 group-title="Radyolar", Emek radyo
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Emek radyo
 http://yayin1.radyohizmeti.com:8585/;
-#EXTINF:1 group-title="Radyolar", Enderun FM
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Enderun FM
 http://yayin2.canliyayin.org:7052/;*.mp3
-#EXTINF:1 group-title="Radyolar", Engelliler radyo
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Engelliler radyo
 https://stream.zeno.fm/iuqovax9ftsvv
-#EXTINF:1 group-title="Radyolar", Enradio
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Enradio
 https://radyo1.radyo-dinle.tc/8098/stream
-#EXTINF:1 group-title="Radyolar", Ereğli FM
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Ereğli FM
 http://radyo.yayindakiler.com:3000/stream
-#EXTINF:1 group-title="Radyolar", Erkam Radyo
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Erkam Radyo
 https://api-tv5.yayin.com.tr:8002/mp3
-#EXTINF:1 group-title="Radyolar", Erkam Radyo 2nd Stream
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Erkam Radyo 2nd Stream
 https://yayin2.canliyayin.org:10910/stream?
-#EXTINF:1 group-title="Radyolar", ERT ELAZIĞ
+#EXTINF:1 group-title="📻 RADYO KANALLARI", ERT ELAZIĞ
 https://radyo.yayin.com.tr:8012/
-#EXTINF:1 group-title="Radyolar", Erzincan Cem Radyo
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Erzincan Cem Radyo
 https://erzincan.80.yayin.com.tr/stream
-#EXTINF:1 group-title="Radyolar", ERZİNCAN FM
+#EXTINF:1 group-title="📻 RADYO KANALLARI", ERZİNCAN FM
 https://sslyayin.netyayin.net:10943/
-#EXTINF:1 group-title="Radyolar", Erzincan Nostalji Radyo
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Erzincan Nostalji Radyo
 https://erzincannostalji.ozelip.com/8238/stream
-#EXTINF:1 group-title="Radyolar", Esas radyo
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Esas radyo
 https://yayin.turkhosted.com:6034/stream/;stream.mp3
-#EXTINF:1 group-title="Radyolar", Espiye FM
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Espiye FM
 https://anadolu.liderhost.com.tr/9028/stream
-#EXTINF:1 group-title="Radyolar", EVRENSEL FM
+#EXTINF:1 group-title="📻 RADYO KANALLARI", EVRENSEL FM
 https://ssl16.ozelip.com/asistan/stream/914fcb8228b91c6fe05b3bd0fa85299c
-#EXTINF:1 group-title="Radyolar", EZGİ RADYO
+#EXTINF:1 group-title="📻 RADYO KANALLARI", EZGİ RADYO
 https://sslyayin.netyayin.net/elazigezgiradyo/stream/;
-#EXTINF:1 group-title="Radyolar", Fakir Fm
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Fakir Fm
 https://live.radyositesihazir.com/1025/stream/
-#EXTINF:1 group-title="Radyolar", Fenerbahce Radyo
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Fenerbahce Radyo
 http://91.232.174.18:8000/Stream
-#EXTINF:1 group-title="Radyolar", Fenomen 2010'lar 256
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Fenomen 2010'lar 256
 https://live.radyofenomen.com/fenomen2010/256/chunks.m3u8
-#EXTINF:1 group-title="Radyolar", Fenomen 256
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Fenomen 256
 https://live.radyofenomen.com/fenomen/256/chunks.m3u8
-#EXTINF:1 group-title="Radyolar", FENOMEN AKUSTIK
+#EXTINF:1 group-title="📻 RADYO KANALLARI", FENOMEN AKUSTIK
 https://live.radyofenomen.com/fenomenakustik/abr/fenomenakustik/128/chunks.m3u8
-#EXTINF:1 group-title="Radyolar", Fenomen Clubbin 256
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Fenomen Clubbin 256
 https://live.radyofenomen.com/fenomenclubbin/256/chunks.m3u8
-#EXTINF:1 group-title="Radyolar", FENOMEN DANS
+#EXTINF:1 group-title="📻 RADYO KANALLARI", FENOMEN DANS
 https://live.radyofenomen.com/fenomendans/abr/fenomendans/128/chunks.m3u8
-#EXTINF:1 group-title="Radyolar", Fenomen Dans 256
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Fenomen Dans 256
 https://live.radyofenomen.com/fenomendans/256/chunks.m3u8
-#EXTINF:1 group-title="Radyolar", FENOMEN KARISIK
+#EXTINF:1 group-title="📻 RADYO KANALLARI", FENOMEN KARISIK
 https://live.radyofenomen.com/fenomenkarisik/abr/fenomenkarisik/128/chunks.m3u8
-#EXTINF:1 group-title="Radyolar", Fenomen Karışık 256
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Fenomen Karışık 256
 https://live.radyofenomen.com/fenomenkarisik/256/chunks.m3u8
-#EXTINF:1 group-title="Radyolar", FENOMEN POP
+#EXTINF:1 group-title="📻 RADYO KANALLARI", FENOMEN POP
 https://live.radyofenomen.com/fenomenpop/abr/fenomenpop/128/chunks.m3u8
-#EXTINF:1 group-title="Radyolar", Fenomen Pop 256
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Fenomen Pop 256
 https://live.radyofenomen.com/fenomenpop/256/chunks.m3u8
-#EXTINF:1 group-title="Radyolar", FENOMEN RAP
+#EXTINF:1 group-title="📻 RADYO KANALLARI", FENOMEN RAP
 https://live.radyofenomen.com/fenomenrap/abr/fenomenrap/128/chunks.m3u8
-#EXTINF:1 group-title="Radyolar", FENOMEN TÜRK
+#EXTINF:1 group-title="📻 RADYO KANALLARI", FENOMEN TÜRK
 https://live.radyofenomen.com/fenomenturk/abr/fenomenturk/256/chunks.m3u8
-#EXTINF:1 group-title="Radyolar", Fenomen Türk 256
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Fenomen Türk 256
 https://live.radyofenomen.com/fenomenturk/256/chunks.m3u8
-#EXTINF:1 group-title="Radyolar", FG 93.8 (Future Generation) mp3 128k
+#EXTINF:1 group-title="📻 RADYO KANALLARI", FG 93.8 (Future Generation) mp3 128k
 https://edge1.radyotvonline.net/shoutcast/play/fg
-#EXTINF:1 group-title="Radyolar", FIND A CUTİE
+#EXTINF:1 group-title="📻 RADYO KANALLARI", FIND A CUTİE
 https://stream.zeno.fm/lyl2uv7fcvovv
-#EXTINF:1 group-title="Radyolar", FIND A CUTİE <3
+#EXTINF:1 group-title="📻 RADYO KANALLARI", FIND A CUTİE <3
 https://stream.zeno.fm/lyl2uv7fcvovv
-#EXTINF:1 group-title="Radyolar", Fırat FM
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Fırat FM
 https://anadolu.liderhost.com.tr:10912/;
-#EXTINF:1 group-title="Radyolar", FLOW RADYO
+#EXTINF:1 group-title="📻 RADYO KANALLARI", FLOW RADYO
 https://moondigitaledge.radyotvonline.net/flow/playlist.m3u8
-#EXTINF:1 group-title="Radyolar", FLOWRADYO
+#EXTINF:1 group-title="📻 RADYO KANALLARI", FLOWRADYO
 https://moondigitaledge.radyotvonline.net/flow/playlist.m3u8
-#EXTINF:1 group-title="Radyolar", FRİGBO
+#EXTINF:1 group-title="📻 RADYO KANALLARI", FRİGBO
 https://station.frigbo.com/listen/frigbo/radio.mp3
-#EXTINF:1 group-title="Radyolar", FULL FM
+#EXTINF:1 group-title="📻 RADYO KANALLARI", FULL FM
 https://listen.powerapp.com.tr/powerdance/abr/playlist.m3u8
-#EXTINF:1 group-title="Radyolar", GARAJ RADYO
+#EXTINF:1 group-title="📻 RADYO KANALLARI", GARAJ RADYO
 https://moondigitaledge.radyotvonline.net/garajradyo/playlist.m3u8
-#EXTINF:1 group-title="Radyolar", GELİŞİM RADYO
+#EXTINF:1 group-title="📻 RADYO KANALLARI", GELİŞİM RADYO
 https://radyo.yayindakiler.com:4008/listen.pls?sid=1
-#EXTINF:1 group-title="Radyolar", Genç FM
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Genç FM
 https://yayin1.canlitv.fun/radyo/gencfm/chunklist_w1257533803.m3u8
-#EXTINF:1 group-title="Radyolar", GENÇ KRAL FM
+#EXTINF:1 group-title="📻 RADYO KANALLARI", GENÇ KRAL FM
 https://anadolu.liderhost.com.tr:10853/;
-#EXTINF:1 group-title="Radyolar", GENÇ RADYO
+#EXTINF:1 group-title="📻 RADYO KANALLARI", GENÇ RADYO
 https://yayin.turkhosted.com:6030/
-#EXTINF:1 group-title="Radyolar", GENÇLİK RADYOSU
+#EXTINF:1 group-title="📻 RADYO KANALLARI", GENÇLİK RADYOSU
 https://canli.radyogenclik.com:9000/
-#EXTINF:1 group-title="Radyolar", Gevaş Sesi Radyosu
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Gevaş Sesi Radyosu
 https://live.radyositesihazir.com:8056/stream
-#EXTINF:1 group-title="Radyolar", Giresun FM
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Giresun FM
 http://yayin.canliyayin.org:9482/;
-#EXTINF:1 group-title="Radyolar", GÖKKUŞAĞI RADYO TURKEY
+#EXTINF:1 group-title="📻 RADYO KANALLARI", GÖKKUŞAĞI RADYO TURKEY
 http://gokkusagiradyo.kesintisizyayin.com:8008/
-#EXTINF:1 group-title="Radyolar", Göl Radyo
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Göl Radyo
 https://28553.live.streamtheworld.com/SUPER_FM_ITUNES.mp3
-#EXTINF:1 group-title="Radyolar", Gönül FM 97.3
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Gönül FM 97.3
 https://sslyayin.netyayin.net/gonulfm/stream
-#EXTINF:1 group-title="Radyolar", Govend radyo
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Govend radyo
 https://stream-56.zeno.fm/xzzu8kynq2zuv?zs=nZP7ZCRXQPOpDFenayr0bQ
-#EXTINF:1 group-title="Radyolar", Gözyaşı FM
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Gözyaşı FM
 http://yayin1.canliyayin.org:8700/;*.mp3
-#EXTINF:1 group-title="Radyolar", GREEKLAND
+#EXTINF:1 group-title="📻 RADYO KANALLARI", GREEKLAND
 https://moondigitaledge.radyotvonline.net/greekland/playlist.m3u8
-#EXTINF:1 group-title="Radyolar", Gül Fm
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Gül Fm
 https://yayin2.canliyayin.org:10989/;*.mp3
-#EXTINF:1 group-title="Radyolar", Gundi Fm
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Gundi Fm
 http://gundifm.ozelip.com:7830/;
-#EXTINF:1 group-title="Radyolar", Gundi FM
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Gundi FM
 http://gundifm.ozelip.com:7830/;
-#EXTINF:1 group-title="Radyolar", GURBETCİ FM
+#EXTINF:1 group-title="📻 RADYO KANALLARI", GURBETCİ FM
 https://sssx.radyosfer.com/gurbetcifm/
-#EXTINF:1 group-title="Radyolar", Haber Türk Radyo
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Haber Türk Radyo
 http://haberturkradyo.radyotvonline.net/haberturkradyo
-#EXTINF:1 group-title="Radyolar", HABER TÜRK RADYO
+#EXTINF:1 group-title="📻 RADYO KANALLARI", HABER TÜRK RADYO
 https://haberturkradyo.radyotvonline.net/haberturkradyo
-#EXTINF:1 group-title="Radyolar", Habertürk Radyo
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Habertürk Radyo
 https://ciner.daioncdn.net/haberturktv/haberturktv_1080p.m3u8?sid=67dy0kx38l3a&app=c98ab0b0-50cc-495b-bb37-778e91f5ff5b&ce=3
-#EXTINF:1 group-title="Radyolar", Halk Radyo
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Halk Radyo
 https://anadolu.liderhost.com.tr:10876/;
-#EXTINF:1 group-title="Radyolar", Havin FM
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Havin FM
 http://yayin6.radyohizmeti.com:7050/;stream.mp3
-#EXTINF:1 group-title="Radyolar", HAYAL FM
+#EXTINF:1 group-title="📻 RADYO KANALLARI", HAYAL FM
 https://panel.radyomhd.com:8050/
-#EXTINF:1 group-title="Radyolar", HAYAT MİX SLOW
+#EXTINF:1 group-title="📻 RADYO KANALLARI", HAYAT MİX SLOW
 https://radyo.yayin.com.tr:4090/mp3
-#EXTINF:1 group-title="Radyolar", HAYATMİX
+#EXTINF:1 group-title="📻 RADYO KANALLARI", HAYATMİX
 https://hayatmix.yayin.com.tr/mp3
-#EXTINF:1 group-title="Radyolar", HAYATMİX ARABESK
+#EXTINF:1 group-title="📻 RADYO KANALLARI", HAYATMİX ARABESK
 https://radyo.yayin.com.tr:4078/mp3
-#EXTINF:1 group-title="Radyolar", HaYaTMiX Slow
+#EXTINF:1 group-title="📻 RADYO KANALLARI", HaYaTMiX Slow
 https://radyo.yayin.com.tr:4090/mp3
-#EXTINF:1 group-title="Radyolar", Heart FM 103.4
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Heart FM 103.4
 https://live.heartfm.com.tr/listen/heart_fm/128.aac
-#EXTINF:1 group-title="Radyolar", Hedef Radyo
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Hedef Radyo
 https://ssldyg.radyotvonline.com/live/hedefradyo.stream/playlist.m3u8
-#EXTINF:1 group-title="Radyolar", Hemdem Radyo
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Hemdem Radyo
 http://yayin.hemdemradyo.com/
-#EXTINF:1 group-title="Radyolar", Her An Kur'an Her An Mutluluk
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Her An Kur'an Her An Mutluluk
 https://radio.mihr.com/radio/8050/radio.mp3
-#EXTINF:1 group-title="Radyolar", HEY RADYO
+#EXTINF:1 group-title="📻 RADYO KANALLARI", HEY RADYO
 https://usa4.fastcast4u.com/proxy/radyoizmirfm/mp3stream128
-#EXTINF:1 group-title="Radyolar", HOME KLASİK TURKEY
+#EXTINF:1 group-title="📻 RADYO KANALLARI", HOME KLASİK TURKEY
 https://ssl4.radyotvonline.com/radyohome/klasikhome.stream_aac/playlist.m3u8
-#EXTINF:1 group-title="Radyolar", HOŞ MiX
+#EXTINF:1 group-title="📻 RADYO KANALLARI", HOŞ MiX
 https://www.hosmix.com/listen.asx
-#EXTINF:1 group-title="Radyolar", HOS MİX
+#EXTINF:1 group-title="📻 RADYO KANALLARI", HOS MİX
 https://anadolu.liderhost.com.tr:10871/
-#EXTINF:1 group-title="Radyolar", HOUSELAND TURKEY
+#EXTINF:1 group-title="📻 RADYO KANALLARI", HOUSELAND TURKEY
 https://moondigitaledge.radyotvonline.net/houseland/playlist.m3u8
-#EXTINF:1 group-title="Radyolar", https://turkmedya-live.ercdn.net/tv24/tv24.m3u8
+#EXTINF:1 group-title="📻 RADYO KANALLARI", https://turkmedya-live.ercdn.net/tv24/tv24.m3u8
 https://turkmedya-live.ercdn.net/tv24/tv24.m3u8
-#EXTINF:1 group-title="Radyolar", İhya Fm
+#EXTINF:1 group-title="📻 RADYO KANALLARI", İhya Fm
 https://radyo.yayin.com.tr:2727/stream
-#EXTINF:1 group-title="Radyolar", imaj fm
+#EXTINF:1 group-title="📻 RADYO KANALLARI", imaj fm
 https://sslyayin.netyayin.net/imajfm/stream/;stream.mp3
-#EXTINF:1 group-title="Radyolar", imaj fm Erzurum
+#EXTINF:1 group-title="📻 RADYO KANALLARI", imaj fm Erzurum
 https://sslyayin.netyayin.net/imajfm/stream/;stream.mp3
-#EXTINF:1 group-title="Radyolar", İmbat FM
+#EXTINF:1 group-title="📻 RADYO KANALLARI", İmbat FM
 https://radyo.medyahost.com.tr/8034/stream
-#EXTINF:1 group-title="Radyolar", İNCİTEK FM
+#EXTINF:1 group-title="📻 RADYO KANALLARI", İNCİTEK FM
 https://radyo.yayindakiler.com:4204/
-#EXTINF:1 group-title="Radyolar", irvess
+#EXTINF:1 group-title="📻 RADYO KANALLARI", irvess
 https://irvess.com/stream/irvess
-#EXTINF:1 group-title="Radyolar", istanbul fm
+#EXTINF:1 group-title="📻 RADYO KANALLARI", istanbul fm
 https://live.radyofenomen.com/istanbulfm/128/playlist.m3u8
-#EXTINF:1 group-title="Radyolar", İstanbul FM
+#EXTINF:1 group-title="📻 RADYO KANALLARI", İstanbul FM
 https://yayin.istanbulfm.com.tr/istanbulfm/playlist.m3u8
-#EXTINF:1 group-title="Radyolar", istanbulfm
+#EXTINF:1 group-title="📻 RADYO KANALLARI", istanbulfm
 https://live.radyofenomen.com/istanbulfm/128/playlist.m3u8
-#EXTINF:1 group-title="Radyolar", İTÜ Klasik
+#EXTINF:1 group-title="📻 RADYO KANALLARI", İTÜ Klasik
 http://160.75.86.29:8088/ituklasikmp3
-#EXTINF:1 group-title="Radyolar", İTÜ Radyosu Rock
+#EXTINF:1 group-title="📻 RADYO KANALLARI", İTÜ Radyosu Rock
 http://160.75.86.29:8095/
-#EXTINF:1 group-title="Radyolar", Joy Fm
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Joy Fm
 http://provisioning.streamtheworld.com/pls/JOY_FMAAC.pls
-#EXTINF:1 group-title="Radyolar", Joy FM Istanbul
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Joy FM Istanbul
 http://21633.live.streamtheworld.com/JOY_FM128AAC.aac
-#EXTINF:1 group-title="Radyolar", JOY TÜRK FM
+#EXTINF:1 group-title="📻 RADYO KANALLARI", JOY TÜRK FM
 https://playerservices.streamtheworld.com/api/livestream-redirect/JOY_TURK_ITUNES.mp3
-#EXTINF:1 group-title="Radyolar", JOY TÜRK ROCK TURKEY
+#EXTINF:1 group-title="📻 RADYO KANALLARI", JOY TÜRK ROCK TURKEY
 https://playerservices.streamtheworld.com/api/livestream-redirect/JOYTURK_ROCK_SC?/
-#EXTINF:1 group-title="Radyolar", JOY TÜRK TURKEY
+#EXTINF:1 group-title="📻 RADYO KANALLARI", JOY TÜRK TURKEY
 https://playerservices.streamtheworld.com/api/livestream-redirect/JOY_TURK_SC?/
-#EXTINF:1 group-title="Radyolar", JoyTürk Akustik
+#EXTINF:1 group-title="📻 RADYO KANALLARI", JoyTürk Akustik
 http://playerservices.streamtheworld.com/api/livestream-redirect/JOYTURK_AKUSTIK128AAC.aac
-#EXTINF:1 group-title="Radyolar", joytürk fm
+#EXTINF:1 group-title="📻 RADYO KANALLARI", joytürk fm
 https://playerservices.streamtheworld.com/pls/JOY_TURK.pls
-#EXTINF:1 group-title="Radyolar", JoyTürk Rock
+#EXTINF:1 group-title="📻 RADYO KANALLARI", JoyTürk Rock
 http://21633.live.streamtheworld.com/JOYTURK_ROCK128AAC.aac?/;stream.mp3
-#EXTINF:1 group-title="Radyolar", Kafa Radyo
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Kafa Radyo
 https://radyofitrat.radyotvonline.net/
-#EXTINF:1 group-title="Radyolar", Kalbe Dokunan Şarkılar
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Kalbe Dokunan Şarkılar
 https://live.sinirsizhost.com.tr/8058/stream
-#EXTINF:1 group-title="Radyolar", Kalp FM
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Kalp FM
 https://yayin.kalpfm.com:8080/
-#EXTINF:1 group-title="Radyolar", Kampüs FM 99
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Kampüs FM 99
 https://kampusfm.gumushane.edu.tr/stream/stream
-#EXTINF:1 group-title="Radyolar", Karadeniz FM
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Karadeniz FM
 https://moondigitaledge.radyotvonline.net/karadenizfm/playlist.m3u8
-#EXTINF:1 group-title="Radyolar", Karadut Fm
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Karadut Fm
 https://yayin5.radyohizmeti.com/9982/stream
-#EXTINF:1 group-title="Radyolar", KARMA TÜRK
+#EXTINF:1 group-title="📻 RADYO KANALLARI", KARMA TÜRK
 https://yayin.radyomadyo.com:8006/stream
-#EXTINF:1 group-title="Radyolar", KARMA TÜRK SLOW
+#EXTINF:1 group-title="📻 RADYO KANALLARI", KARMA TÜRK SLOW
 https://yayin.radyomadyo.com:8004/stream
-#EXTINF:1 group-title="Radyolar", Keira FM
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Keira FM
 https://stream.casthost.net/listen/keira_fm/radio.mp3
-#EXTINF:1 group-title="Radyolar", Kent FM
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Kent FM
 https://moondigitalmaster.radyotvonline.net/kentfm/playlist.m3u8
-#EXTINF:1 group-title="Radyolar", KENT RADYO
+#EXTINF:1 group-title="📻 RADYO KANALLARI", KENT RADYO
 https://anadolu.liderhost.com.tr:10906/
-#EXTINF:1 group-title="Radyolar", KEYF STATION
+#EXTINF:1 group-title="📻 RADYO KANALLARI", KEYF STATION
 http://yayin.radyomadyo.com:8002/stream
-#EXTINF:1 group-title="Radyolar", KİSS GENÇ
+#EXTINF:1 group-title="📻 RADYO KANALLARI", KİSS GENÇ
 https://dijimedya.radyotvonline.net/gncradyo
-#EXTINF:1 group-title="Radyolar", KİSS GOLD TÜRK
+#EXTINF:1 group-title="📻 RADYO KANALLARI", KİSS GOLD TÜRK
 https://dijimedya.radyotvonline.net/goldturk
-#EXTINF:1 group-title="Radyolar", KİSS LOVE RADYO TURKEY
+#EXTINF:1 group-title="📻 RADYO KANALLARI", KİSS LOVE RADYO TURKEY
 https://anadolu.liderhost.com.tr:10964/
-#EXTINF:1 group-title="Radyolar", KİSS MUSİKİ
+#EXTINF:1 group-title="📻 RADYO KANALLARI", KİSS MUSİKİ
 https://dijimedya.radyotvonline.net/radyomusiki
-#EXTINF:1 group-title="Radyolar", KİSS SLOW
+#EXTINF:1 group-title="📻 RADYO KANALLARI", KİSS SLOW
 https://radyo.slmbilisim.net/8004/stream
-#EXTINF:1 group-title="Radyolar", KISS SPEED UP
+#EXTINF:1 group-title="📻 RADYO KANALLARI", KISS SPEED UP
 https://dijimedya.radyotvonline.net/speedup
-#EXTINF:1 group-title="Radyolar", Kiss Türk
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Kiss Türk
 https://kiss.radyotvonline.net/kissturk
-#EXTINF:1 group-title="Radyolar", KİSS TÜRK SLOW
+#EXTINF:1 group-title="📻 RADYO KANALLARI", KİSS TÜRK SLOW
 http://dijimedya.radyotvonline.net/turkslow
-#EXTINF:1 group-title="Radyolar", KIYI Muzik
+#EXTINF:1 group-title="📻 RADYO KANALLARI", KIYI Muzik
 https://kiyi.radioca.st/stream
-#EXTINF:1 group-title="Radyolar", KIYI Turkce
+#EXTINF:1 group-title="📻 RADYO KANALLARI", KIYI Turkce
 https://kiyiturk.radioca.st/stream
-#EXTINF:1 group-title="Radyolar", Kıyı Caz
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Kıyı Caz
 https://caz.radioca.st/stream
-#EXTINF:1 group-title="Radyolar", Kıyı Gece
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Kıyı Gece
 https://gece.radioca.st/
-#EXTINF:1 group-title="Radyolar", Kıyı Müzik
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Kıyı Müzik
 https://kiyi.radioca.st/stream
-#EXTINF:1 group-title="Radyolar", Kıyı Radyo
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Kıyı Radyo
 https://kiyi.radioca.st/stream
-#EXTINF:1 group-title="Radyolar", Kıyı Türkçe
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Kıyı Türkçe
 https://kiyiturk.radioca.st/stream
-#EXTINF:1 group-title="Radyolar", KLAS RADİO TURKEY
+#EXTINF:1 group-title="📻 RADYO KANALLARI", KLAS RADİO TURKEY
 https://anadolu.liderhost.com.tr:10929/
-#EXTINF:1 group-title="Radyolar", KLASİK HOME
+#EXTINF:1 group-title="📻 RADYO KANALLARI", KLASİK HOME
 http://37.247.98.8/stream/32/
-#EXTINF:1 group-title="Radyolar", Konya İsra FM
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Konya İsra FM
 https://yayin2.canliyayin.org:8210/;stream
-#EXTINF:1 group-title="Radyolar", Köroğlu FM
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Köroğlu FM
 https://yayin.turkhosted.com:6068/stream?/;stream.mp3
-#EXTINF:1 group-title="Radyolar", KRAL FM
+#EXTINF:1 group-title="📻 RADYO KANALLARI", KRAL FM
 https://dygedge2.radyotvonline.net/kralfm/playlist.m3u8
-#EXTINF:1 group-title="Radyolar", KRAL POP ALTERNATİF 2
+#EXTINF:1 group-title="📻 RADYO KANALLARI", KRAL POP ALTERNATİF 2
 https://ssldyg.radyotvonline.com/smil/smil:kralpop.smil/playlist.m3u8
-#EXTINF:1 group-title="Radyolar", KRAL TÜRK FM
+#EXTINF:1 group-title="📻 RADYO KANALLARI", KRAL TÜRK FM
 https://live.radyositesihazir.com/8032/stream
-#EXTINF:1 group-title="Radyolar", KTU
+#EXTINF:1 group-title="📻 RADYO KANALLARI", KTU
 https://sslyayin.netyayin.net/radyoktu/stream/;type=mp3
-#EXTINF:1 group-title="Radyolar", Küpe FM
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Küpe FM
 https://icecast.netmedya.net/kupefm
-#EXTINF:1 group-title="Radyolar", KURAN VE MEAL
+#EXTINF:1 group-title="📻 RADYO KANALLARI", KURAN VE MEAL
 http://82.145.41.8:19175/
-#EXTINF:1 group-title="Radyolar", KURAN ve TÜRKÇE MEAL
+#EXTINF:1 group-title="📻 RADYO KANALLARI", KURAN ve TÜRKÇE MEAL
 http://82.145.41.8:19175/
-#EXTINF:1 group-title="Radyolar", Kurd1
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Kurd1
 https://www.radioking.com/play/kurd1-radyo
-#EXTINF:1 group-title="Radyolar", Kurd1 FM
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Kurd1 FM
 https://listen.radioking.com/radio/119251/stream/158701
-#EXTINF:1 group-title="Radyolar", KUZEY FM TURKEY
+#EXTINF:1 group-title="📻 RADYO KANALLARI", KUZEY FM TURKEY
 http://yayin.yayindakiler.com:3028/
-#EXTINF:1 group-title="Radyolar", LALEGÜL FM
+#EXTINF:1 group-title="📻 RADYO KANALLARI", LALEGÜL FM
 https://icecast.netmedya.net/lalegulfm
-#EXTINF:1 group-title="Radyolar", LATERADİO
+#EXTINF:1 group-title="📻 RADYO KANALLARI", LATERADİO
 https://radio.lateradio.live/;
-#EXTINF:1 group-title="Radyolar", Lig Radyo
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Lig Radyo
 https://turkmedya.radyotvonline.com/turkmedya/ligradyo.stream/playlist.m3u8
-#EXTINF:1 group-title="Radyolar", literal
+#EXTINF:1 group-title="📻 RADYO KANALLARI", literal
 https://playerservices.streamtheworld.com/api/livestream-redirect/LITERAL128AAC.aac
-#EXTINF:1 group-title="Radyolar", lokum fm
+#EXTINF:1 group-title="📻 RADYO KANALLARI", lokum fm
 http://37.247.98.9/stream/493/?/;stream.mp3
-#EXTINF:1 group-title="Radyolar", loops radio
+#EXTINF:1 group-title="📻 RADYO KANALLARI", loops radio
 https://progressive.ozelip.com/7670/stream
-#EXTINF:1 group-title="Radyolar", Loops Radio Elektronica Station
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Loops Radio Elektronica Station
 https://ssl22.radyotelekom.com/8232/stream
-#EXTINF:1 group-title="Radyolar", Loops Radio House Station
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Loops Radio House Station
 https://loopsdeep.ozelip.com/7806/stream
-#EXTINF:1 group-title="Radyolar", Loops Radio Progressive
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Loops Radio Progressive
 https://progressive.ozelip.com/7670/stream
-#EXTINF:1 group-title="Radyolar", Loops Radio Techno
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Loops Radio Techno
 https://ip179.ozelip.com/7688//asistan/stream/
-#EXTINF:1 group-title="Radyolar", LP Roman Fm
+#EXTINF:1 group-title="📻 RADYO KANALLARI", LP Roman Fm
 https://stream.zeno.fm/netvowp5t54uv.m3u
-#EXTINF:1 group-title="Radyolar", LP World Fm
+#EXTINF:1 group-title="📻 RADYO KANALLARI", LP World Fm
 https://stream.zeno.fm/hqjssdugsydvv.m3u
-#EXTINF:1 group-title="Radyolar", Magic FM
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Magic FM
 http://yayin1.yayindakiler.com:3032/
-#EXTINF:1 group-title="Radyolar", MASAL RADYO
+#EXTINF:1 group-title="📻 RADYO KANALLARI", MASAL RADYO
 https://radyoserver3.okeylisans.com:14000/8552/;
-#EXTINF:1 group-title="Radyolar", MASTİKA FM
+#EXTINF:1 group-title="📻 RADYO KANALLARI", MASTİKA FM
 https://mastika1.80.yayin.com.tr/
-#EXTINF:1 group-title="Radyolar", Max FM
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Max FM
 http://live2.radyotvonline.com:8025/
-#EXTINF:1 group-title="Radyolar", Max Fm 95.8 ‘Maximum Music'
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Max Fm 95.8 ‘Maximum Music'
 https://maxfm.radyotvonline.net/stream/164/;
-#EXTINF:1 group-title="Radyolar", Max Fm 95.8 Maximum Music
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Max Fm 95.8 Maximum Music
 http://live2.radyotvonline.com:8025/
-#EXTINF:1 group-title="Radyolar", MaxFM
+#EXTINF:1 group-title="📻 RADYO KANALLARI", MaxFM
 http://live.radyotvonline.com:8090/;
-#EXTINF:1 group-title="Radyolar", Mayday Records
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Mayday Records
 https://stream.maydayrecords.net/radio/8000/maydayrecords.mp3
-#EXTINF:1 group-title="Radyolar", Mayday Records Radio
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Mayday Records Radio
 https://stream.maydayrecords.net/radio/8000/maydayrecords.mp3?1781007629
-#EXTINF:1 group-title="Radyolar", MAZİDEN BİR DEMET
+#EXTINF:1 group-title="📻 RADYO KANALLARI", MAZİDEN BİR DEMET
 http://37.247.98.8/stream/25/
-#EXTINF:1 group-title="Radyolar", Med Radyo
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Med Radyo
 http://medradyo.kesintisizyayin.com:8062/listen.pls
-#EXTINF:1 group-title="Radyolar", Mega Ask FM
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Mega Ask FM
 https://embed.tawk.to/_s/v4/assets/audio/chat_sound.mp3
-#EXTINF:1 group-title="Radyolar", Mega Radyo FM 97.7
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Mega Radyo FM 97.7
 https://dinle.megaradyoiskenderun.com/8024/stream
-#EXTINF:1 group-title="Radyolar", MEGA SİTE
+#EXTINF:1 group-title="📻 RADYO KANALLARI", MEGA SİTE
 http://yayin.netradyom.com:7900/;stream.mp3
-#EXTINF:1 group-title="Radyolar", Mega Site
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Mega Site
 http://yayin.netradyom.com:7900/;
-#EXTINF:1 group-title="Radyolar", Mega Site .
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Mega Site .
 http://yayin.netradyom.com:7900/;stream.mp3RADYO%20MEGAS%C4%B0TE%20=
-#EXTINF:1 group-title="Radyolar", MEGASITE
+#EXTINF:1 group-title="📻 RADYO KANALLARI", MEGASITE
 https://stream.netradyom.com/listen/megasite/radio.mp3
-#EXTINF:1 group-title="Radyolar", Mekke Fm
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Mekke Fm
 https://radyodinle.cansuyufm.com/17175/stream;
-#EXTINF:1 group-title="Radyolar", MELANKOLİK HOME
+#EXTINF:1 group-title="📻 RADYO KANALLARI", MELANKOLİK HOME
 http://37.247.98.8/stream/20/
-#EXTINF:1 group-title="Radyolar", MELODİ RADYO
+#EXTINF:1 group-title="📻 RADYO KANALLARI", MELODİ RADYO
 https://radyomelodi.80.yayin.com.tr/
-#EXTINF:1 group-title="Radyolar", MERKEZ FM SAMSUN TURKEY
+#EXTINF:1 group-title="📻 RADYO KANALLARI", MERKEZ FM SAMSUN TURKEY
 http://uydu.radyotvyayini.com:8016/
-#EXTINF:1 group-title="Radyolar", Mersin Üniversitesi Radyosu (Mersin University Radio)
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Mersin Üniversitesi Radyosu (Mersin University Radio)
 http://radyo.mersin.edu.tr:8000/meu
-#EXTINF:1 group-title="Radyolar", meteorolojinin sesi
+#EXTINF:1 group-title="📻 RADYO KANALLARI", meteorolojinin sesi
 http://radyomgm.canliyayinda.com/;stream.mp3
-#EXTINF:1 group-title="Radyolar", Metro FM
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Metro FM
 http://provisioning.streamtheworld.com/pls/METRO_FMAAC.pls
-#EXTINF:1 group-title="Radyolar", Metro fm turkey
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Metro fm turkey
 https://playerservices.streamtheworld.com/api/livestream-redirect/METRO_FM_SC?
-#EXTINF:1 group-title="Radyolar", Mio Radio
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Mio Radio
 https://s2.myradiostream.com/13662/;?type=http&nocache=1769756485?0.283950275860107
-#EXTINF:1 group-title="Radyolar", Mix A Mix FM
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Mix A Mix FM
 https://radyo.yayin.com.tr:5998/stream/1/?icy=http
-#EXTINF:1 group-title="Radyolar", MK Radyo
+#EXTINF:1 group-title="📻 RADYO KANALLARI", MK Radyo
 https://live.sinirsizhost.com.tr/8028/stream
-#EXTINF:1 group-title="Radyolar", MOOD ROCK
+#EXTINF:1 group-title="📻 RADYO KANALLARI", MOOD ROCK
 https://radyo.yayin.com.tr:6321/;
-#EXTINF:1 group-title="Radyolar", Moral FM
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Moral FM
 https://stream-157.zeno.fm/0cfiqwdkobavv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiIwY2ZpcXdka29iYXZ2IiwiaG9zdCI6InN0cmVhbS0xNTcuemVuby5mbSIsInJ0dGwiOjUsImp0aSI6Ik1kcEtfTUtQUm5xS3N4Mk8yXzl5YnciLCJpYXQiOjE3MzEyNzQ1ODIsImV4cCI6MTczMTI3NDY0Mn0.0eDtTzJb2qydtHkWls4Op4nmAZvg_Q9AyObMw0XOy50
-#EXTINF:1 group-title="Radyolar", MPL Radyo
+#EXTINF:1 group-title="📻 RADYO KANALLARI", MPL Radyo
 https://canli.hidayetradyolari.com/listen/mpl_radyo/radio.mp3
-#EXTINF:1 group-title="Radyolar", Mydonose Türk
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Mydonose Türk
 https://27913.live.streamtheworld.com/MYDONOSE_TURK128AAC.aac?/;stream.mp3
-#EXTINF:1 group-title="Radyolar", no name
+#EXTINF:1 group-title="📻 RADYO KANALLARI", no name
 http://stream.34bit.net/ar.aac
-#EXTINF:1 group-title="Radyolar", NTV Radyo
+#EXTINF:1 group-title="📻 RADYO KANALLARI", NTV Radyo
 http://46.20.3.207/listen.pls
-#EXTINF:1 group-title="Radyolar", Number 1 Türk Rap
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Number 1 Türk Rap
 https://dijimedya.radyotvonline.net/turkrap
-#EXTINF:1 group-title="Radyolar", Number one
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Number one
 https://n10101m.mediatriple.net/numberone
-#EXTINF:1 group-title="Radyolar", NUMBER ONE  TURK AJDA PEKKAN
+#EXTINF:1 group-title="📻 RADYO KANALLARI", NUMBER ONE  TURK AJDA PEKKAN
 https://n10101m.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/u_stream_5c9e3ed520608_1/playlist.m3u8
-#EXTINF:1 group-title="Radyolar", Number One JAZZ
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Number One JAZZ
 https://n10101m.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/u_stream_5c9e3e06878b9_1/playlist.m3u8
-#EXTINF:1 group-title="Radyolar", Number One Türk
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Number One Türk
 https://n10101m.mediatriple.net/numberoneturk
-#EXTINF:1 group-title="Radyolar", NUMBER ONE WORLD
+#EXTINF:1 group-title="📻 RADYO KANALLARI", NUMBER ONE WORLD
 https://n10101m.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/u_stream_5c9e2f95dcb16_1/playlist.m3u8
-#EXTINF:1 group-title="Radyolar", Numberone Turk
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Numberone Turk
 https://n10101m.mediatriple.net/numberoneturk
-#EXTINF:1 group-title="Radyolar", NUMBERONE WORLD TURKEY
+#EXTINF:1 group-title="📻 RADYO KANALLARI", NUMBERONE WORLD TURKEY
 https://n10101m.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/u_stream_5c9e2f95dcb16_1/playlist.m3u8
-#EXTINF:1 group-title="Radyolar", NUR Radyo
+#EXTINF:1 group-title="📻 RADYO KANALLARI", NUR Radyo
 https://canli.hidayetradyolari.com/listen/radyo_nur/radio.mp3
-#EXTINF:1 group-title="Radyolar", OĞUZ FM
+#EXTINF:1 group-title="📻 RADYO KANALLARI", OĞUZ FM
 https://radyo.yayin.com.tr:5892/
-#EXTINF:1 group-title="Radyolar", OMÜ Radyo
+#EXTINF:1 group-title="📻 RADYO KANALLARI", OMÜ Radyo
 https://omuradyo.ozelip.com/8042/stream
-#EXTINF:1 group-title="Radyolar", ÖMÜR RADYO
+#EXTINF:1 group-title="📻 RADYO KANALLARI", ÖMÜR RADYO
 https://live.sinirsizhost.com/8036/stream
-#EXTINF:1 group-title="Radyolar", Onur Radyo
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Onur Radyo
 http://anadolu.liderhost.com.tr:8094/
-#EXTINF:1 group-title="Radyolar", ORDU FM
+#EXTINF:1 group-title="📻 RADYO KANALLARI", ORDU FM
 https://radyo.yayindakiler.com:8012/
-#EXTINF:1 group-title="Radyolar", Ostim Radyo
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Ostim Radyo
 https://stream.netradyom.com/radio/8010/radio.mp3%22
-#EXTINF:1 group-title="Radyolar", oyunpiyat
+#EXTINF:1 group-title="📻 RADYO KANALLARI", oyunpiyat
 https://yayin.hostwin.net/8888/stream%20%20oyunpiyatfm
-#EXTINF:1 group-title="Radyolar", Özel FM
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Özel FM
 https://ozelfm.80.yayin.com.tr/;stream/1
-#EXTINF:1 group-title="Radyolar", Pal Doğa
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Pal Doğa
 http://shoutcast.radyogrup.com:1040/;*.mp3
-#EXTINF:1 group-title="Radyolar", Pal Fm
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Pal Fm
 https://ssl4.radyotvonline.com/radyohome/palfmhome.stream/playlist.m3u8
-#EXTINF:1 group-title="Radyolar", PAL Nostalji
+#EXTINF:1 group-title="📻 RADYO KANALLARI", PAL Nostalji
 https://moondigitaledge.radyotvonline.net/palnostalji/playlist.m3u8
-#EXTINF:1 group-title="Radyolar", Pal station
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Pal station
 http://shoutcast.radyogrup.com:1020/
-#EXTINF:1 group-title="Radyolar", Park Fm
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Park Fm
 http://yayin.netradyom.com:8050/PARKFM/
-#EXTINF:1 group-title="Radyolar", PASH PASH RADYO
+#EXTINF:1 group-title="📻 RADYO KANALLARI", PASH PASH RADYO
 https://hits.pashpashradio.com:7000/;
-#EXTINF:1 group-title="Radyolar", Pazarcık
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Pazarcık
 http://yayin.pazarcikfm.com:9090/
-#EXTINF:1 group-title="Radyolar", Pir Yolu
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Pir Yolu
 http://radyopiryolu.canliyayinda.com:8165/
-#EXTINF:1 group-title="Radyolar", playdanceradio
+#EXTINF:1 group-title="📻 RADYO KANALLARI", playdanceradio
 https://radyo1.radyo-dinle.tc/playdanceradio/stream
-#EXTINF:1 group-title="Radyolar", POP 90
+#EXTINF:1 group-title="📻 RADYO KANALLARI", POP 90
 https://playerservices.streamtheworld.com/api/livestream-redirect/POP90128AAC.aac
-#EXTINF:1 group-title="Radyolar", pop 90 turkey
+#EXTINF:1 group-title="📻 RADYO KANALLARI", pop 90 turkey
 http://provisioning.streamtheworld.com/pls/POP90AAC.pls
-#EXTINF:1 group-title="Radyolar", POP HOME
+#EXTINF:1 group-title="📻 RADYO KANALLARI", POP HOME
 https://moondigitalmaster.radyotvonline.net/pophome/playlist.m3u8
-#EXTINF:1 group-title="Radyolar", POP LAND
+#EXTINF:1 group-title="📻 RADYO KANALLARI", POP LAND
 https://moondigitaledge.radyotvonline.net/popland/playlist.m3u8
-#EXTINF:1 group-title="Radyolar", POWER 66
+#EXTINF:1 group-title="📻 RADYO KANALLARI", POWER 66
 https://anadolu.liderhost.com.tr:10921/;
-#EXTINF:1 group-title="Radyolar", Power Dance
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Power Dance
 https://listen.powerapp.com.tr/powerdance/mpeg/icecast.audio
-#EXTINF:1 group-title="Radyolar", Power dance
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Power dance
 https://listen.powerapp.com.tr/powerdance/abr/powerdance/128/playlist.m3u8
-#EXTINF:1 group-title="Radyolar", POWER EARTH
+#EXTINF:1 group-title="📻 RADYO KANALLARI", POWER EARTH
 http://listen.powerapp.com.tr/powerearth/abr/playlist.m3u8
-#EXTINF:1 group-title="Radyolar", Power FM Türkiye
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Power FM Türkiye
 https://listen.powerapp.com.tr/powerfm/256/chunks.m3u8
-#EXTINF:1 group-title="Radyolar", Power Gold TR
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Power Gold TR
 https://live.powerapp.com.tr/powergold/abr/playlist.m3u8
-#EXTINF:1 group-title="Radyolar", Power love
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Power love
 https://listen.powerapp.com.tr/powerlove/abr/powerlove/128/playlist.m3u8
-#EXTINF:1 group-title="Radyolar", power love
+#EXTINF:1 group-title="📻 RADYO KANALLARI", power love
 https://listen.powerapp.com.tr/powerlove/abr/playlist.m3u8
-#EXTINF:1 group-title="Radyolar", Power Love
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Power Love
 https://listen.powerapp.com.tr/plove/love.smil/playlist.m3u8
-#EXTINF:1 group-title="Radyolar", power plus
+#EXTINF:1 group-title="📻 RADYO KANALLARI", power plus
 https://listen.powerapp.com.tr/powerplus/abr/playlist.m3u8
-#EXTINF:1 group-title="Radyolar", Power POP
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Power POP
 https://listen.powerapp.com.tr/powerpop/128/chunks.m3u8
-#EXTINF:1 group-title="Radyolar", Power R&B Hip-Hop
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Power R&B Hip-Hop
 https://listen.powerapp.com.tr/powerrbhiphop/256/chunks.m3u8
-#EXTINF:1 group-title="Radyolar", Power RB Hip Hop
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Power RB Hip Hop
 https://listen.powerapp.com.tr/powerrbhiphop/256/chunks.m3u8
-#EXTINF:1 group-title="Radyolar", POWER TÜRK DANS TÜRKİYE
+#EXTINF:1 group-title="📻 RADYO KANALLARI", POWER TÜRK DANS TÜRKİYE
 https://listen.powerapp.com.tr/powerturkdans/abr/powerturkdans/128/playlist.m3u8
-#EXTINF:1 group-title="Radyolar", POWER TÜRK FM
+#EXTINF:1 group-title="📻 RADYO KANALLARI", POWER TÜRK FM
 https://live.powerapp.com.tr/powerturk/abr/powerturk/128/playlist.m3u8
-#EXTINF:1 group-title="Radyolar", POWER XL TURKEY
+#EXTINF:1 group-title="📻 RADYO KANALLARI", POWER XL TURKEY
 https://listen.powerapp.com.tr/powerextralounge/abr/powerextralounge/96/playlist.m3u8
-#EXTINF:1 group-title="Radyolar", powerturk
+#EXTINF:1 group-title="📻 RADYO KANALLARI", powerturk
 https://live.powerapp.com.tr/powerturk/abr/playlist.m3u8
-#EXTINF:1 group-title="Radyolar", PowerTürk Akustik
+#EXTINF:1 group-title="📻 RADYO KANALLARI", PowerTürk Akustik
 https://listen.powerapp.com.tr/powerturkakustik/abr/playlist.m3u8
-#EXTINF:1 group-title="Radyolar", PowerTürk Dans
+#EXTINF:1 group-title="📻 RADYO KANALLARI", PowerTürk Dans
 https://listen.powerapp.com.tr/powerturkdans/abr/playlist.m3u8
-#EXTINF:1 group-title="Radyolar", POWERTÜRK FM TURKEY 2
+#EXTINF:1 group-title="📻 RADYO KANALLARI", POWERTÜRK FM TURKEY 2
 https://live.powerapp.com.tr/powerturk/abr/powerturk/128/playlist.m3u8
-#EXTINF:1 group-title="Radyolar", Powerturk R&B Hip Hop
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Powerturk R&B Hip Hop
 https://listen.powerapp.com.tr/powerrbhiphop/abr/playlist.m3u8
-#EXTINF:1 group-title="Radyolar", PowerTürk Rap
+#EXTINF:1 group-title="📻 RADYO KANALLARI", PowerTürk Rap
 https://live.powerapp.com.tr/powerturkrap/abr/playlist.m3u8
-#EXTINF:1 group-title="Radyolar", POWERTÜRK SLOW
+#EXTINF:1 group-title="📻 RADYO KANALLARI", POWERTÜRK SLOW
 https://listen.powerapp.com.tr/powerturkslow/mpeg/icecast.audio
-#EXTINF:1 group-title="Radyolar", POWERTÜRK TAPTAZE
+#EXTINF:1 group-title="📻 RADYO KANALLARI", POWERTÜRK TAPTAZE
 https://listen.powerapp.com.tr/powerturktaptaze/abr/playlist.m3u8
-#EXTINF:1 group-title="Radyolar", Radio 44
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Radio 44
 https://radyo44.80.yayin.com.tr/stream
-#EXTINF:1 group-title="Radyolar", Radio 44 Malatya
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Radio 44 Malatya
 https://radyo44.80.yayin.com.tr/stream
-#EXTINF:1 group-title="Radyolar", RADİO 5 LEGEND
+#EXTINF:1 group-title="📻 RADYO KANALLARI", RADİO 5 LEGEND
 https://radiocom.80.yayin.com.tr/
-#EXTINF:1 group-title="Radyolar", Radio 5 Turkey
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Radio 5 Turkey
 https://radyo.yayin.com.tr/tunein/radiotrc.asx
-#EXTINF:1 group-title="Radyolar", Radio Antalya
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Radio Antalya
 https://my.radiolize.com/radio/8000/radio.mp3
-#EXTINF:1 group-title="Radyolar", Radio Ava Turkiye
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Radio Ava Turkiye
 http://play.markaradyo.com:8002/stream
-#EXTINF:1 group-title="Radyolar", Radio Glamorize
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Radio Glamorize
 https://live.radioglamorize.com/stream1
-#EXTINF:1 group-title="Radyolar", Radio Hayal
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Radio Hayal
 https://anadolu.liderhost.com.tr/8058/stream
-#EXTINF:1 group-title="Radyolar", Radio Life Kayseri
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Radio Life Kayseri
 https://yayin2.canliyayin.org:10990/;*.mp3
-#EXTINF:1 group-title="Radyolar", Radio Light
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Radio Light
 http://yayin.radiolight.net:8005/live
-#EXTINF:1 group-title="Radyolar", Radio Line
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Radio Line
 https://online.radioline.fm:8443/stream
-#EXTINF:1 group-title="Radyolar", radio megasite
+#EXTINF:1 group-title="📻 RADYO KANALLARI", radio megasite
 http://yayin.netradyom.com:7900/;
-#EXTINF:1 group-title="Radyolar", Radio Megasite
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Radio Megasite
 http://yayin.netradyom.com:7900/;stream.mp3
-#EXTINF:1 group-title="Radyolar", radio Megasite
+#EXTINF:1 group-title="📻 RADYO KANALLARI", radio Megasite
 http://yayin.asymedya.com:8020/listen.pls
-#EXTINF:1 group-title="Radyolar", Radio Mydonose
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Radio Mydonose
 https://29083.live.streamtheworld.com/RADIO_MYDONOSE128AAC.aac?/;stream.mp3
-#EXTINF:1 group-title="Radyolar", Radio Wanderlust
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Radio Wanderlust
 http://radyo.yayin.com.tr:5898/
-#EXTINF:1 group-title="Radyolar", Radio ZetZet
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Radio ZetZet
 http://173.249.25.121:8000/
-#EXTINF:1 group-title="Radyolar", Radioo Mega site
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Radioo Mega site
 http://mega.netradyom.com:7900/listen.pls
-#EXTINF:1 group-title="Radyolar", RADYO 08
+#EXTINF:1 group-title="📻 RADYO KANALLARI", RADYO 08
 https://sslyayin.netyayin.net:10931/
-#EXTINF:1 group-title="Radyolar", Radyo 13
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Radyo 13
 https://radyo.yayindakiler.com:3050/stream?/;stream.mp3
-#EXTINF:1 group-title="Radyolar", Radyo 13 FM 96
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Radyo 13 FM 96
 https://radyo.yayindakiler.com:3050/stream
-#EXTINF:1 group-title="Radyolar", RADYO 16
+#EXTINF:1 group-title="📻 RADYO KANALLARI", RADYO 16
 https://radyo.yayin.com.tr:6038/
-#EXTINF:1 group-title="Radyolar", Radyo 2000 Erzincan
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Radyo 2000 Erzincan
 https://radyo.yayindakiler.com:3030/stream?/;stream.mp3
-#EXTINF:1 group-title="Radyolar", RADYO 23
+#EXTINF:1 group-title="📻 RADYO KANALLARI", RADYO 23
 https://radyo.yayin.com.tr:8280/
-#EXTINF:1 group-title="Radyolar", RADYO 24
+#EXTINF:1 group-title="📻 RADYO KANALLARI", RADYO 24
 https://24arabesk.80.yayin.com.tr/
-#EXTINF:1 group-title="Radyolar", RADYO 34
+#EXTINF:1 group-title="📻 RADYO KANALLARI", RADYO 34
 https://radyo34.radyotvonline.net/radyo34
-#EXTINF:1 group-title="Radyolar", Radyo 35
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Radyo 35
 https://yayin.turkhosted.com/6012/stream
-#EXTINF:1 group-title="Radyolar", Radyo 37
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Radyo 37
 https://radyo.yayindakiler.com:3192/stream
-#EXTINF:1 group-title="Radyolar", RADYO 42 FM MEDYA KONYA PR MUSIC TURKIYE
+#EXTINF:1 group-title="📻 RADYO KANALLARI", RADYO 42 FM MEDYA KONYA PR MUSIC TURKIYE
 https://a8.asurahosting.com/hls/radyo_42_fm_medya_konya_pr_music/live.m3u8
-#EXTINF:1 group-title="Radyolar", RADYO 44
+#EXTINF:1 group-title="📻 RADYO KANALLARI", RADYO 44
 https://radyo44.80.yayin.com.tr/stream
-#EXTINF:1 group-title="Radyolar", Radyo 45'lik
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Radyo 45'lik
 http://stream.radyo45lik.com:4545/
-#EXTINF:1 group-title="Radyolar",Radyo 45’lik, 1970’ler, 1980’ler ve 1990’lar
+#EXTINF:1 group-title="📻 RADYO KANALLARI",Radyo 45’lik, 1970’ler, 1980’ler ve 1990’lar
 https://stream.radyo45lik.com:4545/
-#EXTINF:1 group-title="Radyolar", Radyo 45lik - 45'lik Radyo
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Radyo 45lik - 45'lik Radyo
 https://stream.radyo45lik.com:4545/
-#EXTINF:1 group-title="Radyolar", Radyo 45lik Canlı Yayın - En İyi Türkçe Nostalji Şarkılar | 70ler 80ler ve 90lar
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Radyo 45lik Canlı Yayın - En İyi Türkçe Nostalji Şarkılar | 70ler 80ler ve 90lar
 https://stream.radyo45lik.com:4545/
-#EXTINF:1 group-title="Radyolar", Radyo 45lik yeni
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Radyo 45lik yeni
 https://stream.radyo45lik.com:4545/
-#EXTINF:1 group-title="Radyolar", RADYO 68
+#EXTINF:1 group-title="📻 RADYO KANALLARI", RADYO 68
 https://radyo.yayindakiler.com:4022/
-#EXTINF:1 group-title="Radyolar", Radyo 7
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Radyo 7
 http://46.20.3.250/;stream
-#EXTINF:1 group-title="Radyolar", RADYO 71
+#EXTINF:1 group-title="📻 RADYO KANALLARI", RADYO 71
 https://radyo.yayin.com.tr:5924/
-#EXTINF:1 group-title="Radyolar", RADYO 75
+#EXTINF:1 group-title="📻 RADYO KANALLARI", RADYO 75
 https://anadolu.liderhost.com.tr/8126/stream
-#EXTINF:1 group-title="Radyolar", RADYO 80
+#EXTINF:1 group-title="📻 RADYO KANALLARI", RADYO 80
 https://radyo.yayindakiler.com:4064/
-#EXTINF:1 group-title="Radyolar", RADYO 9
+#EXTINF:1 group-title="📻 RADYO KANALLARI", RADYO 9
 https://radyo.yayin.com.tr:4010/
-#EXTINF:1 group-title="Radyolar", Radyo 9
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Radyo 9
 https://radyo.yayin.com.tr:4010/
-#EXTINF:1 group-title="Radyolar", RADYO 90
+#EXTINF:1 group-title="📻 RADYO KANALLARI", RADYO 90
 https://live.radyo.in/9054/stream
-#EXTINF:1 group-title="Radyolar", Radyo 90s
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Radyo 90s
 http://37.247.98.8/stream/166/
-#EXTINF:1 group-title="Radyolar", Radyo A (Radyo Anadolu Üniversitesi)
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Radyo A (Radyo Anadolu Üniversitesi)
 http://canli.radyoa.anadolu.edu.tr:44445/Radyo_A_MP3
-#EXTINF:1 group-title="Radyolar", RADYO AHENK
+#EXTINF:1 group-title="📻 RADYO KANALLARI", RADYO AHENK
 https://yayin.radyomadyo.com:8014/stream
-#EXTINF:1 group-title="Radyolar", RADYO AK
+#EXTINF:1 group-title="📻 RADYO KANALLARI", RADYO AK
 https://radyo.yayin.com.tr:8026/
-#EXTINF:1 group-title="Radyolar", RADYO AKDENIZ
+#EXTINF:1 group-title="📻 RADYO KANALLARI", RADYO AKDENIZ
 https://yayin.radyoakdeniz.com/9470/stream
-#EXTINF:1 group-title="Radyolar", RADYO AKUSTİKLAND
+#EXTINF:1 group-title="📻 RADYO KANALLARI", RADYO AKUSTİKLAND
 https://moondigitaledge.radyotvonline.net/akustikland/playlist.m3u8
-#EXTINF:1 group-title="Radyolar", Radyo Alaturka
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Radyo Alaturka
 https://yayin.jumboserver.net:9100/stream
-#EXTINF:1 group-title="Radyolar", Radyo Alevi Canlar
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Radyo Alevi Canlar
 https://alevifm.80.yayin.com.tr/
-#EXTINF:1 group-title="Radyolar", RADYO ANTALYA
+#EXTINF:1 group-title="📻 RADYO KANALLARI", RADYO ANTALYA
 https://sslyayin.netyayin.net:8036/
-#EXTINF:1 group-title="Radyolar", Radyo Arkadaş
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Radyo Arkadaş
 https://ssl120.radyotelekom.com.tr/9998/stream
-#EXTINF:1 group-title="Radyolar", RADYO ARMONİ
+#EXTINF:1 group-title="📻 RADYO KANALLARI", RADYO ARMONİ
 https://radyo.yayindakiler.com:4084/stream
-#EXTINF:1 group-title="Radyolar", RADYO ATILIM
+#EXTINF:1 group-title="📻 RADYO KANALLARI", RADYO ATILIM
 https://listen.powerapp.com.tr/radyoatilim/mpeg/icecast.audio
-#EXTINF:1 group-title="Radyolar", RADYO AVARE
+#EXTINF:1 group-title="📻 RADYO KANALLARI", RADYO AVARE
 https://anadolu.liderhost.com.tr:10980/;
-#EXTINF:1 group-title="Radyolar", RADYO B
+#EXTINF:1 group-title="📻 RADYO KANALLARI", RADYO B
 https://radyob.ozelip.com.tr/8042/stream
-#EXTINF:1 group-title="Radyolar", Radyo Banko
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Radyo Banko
 http://yayin.netradyom.com:9910/RADYOBANKO
-#EXTINF:1 group-title="Radyolar", Radyo Banko Fm
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Radyo Banko Fm
 http://yayin.netradyom.com:8050/RADYOBANKO
-#EXTINF:1 group-title="Radyolar", RADYO BAŞAKŞEHİR
+#EXTINF:1 group-title="📻 RADYO KANALLARI", RADYO BAŞAKŞEHİR
 https://icecast.netmedya.net/rbasaksehir
-#EXTINF:1 group-title="Radyolar", RADYO BAŞKA
+#EXTINF:1 group-title="📻 RADYO KANALLARI", RADYO BAŞKA
 https://playerservices.streamtheworld.com/api/livestream-redirect/BASKA.mp3
-#EXTINF:1 group-title="Radyolar", Radyo Bilkent
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Radyo Bilkent
 https://stream.netradyom.com/listen/radyobilkent/radio.mp3
-#EXTINF:1 group-title="Radyolar", Radyo Bi̇tli̇s Eren
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Radyo Bi̇tli̇s Eren
 https://sslyayin.netyayin.net/1313/stream
-#EXTINF:1 group-title="Radyolar", RADYO BLACK
+#EXTINF:1 group-title="📻 RADYO KANALLARI", RADYO BLACK
 https://anadolu.liderhost.com.tr:10966/
-#EXTINF:1 group-title="Radyolar", RADYO BLACK LOVE
+#EXTINF:1 group-title="📻 RADYO KANALLARI", RADYO BLACK LOVE
 https://anadolu.liderhost.com.tr:10964/
-#EXTINF:1 group-title="Radyolar", RADYO BU
+#EXTINF:1 group-title="📻 RADYO KANALLARI", RADYO BU
 https://radyo.yayindakiler.com:8006/
-#EXTINF:1 group-title="Radyolar", RADYO ÇAĞLAR
+#EXTINF:1 group-title="📻 RADYO KANALLARI", RADYO ÇAĞLAR
 https://sssx.radyosfer.com/radyocaglar/stream
-#EXTINF:1 group-title="Radyolar", Radyo Can
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Radyo Can
 http://yayin2.yayindakiler.com:4174/;stream.mp3
-#EXTINF:1 group-title="Radyolar", RADYO CLUBBİN
+#EXTINF:1 group-title="📻 RADYO KANALLARI", RADYO CLUBBİN
 https://radyo.yayin.com.tr:6199/
-#EXTINF:1 group-title="Radyolar", RADYO ÇUKUR
+#EXTINF:1 group-title="📻 RADYO KANALLARI", RADYO ÇUKUR
 https://radyo.yayin.com.tr:4060/
-#EXTINF:1 group-title="Radyolar", Radyo D
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Radyo D
 https://moondigitaledge2.radyotvonline.net/radyod/playlist.m3u8
-#EXTINF:1 group-title="Radyolar", RADYO D
+#EXTINF:1 group-title="📻 RADYO KANALLARI", RADYO D
 https://moondigitaledge2.radyotvonline.net/radyod/playlist.m3u8
-#EXTINF:1 group-title="Radyolar", Radyo Davlalaan
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Radyo Davlalaan
 https://radyohost.ugnhosting.com:8004/stream
-#EXTINF:1 group-title="Radyolar", Radyo Dede Bilişim Test Yayını
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Radyo Dede Bilişim Test Yayını
 https://live.sinirsizhost.com.tr/8080/stream
-#EXTINF:1 group-title="Radyolar", Radyo Delal
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Radyo Delal
 https://wowza1.radyotvonline.com/idilpr/radyodelal.stream/playlist.m3u8
-#EXTINF:1 group-title="Radyolar", Radyo Devrek
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Radyo Devrek
 https://live.sinirsizhost.com.tr/8008/stream
-#EXTINF:1 group-title="Radyolar", Radyo Dingil
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Radyo Dingil
 https://live.sinirsizhost.com.tr/8056/;
-#EXTINF:1 group-title="Radyolar", Radyo Dinlence
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Radyo Dinlence
 https://ssl22.radyotelekom.com/8222/stream
-#EXTINF:1 group-title="Radyolar", Radyo Doğubayazıt FM 104.4
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Radyo Doğubayazıt FM 104.4
 https://radyo1.radyo-dinle.tc/8156/stream
-#EXTINF:1 group-title="Radyolar", RADYO DOKSANLAR
+#EXTINF:1 group-title="📻 RADYO KANALLARI", RADYO DOKSANLAR
 https://moondigitaledge.radyotvonline.net/radyolanddoksanlar/playlist.m3u8
-#EXTINF:1 group-title="Radyolar", RADYO DRK
+#EXTINF:1 group-title="📻 RADYO KANALLARI", RADYO DRK
 https://stream.zeno.fm/czwwh7xfqm0uv
-#EXTINF:1 group-title="Radyolar", RADYO DUBLE
+#EXTINF:1 group-title="📻 RADYO KANALLARI", RADYO DUBLE
 https://radyo.yayindakiler.com:2044/
-#EXTINF:1 group-title="Radyolar", RADYO DÜET
+#EXTINF:1 group-title="📻 RADYO KANALLARI", RADYO DÜET
 https://radyo.yayin.com.tr:6032/stream
-#EXTINF:1 group-title="Radyolar", Radyo Duygusal
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Radyo Duygusal
 https://radyoduygusal.kesintisizyayin.com:9596/;*.nsv
-#EXTINF:1 group-title="Radyolar", RADYO EGE HAVALARI
+#EXTINF:1 group-title="📻 RADYO KANALLARI", RADYO EGE HAVALARI
 http://37.247.98.8/stream/29/
-#EXTINF:1 group-title="Radyolar", Radyo Ekin
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Radyo Ekin
 http://yayin.turkhosted.com:6006/
-#EXTINF:1 group-title="Radyolar", Radyo Eksen
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Radyo Eksen
 https://dygedge.radyotvonline.net/radyoeksen/playlist.m3u8
-#EXTINF:1 group-title="Radyolar", Radyo Eksen 96.2
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Radyo Eksen 96.2
 http://eksenwmp.radyotvonline.com/;stream.mp3
-#EXTINF:1 group-title="Radyolar", Radyo EN
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Radyo EN
 https://yayin2.canliyayin.org:7222/;
-#EXTINF:1 group-title="Radyolar", Radyo Ender
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Radyo Ender
 https://embed.tawk.to/_s/v4/assets/audio/chat_sound.mp3
-#EXTINF:1 group-title="Radyolar", RADYO ENERGY
+#EXTINF:1 group-title="📻 RADYO KANALLARI", RADYO ENERGY
 https://trkvz-radyolar.ercdn.net/radyoenergy/playlist.m3u8
-#EXTINF:1 group-title="Radyolar", Radyo Esenler
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Radyo Esenler
 https://yayin2.canliyayin.org:10978/;
-#EXTINF:1 group-title="Radyolar", RADYO EŞME
+#EXTINF:1 group-title="📻 RADYO KANALLARI", RADYO EŞME
 https://anadolu.liderhost.com.tr:8358/
-#EXTINF:1 group-title="Radyolar", RADYO ESTÜ
+#EXTINF:1 group-title="📻 RADYO KANALLARI", RADYO ESTÜ
 https://ssl120.radyotelekom.com.tr/8024/stream
-#EXTINF:1 group-title="Radyolar", Radyo Fenomen
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Radyo Fenomen
 https://live.radyofenomen.com/fenomen/128/icecast.audio
-#EXTINF:1 group-title="Radyolar", RADYO FENOMEN 2010 LAR
+#EXTINF:1 group-title="📻 RADYO KANALLARI", RADYO FENOMEN 2010 LAR
 https://live.radyofenomen.com/fenomen2010/abr/playlist.m3u8
-#EXTINF:1 group-title="Radyolar", Radyo Fenomen Clubbin
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Radyo Fenomen Clubbin
 https://live.radyofenomen.com/fenomenclubbin/128/icecast.audio
-#EXTINF:1 group-title="Radyolar", Radyo Fenomen Dans
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Radyo Fenomen Dans
 https://live.radyofenomen.com/fenomendans/abr/playlist.m3u8
-#EXTINF:1 group-title="Radyolar", Radyo Fikir
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Radyo Fikir
 https://studio21.radiolize.com/radio/8100/radio.mp3?1647021999
-#EXTINF:1 group-title="Radyolar", Radyo Fıtrat
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Radyo Fıtrat
 http://radyofitrat.radyotvonline.net/
-#EXTINF:1 group-title="Radyolar", RADYO FLAS
+#EXTINF:1 group-title="📻 RADYO KANALLARI", RADYO FLAS
 https://radyo.yayindakiler.com:4096/
-#EXTINF:1 group-title="Radyolar", Radyo Genç FM 91.4
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Radyo Genç FM 91.4
 https://dl.gen.tr/gencradyo/canli
-#EXTINF:1 group-title="Radyolar", RADYO GERÇEK
+#EXTINF:1 group-title="📻 RADYO KANALLARI", RADYO GERÇEK
 https://ssl120.radyotelekom.com.tr:8198/
-#EXTINF:1 group-title="Radyolar", Radyo Gökçeada
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Radyo Gökçeada
 https://radyo.yayin.com.tr:6179/;
-#EXTINF:1 group-title="Radyolar", Radyo Göktürk
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Radyo Göktürk
 https://ip231.ozelip.com:8004/;stream.mp3
-#EXTINF:1 group-title="Radyolar", Radyo Gol
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Radyo Gol
 https://edge1.radyotvonline.net/shoutcast/play/radyogol
-#EXTINF:1 group-title="Radyolar", Radyo Gül
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Radyo Gül
 http://yayin2.canliyayin.org:8866/;*.mp3
-#EXTINF:1 group-title="Radyolar", RADYO GÜNEŞ
+#EXTINF:1 group-title="📻 RADYO KANALLARI", RADYO GÜNEŞ
 https://sssx.radyosfer.com/radyogunes/stream
-#EXTINF:1 group-title="Radyolar", RADYO GÜVEN
+#EXTINF:1 group-title="📻 RADYO KANALLARI", RADYO GÜVEN
 https://radyo.yayin.com.tr:4098/
-#EXTINF:1 group-title="Radyolar", RADYO HABER
+#EXTINF:1 group-title="📻 RADYO KANALLARI", RADYO HABER
 https://radyo.yayindakiler.com:4118/
-#EXTINF:1 group-title="Radyolar", Radyo Hakkın Sesi
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Radyo Hakkın Sesi
 https://radio.mihr.com/radio/8010/hakkinsesi
-#EXTINF:1 group-title="Radyolar", Radyo Havaları
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Radyo Havaları
 http://37.247.98.8/stream/30/
-#EXTINF:1 group-title="Radyolar", Radyo Hayat
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Radyo Hayat
 http://live4.radyotvonline.com:9450/
-#EXTINF:1 group-title="Radyolar", RADYO HAZAR
+#EXTINF:1 group-title="📻 RADYO KANALLARI", RADYO HAZAR
 https://radyo.yayin.com.tr:8286/
-#EXTINF:1 group-title="Radyolar", Radyo Hidayet Çağı
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Radyo Hidayet Çağı
 https://radio.mihr.com/radio/8000/radio.mp3
-#EXTINF:1 group-title="Radyolar", Radyo İlahi
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Radyo İlahi
 https://anadolu.liderhost.com.tr:10994/;
-#EXTINF:1 group-title="Radyolar", Radyo ILEF Ankara
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Radyo ILEF Ankara
 http://radyo.cc.ankara.edu.tr:8089/listen.pls
-#EXTINF:1 group-title="Radyolar", RADYO İMZA
+#EXTINF:1 group-title="📻 RADYO KANALLARI", RADYO İMZA
 https://radyo.radyoimza.com:8016/
-#EXTINF:1 group-title="Radyolar", Radyo Karabalı
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Radyo Karabalı
 https://radyokarabali.ozelip.com:9884/;
-#EXTINF:1 group-title="Radyolar", Radyo Karadeniz
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Radyo Karadeniz
 https://radyomar.80.yayin.com.tr/;
-#EXTINF:1 group-title="Radyolar", Radyo Karakoçan
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Radyo Karakoçan
 https://radyokarakocan.ozelip.com/8006/stream
-#EXTINF:1 group-title="Radyolar", Radyo Kent
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Radyo Kent
 https://kentfm955.ozelip.com/9306/stream
-#EXTINF:1 group-title="Radyolar", RADYO KİLİM
+#EXTINF:1 group-title="📻 RADYO KANALLARI", RADYO KİLİM
 https://sslyayin.netyayin.net:10946/
-#EXTINF:1 group-title="Radyolar", RADYO KLÜP
+#EXTINF:1 group-title="📻 RADYO KANALLARI", RADYO KLÜP
 https://radyo.yayin.com.tr:5894/
-#EXTINF:1 group-title="Radyolar", RADYO KOÇ
+#EXTINF:1 group-title="📻 RADYO KANALLARI", RADYO KOÇ
 https://stores.powerapp.com.tr/kocschool/mpeg/icecast.audio
-#EXTINF:1 group-title="Radyolar", RADYO KTU
+#EXTINF:1 group-title="📻 RADYO KANALLARI", RADYO KTU
 https://sslyayin.netyayin.net:8076/
-#EXTINF:1 group-title="Radyolar", Radyo light
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Radyo light
 https://yayin.radiolight.net:8005/live
-#EXTINF:1 group-title="Radyolar", RADYO LİVA
+#EXTINF:1 group-title="📻 RADYO KANALLARI", RADYO LİVA
 https://yayin.radyoliva.com:3068/stream
-#EXTINF:1 group-title="Radyolar", RADYO LOJİK
+#EXTINF:1 group-title="📻 RADYO KANALLARI", RADYO LOJİK
 https://ip20.ozelip.com:9710/
-#EXTINF:1 group-title="Radyolar", radyo madyo
+#EXTINF:1 group-title="📻 RADYO KANALLARI", radyo madyo
 https://yayin.radyomadyo.com:8004/stream
-#EXTINF:1 group-title="Radyolar", Radyo Maksat
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Radyo Maksat
 https://live.sinirsizhost.com.tr/8038/stream
-#EXTINF:1 group-title="Radyolar", Radyo Maranata
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Radyo Maranata
 http://medya.radyomaranata.com:8005/live
-#EXTINF:1 group-title="Radyolar", Radyo Mars
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Radyo Mars
 https://yayin.radyomadyo.com:9400/stream
-#EXTINF:1 group-title="Radyolar", Radyo Mavi Denizim
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Radyo Mavi Denizim
 https://live.radyositesihazir.com/8076/stream
-#EXTINF:1 group-title="Radyolar", RADYO MEGA
+#EXTINF:1 group-title="📻 RADYO KANALLARI", RADYO MEGA
 https://megaradyoiskenderun.ozelip.com/8024/stream
-#EXTINF:1 group-title="Radyolar", Radyo Megasite
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Radyo Megasite
 http://mega.netradyom.com:7900/;
-#EXTINF:1 group-title="Radyolar", radyo megasite
+#EXTINF:1 group-title="📻 RADYO KANALLARI", radyo megasite
 http://mega.netradyom.com:7900/listen.pls
-#EXTINF:1 group-title="Radyolar", RADYO MEYDAN
+#EXTINF:1 group-title="📻 RADYO KANALLARI", RADYO MEYDAN
 https://live.sinirsizhost.com/8042/stream
-#EXTINF:1 group-title="Radyolar", radyo mezopotamya
+#EXTINF:1 group-title="📻 RADYO KANALLARI", radyo mezopotamya
 https://anadolu.liderhost.com.tr/9404/stream
-#EXTINF:1 group-title="Radyolar", Radyo MODyAn
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Radyo MODyAn
 http://stream.radio.co/s55d598f42/listen
-#EXTINF:1 group-title="Radyolar", RADYO MONİ
+#EXTINF:1 group-title="📻 RADYO KANALLARI", RADYO MONİ
 https://radyo.yayin.com.tr:4262/stream
-#EXTINF:1 group-title="Radyolar", RADYO MOOD
+#EXTINF:1 group-title="📻 RADYO KANALLARI", RADYO MOOD
 https://radyo.yayin.com.tr:5862/;
-#EXTINF:1 group-title="Radyolar", Radyo Mori
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Radyo Mori
 https://amed.ozelip.com/8040/stream
-#EXTINF:1 group-title="Radyolar", RADYO MUĞLA
+#EXTINF:1 group-title="📻 RADYO KANALLARI", RADYO MUĞLA
 https://radyo.yayindakiler.com:3006/
-#EXTINF:1 group-title="Radyolar", Radyo Munzur 97.7
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Radyo Munzur 97.7
 http://yayin1.yayindakiler.com:3002/;stream.nsv
-#EXTINF:1 group-title="Radyolar", RADYO MÜZEYYEN
+#EXTINF:1 group-title="📻 RADYO KANALLARI", RADYO MÜZEYYEN
 https://moondigitaledge.radyotvonline.net/muzeyyen/playlist.m3u8
-#EXTINF:1 group-title="Radyolar", radyo mydonose
+#EXTINF:1 group-title="📻 RADYO KANALLARI", radyo mydonose
 https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_MYDONOSE128AAC.aac?/;stream.mp3
-#EXTINF:1 group-title="Radyolar", Radyo Nebi
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Radyo Nebi
 https://anadolu.liderhost.com.tr/9006/stream
-#EXTINF:1 group-title="Radyolar", RADYO NEŞE
+#EXTINF:1 group-title="📻 RADYO KANALLARI", RADYO NEŞE
 https://radyo.yayindakiler.com:2042/
-#EXTINF:1 group-title="Radyolar", RADYO NET
+#EXTINF:1 group-title="📻 RADYO KANALLARI", RADYO NET
 https://sslyayin.netyayin.net:8068/
-#EXTINF:1 group-title="Radyolar", Radyo Net FM 98.9
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Radyo Net FM 98.9
 https://anadolu.liderhost.com.tr:10983/stream
-#EXTINF:1 group-title="Radyolar", RADYO NEVŞEHİR
+#EXTINF:1 group-title="📻 RADYO KANALLARI", RADYO NEVŞEHİR
 https://stream2.rtvtakip.com:7025/
-#EXTINF:1 group-title="Radyolar", Radyo Nida
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Radyo Nida
 https://anadolu.liderhost.com.tr/8106/stream
-#EXTINF:1 group-title="Radyolar", Radyo Nostaljinin Sesi
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Radyo Nostaljinin Sesi
 http://eu8.fastcast4u.com/proxy/eskininadami/stream
-#EXTINF:1 group-title="Radyolar", Radyo ODTU
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Radyo ODTU
 http://stream.radyoodtu.com.tr/;
-#EXTINF:1 group-title="Radyolar", Radyo ODTU - Rock
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Radyo ODTU - Rock
 http://stream.radyoodtu.com.tr/rock
-#EXTINF:1 group-title="Radyolar", Radyo Odtu Easy
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Radyo Odtu Easy
 https://stream3.radyoodtu.com.tr:8000/easy
-#EXTINF:1 group-title="Radyolar", RADYO PAUSE
+#EXTINF:1 group-title="📻 RADYO KANALLARI", RADYO PAUSE
 https://radyopause.ozelip.com.tr:8040/
-#EXTINF:1 group-title="Radyolar", Radyo S
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Radyo S
 http://icecast.netmedya.net/radyos
-#EXTINF:1 group-title="Radyolar", RADYO SAHİL
+#EXTINF:1 group-title="📻 RADYO KANALLARI", RADYO SAHİL
 https://radyo1.radyo-dinle.tc/8056/stream
-#EXTINF:1 group-title="Radyolar", RADYO ŞAMPİYON
+#EXTINF:1 group-title="📻 RADYO KANALLARI", RADYO ŞAMPİYON
 https://radyo.yayin.com.tr:4106/stream
-#EXTINF:1 group-title="Radyolar", RADYO SARI TRAMVAY
+#EXTINF:1 group-title="📻 RADYO KANALLARI", RADYO SARI TRAMVAY
 http://37.247.98.8/stream/27/
-#EXTINF:1 group-title="Radyolar", Radyo Sarıkamış
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Radyo Sarıkamış
 https://live.radyositesihazir.com:8004/stream
-#EXTINF:1 group-title="Radyolar", RADYO SEVTEK
+#EXTINF:1 group-title="📻 RADYO KANALLARI", RADYO SEVTEK
 https://sevtekfm.ozelip.com/8020/stream
-#EXTINF:1 group-title="Radyolar", Radyo Seymen
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Radyo Seymen
 https://yayin.radyoseymen.com.tr:1070/stream
-#EXTINF:1 group-title="Radyolar", Radyo Sinerji
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Radyo Sinerji
 https://radio.guventechnology.com/9994/stream
-#EXTINF:1 group-title="Radyolar", Radyo Şiran
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Radyo Şiran
 https://live.radyositesihazir.com/8078/stream
-#EXTINF:1 group-title="Radyolar", Radyo Slow Time
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Radyo Slow Time
 http://46.20.7.103:8040/;
-#EXTINF:1 group-title="Radyolar", Radyo Spor
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Radyo Spor
 http://46.20.4.5:8170/
-#EXTINF:1 group-title="Radyolar", Radyo Sputnik
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Radyo Sputnik
 https://icecast-rian.cdnvideo.ru/voicestm
-#EXTINF:1 group-title="Radyolar", Radyo Taksi
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Radyo Taksi
 https://live.radyo.in/8006/stream
-#EXTINF:1 group-title="Radyolar", RADYO TALYA
+#EXTINF:1 group-title="📻 RADYO KANALLARI", RADYO TALYA
 https://yayin.radyotalya.com:9424/stream
-#EXTINF:1 group-title="Radyolar", Radyo Trafik 104.2 Ankara
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Radyo Trafik 104.2 Ankara
 http://live2.radyotvonline.com:8000/
-#EXTINF:1 group-title="Radyolar", Radyo Trafik İstanbul
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Radyo Trafik İstanbul
 http://37.247.100.118/stream/157/
-#EXTINF:1 group-title="Radyolar", Radyo Trafik Marmara
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Radyo Trafik Marmara
 http://37.247.100.118/stream/161/
-#EXTINF:1 group-title="Radyolar", Radyo Trio
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Radyo Trio
 https://radyotrio.radyotvonline.net/radyotrio
-#EXTINF:1 group-title="Radyolar", Radyo Tulu
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Radyo Tulu
 http://yayin2.canliyayin.org:8248/;*.mp3
-#EXTINF:1 group-title="Radyolar", RADYO TÜRKÜ
+#EXTINF:1 group-title="📻 RADYO KANALLARI", RADYO TÜRKÜ
 https://yayin.radyomadyo.com:8008/stream
-#EXTINF:1 group-title="Radyolar", Radyo Turkuvaz
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Radyo Turkuvaz
 https://trkvz-radyolar.ercdn.net/radyoturkuvaz/playlist.m3u8
-#EXTINF:1 group-title="Radyolar", RADYO TUTKU
+#EXTINF:1 group-title="📻 RADYO KANALLARI", RADYO TUTKU
 https://sssx.radyosfer.com/tutkuradyo/
-#EXTINF:1 group-title="Radyolar", RADYO ÜLKÜ
+#EXTINF:1 group-title="📻 RADYO KANALLARI", RADYO ÜLKÜ
 https://radyo.yayin.com.tr:4006/
-#EXTINF:1 group-title="Radyolar", Radyo Vatan Türkü
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Radyo Vatan Türkü
 http://95.0.173.195:9000/turku
-#EXTINF:1 group-title="Radyolar", Radyo Venüs
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Radyo Venüs
 https://stream2.rtvtakip.com:7005/;stream.mp3
-#EXTINF:1 group-title="Radyolar", Radyo Viva
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Radyo Viva
 https://moondigitaledge.radyotvonline.net/radyoviva/playlist.m3u8
-#EXTINF:1 group-title="Radyolar", radyo viva
+#EXTINF:1 group-title="📻 RADYO KANALLARI", radyo viva
 https://radyoviva.radyotvonline.net/radyovivaaac
-#EXTINF:1 group-title="Radyolar", Radyo Voyage
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Radyo Voyage
 http://voyagewmp.radyotvonline.com/;stream.mp3
-#EXTINF:1 group-title="Radyolar", RADYO VOYAGE
+#EXTINF:1 group-title="📻 RADYO KANALLARI", RADYO VOYAGE
 http://voyagewmp.radyotvonline.com/;
-#EXTINF:1 group-title="Radyolar", Radyo Yalova
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Radyo Yalova
 https://studio25.radiolize.com/radio/8200/radio.mp3
-#EXTINF:1 group-title="Radyolar", RADYO YANKI
+#EXTINF:1 group-title="📻 RADYO KANALLARI", RADYO YANKI
 https://radyoyanki.ozelip.com:9918/
-#EXTINF:1 group-title="Radyolar", RADYO ZERGAN (47)
+#EXTINF:1 group-title="📻 RADYO KANALLARI", RADYO ZERGAN (47)
 https://sslyayin.netyayin.net/radyozergan/;
-#EXTINF:1 group-title="Radyolar", Radyo Zile FM 93.5
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Radyo Zile FM 93.5
 https://radyozile.ozelip.com/8114/stream
-#EXTINF:1 group-title="Radyolar", RadyoAura
+#EXTINF:1 group-title="📻 RADYO KANALLARI", RadyoAura
 https://stream.radiaura.net/station-ea8ab46e-ae01-4b71-ad9a-fef58665b89c
-#EXTINF:1 group-title="Radyolar", RADYOTÜRK
+#EXTINF:1 group-title="📻 RADYO KANALLARI", RADYOTÜRK
 https://radyo.yayindakiler.com:4028/
-#EXTINF:1 group-title="Radyolar", RadyoVoyage
+#EXTINF:1 group-title="📻 RADYO KANALLARI", RadyoVoyage
 http://voyagesc.radyotvonline.com/
-#EXTINF:1 group-title="Radyolar", RAP HOME
+#EXTINF:1 group-title="📻 RADYO KANALLARI", RAP HOME
 http://37.247.98.8/stream/606/
-#EXTINF:1 group-title="Radyolar", RELAX HOME
+#EXTINF:1 group-title="📻 RADYO KANALLARI", RELAX HOME
 https://moondigitaledge.radyotvonline.net/relaxhome/playlist.m3u8
-#EXTINF:1 group-title="Radyolar", REPLAY NEWS - Türkçe    Her 5 dakikada haber radyosu
+#EXTINF:1 group-title="📻 RADYO KANALLARI", REPLAY NEWS - Türkçe    Her 5 dakikada haber radyosu
 https://replaynewstr.ice.infomaniak.ch/replaynewstr-128.mp3
-#EXTINF:1 group-title="Radyolar", retro turk
+#EXTINF:1 group-title="📻 RADYO KANALLARI", retro turk
 http://provisioning.streamtheworld.com/pls/RETROTURKAAC.pls
-#EXTINF:1 group-title="Radyolar", Retro Turk
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Retro Turk
 https://playerservices.streamtheworld.com/api/livestream-redirect/RETROTURK_SC?/;
-#EXTINF:1 group-title="Radyolar", Ribat FM
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Ribat FM
 http://yayin1.canliyayin.org:7010/;*.mp3
-#EXTINF:1 group-title="Radyolar", Risalet Radyo
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Risalet Radyo
 https://eustr73.mediatriple.net/videoonlylive/mtikoimxnztxlive/broadcast_5e3c1520b2626.smil/playlist.m3u8
-#EXTINF:1 group-title="Radyolar", ROCK FM
+#EXTINF:1 group-title="📻 RADYO KANALLARI", ROCK FM
 https://rockfm.rockfm.com.tr:9450/stream
-#EXTINF:1 group-title="Radyolar", rock station
+#EXTINF:1 group-title="📻 RADYO KANALLARI", rock station
 https://playerservices.streamtheworld.com/api/livestream-redirect/ROCK_STATION128AAC.aac?/;stream.mp3
-#EXTINF:1 group-title="Radyolar", Romantik Ses ISPARTA
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Romantik Ses ISPARTA
 https://radyo.romantikses.com/romantiksesispart/stream
-#EXTINF:1 group-title="Radyolar", Romantik SES Sakarya
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Romantik SES Sakarya
 https://radyo.romantikses.com/romantiksessakary/stream
-#EXTINF:1 group-title="Radyolar", ROMANTİK TÜRK
+#EXTINF:1 group-title="📻 RADYO KANALLARI", ROMANTİK TÜRK
 https://radyo.yayin.com.tr:6042/
-#EXTINF:1 group-title="Radyolar", RS FM
+#EXTINF:1 group-title="📻 RADYO KANALLARI", RS FM
 http://nfw.video.ria.ru/flv/audio.aspx?ID=99244423&type=mp3
-#EXTINF:1 group-title="Radyolar", rtste
+#EXTINF:1 group-title="📻 RADYO KANALLARI", rtste
 http://turkmedya.radyotvonline.com/turkmedya/alemfm.stream/playlist.m3u8
-#EXTINF:1 group-title="Radyolar", RUN ON AİR
+#EXTINF:1 group-title="📻 RADYO KANALLARI", RUN ON AİR
 https://stream.radio.co/s5865f80fd/listen
-#EXTINF:1 group-title="Radyolar", S1lhoutte - 90's FM
+#EXTINF:1 group-title="📻 RADYO KANALLARI", S1lhoutte - 90's FM
 http://37.247.98.8/stream/166/
-#EXTINF:1 group-title="Radyolar", S1lhoutte - Slow FM
+#EXTINF:1 group-title="📻 RADYO KANALLARI", S1lhoutte - Slow FM
 https://anadolu.liderhost.com.tr:10973/
-#EXTINF:1 group-title="Radyolar", S1LHOUTTE ANKARA HAVALARI
+#EXTINF:1 group-title="📻 RADYO KANALLARI", S1LHOUTTE ANKARA HAVALARI
 http://37.247.98.8/stream/30/
-#EXTINF:1 group-title="Radyolar", S1lhoutte Arabesk FM
+#EXTINF:1 group-title="📻 RADYO KANALLARI", S1lhoutte Arabesk FM
 https://yayin.radyoarabesk.com.tr:8000/stream
-#EXTINF:1 group-title="Radyolar", Şafak Radyo
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Şafak Radyo
 http://safakradyo.com:2626/;
-#EXTINF:1 group-title="Radyolar", SEÇ FM
+#EXTINF:1 group-title="📻 RADYO KANALLARI", SEÇ FM
 https://live.radyo.in/8066/stream
-#EXTINF:1 group-title="Radyolar", Self FM
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Self FM
 https://ssl22.radyotelekom.com/8084/stream
-#EXTINF:1 group-title="Radyolar", Semerkand Radyo
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Semerkand Radyo
 http://mtisvwurbfcyslive.mediatriple.net/mtisvwurbfcyslive/broadcast_58e23cb112296.smil/playlist.m3u8
-#EXTINF:1 group-title="Radyolar", Serhat FM
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Serhat FM
 http://yayin.serhatfm.com:9150/stream
-#EXTINF:1 group-title="Radyolar", Serhat FM 91.5
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Serhat FM 91.5
 http://yayin.serhatfm.com:9150/stream
-#EXTINF:1 group-title="Radyolar", SES FM
+#EXTINF:1 group-title="📻 RADYO KANALLARI", SES FM
 https://yayin.sesfm.com.tr:8090/stream
-#EXTINF:1 group-title="Radyolar", SEYDİŞEHİR FM
+#EXTINF:1 group-title="📻 RADYO KANALLARI", SEYDİŞEHİR FM
 https://radyo.yayin.com.tr:4142/strem
-#EXTINF:1 group-title="Radyolar", Sezen Radyo
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Sezen Radyo
 http://radyo1.radyo-dinle.tc:8038/
-#EXTINF:1 group-title="Radyolar", Show radio
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Show radio
 https://moondigitaledge.radyotvonline.net/show/playlist.m3u8
-#EXTINF:1 group-title="Radyolar", Show Radyo
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Show Radyo
 http://showradyo.radyotvonline.net/showradyoaac/
-#EXTINF:1 group-title="Radyolar", Sivas FM
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Sivas FM
 https://yayin2.canliyayin.org:10960/;stream
-#EXTINF:1 group-title="Radyolar", SIZIR FM
+#EXTINF:1 group-title="📻 RADYO KANALLARI", SIZIR FM
 http://stream.radiojar.com/tamm1f7kk48uv
-#EXTINF:1 group-title="Radyolar", Sızır FM
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Sızır FM
 https://stream.radiojar.com/tamm1f7kk48uv
-#EXTINF:1 group-title="Radyolar", Slow Turk
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Slow Turk
 https://radyo.duhnet.tv/ak_dtvh_slowturk
-#EXTINF:1 group-title="Radyolar", SOFT RADYO
+#EXTINF:1 group-title="📻 RADYO KANALLARI", SOFT RADYO
 https://radyo.softradyo.com/1140/stream
-#EXTINF:1 group-title="Radyolar", Standart.fm
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Standart.fm
 https://moondigitaledge.radyotvonline.net/standartfm/playlist.m3u8
-#EXTINF:1 group-title="Radyolar", Star FM 95.5
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Star FM 95.5
 https://anadolu.liderhost.com.tr/9078/stream
-#EXTINF:1 group-title="Radyolar", Süper 2 FM
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Süper 2 FM
 https://playerservices.streamtheworld.com/api/livestream-redirect/SUPER2_SC.mp3
-#EXTINF:1 group-title="Radyolar", Super Fm
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Super Fm
 https://playerservices.streamtheworld.com/api/livestream-redirect/SUPER_FM_SC
-#EXTINF:1 group-title="Radyolar", Süper FM
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Süper FM
 http://provisioning.streamtheworld.com/pls/SUPER_FMAAC.pls
-#EXTINF:1 group-title="Radyolar", Süper Fm
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Süper Fm
 https://playerservices.streamtheworld.com/api/livestream-redirect/SUPER2_SC
-#EXTINF:1 group-title="Radyolar", SUPER FM 2 TURKEY
+#EXTINF:1 group-title="📻 RADYO KANALLARI", SUPER FM 2 TURKEY
 https://playerservices.streamtheworld.com/api/livestream-redirect/SUPER2_SC?/
-#EXTINF:1 group-title="Radyolar", Süper FM 99.9
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Süper FM 99.9
 https://yayin.superfmradyo.com.tr/superfm/stream
-#EXTINF:1 group-title="Radyolar", SÜPER SHOW RADYO
+#EXTINF:1 group-title="📻 RADYO KANALLARI", SÜPER SHOW RADYO
 https://sslyayin.netyayin.net:6065/
-#EXTINF:1 group-title="Radyolar", SZC
+#EXTINF:1 group-title="📻 RADYO KANALLARI", SZC
 https://cdn.tecostream.xyz/Sozcu_Tv.m3u8
-#EXTINF:1 group-title="Radyolar", Tarkan
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Tarkan
 https://stream.pcradio.ru/tarkan-hi
-#EXTINF:1 group-title="Radyolar", Tarsus FM
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Tarsus FM
 https://tarsusfm.80.yayin.com.tr//stream
-#EXTINF:1 group-title="Radyolar", Tempo FM 101.5
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Tempo FM 101.5
 https://live.radyo.in/8062/stream
-#EXTINF:1 group-title="Radyolar", Tezene
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Tezene
 http://37.247.98.8/stream/22/.mp3?%26token=Bsx3vK2u28-xMp98IZDV2Q%26expires=1618686860%27%20type=%27audio/mp3%27&rd2=%27https://radyo.vip/stream
-#EXTINF:1 group-title="Radyolar", TGRT FM
+#EXTINF:1 group-title="📻 RADYO KANALLARI", TGRT FM
 https://icecasttgrt.ihlasdigitalassets.com/tgrtfm
-#EXTINF:1 group-title="Radyolar", TheRockRadio
+#EXTINF:1 group-title="📻 RADYO KANALLARI", TheRockRadio
 https://ssl4.radyotvonline.com/radyohome/therockradio.stream/playlist.m3u8
-#EXTINF:1 group-title="Radyolar", TİME TÜRK
+#EXTINF:1 group-title="📻 RADYO KANALLARI", TİME TÜRK
 https://radyo.yayindakiler.com:4195/
-#EXTINF:1 group-title="Radyolar", TİRYAKİ FM
+#EXTINF:1 group-title="📻 RADYO KANALLARI", TİRYAKİ FM
 https://yayin.turkhosted.com:6056/mp3
-#EXTINF:1 group-title="Radyolar", TOKAT FM
+#EXTINF:1 group-title="📻 RADYO KANALLARI", TOKAT FM
 https://sssx.radyosfer.com/tokatfm/stream
-#EXTINF:1 group-title="Radyolar", TRD 4
+#EXTINF:1 group-title="📻 RADYO KANALLARI", TRD 4
 https://stream.zeno.fm/x5n4sfyy9nhvv
-#EXTINF:1 group-title="Radyolar", trio
+#EXTINF:1 group-title="📻 RADYO KANALLARI", trio
 https://radyotrio.radyotvonline.net/radyotrio
-#EXTINF:1 group-title="Radyolar", TRT Antalya
+#EXTINF:1 group-title="📻 RADYO KANALLARI", TRT Antalya
 https://radio-trtantalya.medya.trt.com.tr/master.m3u8
-#EXTINF:1 group-title="Radyolar", TRT Çukurova
+#EXTINF:1 group-title="📻 RADYO KANALLARI", TRT Çukurova
 https://radio-trtcukurova.medya.trt.com.tr/master.m3u8
-#EXTINF:1 group-title="Radyolar", TRT Diyanet Çocuk
+#EXTINF:1 group-title="📻 RADYO KANALLARI", TRT Diyanet Çocuk
 https://tv-trtdiyanetcocuk.medya.trt.com.tr/master_720.m3u8
-#EXTINF:1 group-title="Radyolar", TRT Diyarbakır
+#EXTINF:1 group-title="📻 RADYO KANALLARI", TRT Diyarbakır
 https://radio-trtgap.medya.trt.com.tr/master.m3u8
-#EXTINF:1 group-title="Radyolar", TRT Erzurum
+#EXTINF:1 group-title="📻 RADYO KANALLARI", TRT Erzurum
 https://radio-trterzurum.medya.trt.com.tr/master.m3u8
-#EXTINF:1 group-title="Radyolar", TRT FM
+#EXTINF:1 group-title="📻 RADYO KANALLARI", TRT FM
 https://trt.radyotvonline.net/trtfm
-#EXTINF:1 group-title="Radyolar", TRT Memleketim FM
+#EXTINF:1 group-title="📻 RADYO KANALLARI", TRT Memleketim FM
 https://radio-trtmemleketimfm.medya.trt.com.tr/master.m3u8
-#EXTINF:1 group-title="Radyolar", TRT Nağme
+#EXTINF:1 group-title="📻 RADYO KANALLARI", TRT Nağme
 https://rd-trtnagme.medya.trt.com.tr/master.m3u8
-#EXTINF:1 group-title="Radyolar", TRT NAĞME
+#EXTINF:1 group-title="📻 RADYO KANALLARI", TRT NAĞME
 https://tv-trtmuzik.medya.trt.com.tr/master_720.m3u8
-#EXTINF:1 group-title="Radyolar", TRT Radyo 1
+#EXTINF:1 group-title="📻 RADYO KANALLARI", TRT Radyo 1
 https://trt.radyotvonline.net/trt1
-#EXTINF:1 group-title="Radyolar", TRT Radyo Arabi / عربي
+#EXTINF:1 group-title="📻 RADYO KANALLARI", TRT Radyo Arabi / عربي
 https://radio-trtarabi.medya.trt.com.tr/master.m3u8
-#EXTINF:1 group-title="Radyolar", TRT Radyo Haber
+#EXTINF:1 group-title="📻 RADYO KANALLARI", TRT Radyo Haber
 https://trt.radyotvonline.net/trthaber
-#EXTINF:1 group-title="Radyolar", TRT Radyo Kurdî
+#EXTINF:1 group-title="📻 RADYO KANALLARI", TRT Radyo Kurdî
 https://radio-trtradyo6.medya.trt.com.tr/master.m3u8
-#EXTINF:1 group-title="Radyolar", Trt Spor
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Trt Spor
 #EXTVLCOPT:http-referrer=https://cdnlivetv.tv/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36
 https://cdnlivetv.tv/secure/api/v1/6a288d2781d8192bb76cb354/playlist.m3u8?token=NmEyODhkMjc4MWQ4MTkyYmI3NmNiMzU0OjE3OTEzMDYyMjcwMTE6Y2RubGl2ZXR2LnR2OjQ0MTkxODhmNDBmMDVjMGIuZDUwNTYyN2FlNTE1NDdlMjA5OWYzY2I5ZTBmMzNhMDA1NjM1YWYyZmQ0YzJmOTU0NDY2YWMyYmQ1ZmFmZTNlZQ
-#EXTINF:1 group-title="Radyolar", TRT Trabzon
+#EXTINF:1 group-title="📻 RADYO KANALLARI", TRT Trabzon
 https://radio-trttrabzon.medya.trt.com.tr/master.m3u8
-#EXTINF:1 group-title="Radyolar", TRT TSR
+#EXTINF:1 group-title="📻 RADYO KANALLARI", TRT TSR
 https://radio-trttsr.medya.trt.com.tr/master.m3u8
-#EXTINF:1 group-title="Radyolar", TRT Türkü
+#EXTINF:1 group-title="📻 RADYO KANALLARI", TRT Türkü
 https://rd-trtturku.medya.trt.com.tr/master_128.m3u8
-#EXTINF:1 group-title="Radyolar", TRT VOT East
+#EXTINF:1 group-title="📻 RADYO KANALLARI", TRT VOT East
 https://radio-trtvoteast.medya.trt.com.tr/master.m3u8
-#EXTINF:1 group-title="Radyolar", TRT VOT West
+#EXTINF:1 group-title="📻 RADYO KANALLARI", TRT VOT West
 https://radio-trtvotwest.medya.trt.com.tr/master.m3u8
-#EXTINF:1 group-title="Radyolar", TRT VOT World
+#EXTINF:1 group-title="📻 RADYO KANALLARI", TRT VOT World
 https://radio-trtvotworld.medya.trt.com.tr/master.m3u8
-#EXTINF:1 group-title="Radyolar", TRT3
+#EXTINF:1 group-title="📻 RADYO KANALLARI", TRT3
 http://rd-trtradyo3.medya.trt.com.tr/master.m3u8
-#EXTINF:1 group-title="Radyolar", Türk Rock FM
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Türk Rock FM
 https://yayin5.radyohizmeti.com/8090/stream;
-#EXTINF:1 group-title="Radyolar", Türkiyem FM
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Türkiyem FM
 https://server7.streamserver24.com/proxy/turkiyemfm?mp=/stream
-#EXTINF:1 group-title="Radyolar", Turku Radyo
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Turku Radyo
 http://radyo.turkuradyo.net:4591/listen.pls
-#EXTINF:1 group-title="Radyolar", Türkü Radyo
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Türkü Radyo
 https://eu8.fastcast4u.com/proxy/ugur4129?mp=/1
-#EXTINF:1 group-title="Radyolar", Turkuaz Anadolu
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Turkuaz Anadolu
 https://trkvz-radyolar.ercdn.net/turkuvazanadolu/playlist.m3u8
-#EXTINF:1 group-title="Radyolar", Türkülerle Türkiye
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Türkülerle Türkiye
 http://37.247.98.8/listen.pls?sid=22
-#EXTINF:1 group-title="Radyolar", TürküRadyo
+#EXTINF:1 group-title="📻 RADYO KANALLARI", TürküRadyo
 https://yayin.turkhosted.com/4591/stream
-#EXTINF:1 group-title="Radyolar", Turkuvaz Anadolu
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Turkuvaz Anadolu
 http://trkvz-radyolar.ercdn.net/turkuvazanadolu/Playlist.m3u8
-#EXTINF:1 group-title="Radyolar", TURKUVAZ EFSANE
+#EXTINF:1 group-title="📻 RADYO KANALLARI", TURKUVAZ EFSANE
 https://trkvz-radyolar.ercdn.net/turkuvazefsane/playlist.m3u8
-#EXTINF:1 group-title="Radyolar", Turkuvaz Musiki
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Turkuvaz Musiki
 https://trkvz-radyolar.ercdn.net/turkuvazmusiki/playlist.m3u8
-#EXTINF:1 group-title="Radyolar", TURKUVAZ NOSTALJİ
+#EXTINF:1 group-title="📻 RADYO KANALLARI", TURKUVAZ NOSTALJİ
 https://trkvz-radyolar.ercdn.net/turkuvaznostalji/playlist.m3u8
-#EXTINF:1 group-title="Radyolar", TURKUVAZ ROMANTİK
+#EXTINF:1 group-title="📻 RADYO KANALLARI", TURKUVAZ ROMANTİK
 https://trkvz-radyolar.ercdn.net/turkuvazromantik/playlist.m3u8
-#EXTINF:1 group-title="Radyolar", ÜLKÜ RADYO
+#EXTINF:1 group-title="📻 RADYO KANALLARI", ÜLKÜ RADYO
 https://radyo.yayindakiler.com:4112/stream.mp3
-#EXTINF:1 group-title="Radyolar", ULUSAL ARABESK
+#EXTINF:1 group-title="📻 RADYO KANALLARI", ULUSAL ARABESK
 https://radio.guventechnology.com/9334/stream
-#EXTINF:1 group-title="Radyolar", Vav Radyo
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Vav Radyo
 https://trkvz-radyolar.ercdn.net/radyovav/playlist.m3u8
-#EXTINF:1 group-title="Radyolar", Veng RADYO
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Veng RADYO
 https://live.radyo.in/8012/stream
-#EXTINF:1 group-title="Radyolar", VİBE STATİON
+#EXTINF:1 group-title="📻 RADYO KANALLARI", VİBE STATİON
 https://stream.zeno.fm/528but9e7motv
-#EXTINF:1 group-title="Radyolar", Virgin Radio Türkiye
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Virgin Radio Türkiye
 http://provisioning.streamtheworld.com/pls/VIRGIN_RADIO.pls
-#EXTINF:1 group-title="Radyolar", VİRGİN RADYO
+#EXTINF:1 group-title="📻 RADYO KANALLARI", VİRGİN RADYO
 https://playerservices.streamtheworld.com/api/livestream-redirect/VIRGIN_RADIO_ITUNES.mp3
-#EXTINF:1 group-title="Radyolar", VİVA TEMPO
+#EXTINF:1 group-title="📻 RADYO KANALLARI", VİVA TEMPO
 http://37.247.98.8/stream/166/
-#EXTINF:1 group-title="Radyolar", VİZYON NOSTALJİ
+#EXTINF:1 group-title="📻 RADYO KANALLARI", VİZYON NOSTALJİ
 https://stream.netradyom.com/radio/7090/radio.mp3/;
-#EXTINF:1 group-title="Radyolar", Vokal Tr
+#EXTINF:1 group-title="📻 RADYO KANALLARI", Vokal Tr
 https://moondigitaledge.radyotvonline.net/radyolanddoksanlar/playlist.m3u8
-#EXTINF:1 group-title="Radyolar", WORLD HİTS
+#EXTINF:1 group-title="📻 RADYO KANALLARI", WORLD HİTS
 http://37.247.98.8/stream/34/
-#EXTINF:1 group-title="Radyolar", X Radio
+#EXTINF:1 group-title="📻 RADYO KANALLARI", X Radio
 https://stream.xradio.com.tr:8770/stream
-#EXTINF:-1 tvg-logo="" group-title="Belgesel", TRAVELXP EN
+#EXTINF:-1 tvg-logo="" group-title="🧭 BELGESEL KANALLARI", TRAVELXP EN
 https://travelxp-travelxp-1-nz.samsung.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-logo="" group-title="😊 ÇOCUK KANALLARI", Fanatik Kids Şarkılar
 https://raw.githubusercontent.com/kadirsener1/catcast/refs/heads/main/catcast/fanatikkidsarkilar.m3u8
-#EXTINF:-1 tvg-logo="" group-title="Belgesel", BELGESEL TV
+#EXTINF:-1 tvg-logo="" group-title="🧭 BELGESEL KANALLARI", BELGESEL TV
 https://playlist.fasttvcdn.com/pl/rfrk9821hdy9dayo8wfyha/belgesel-tv/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://vipotv.com/wp-content/uploads/2019/05/24tv.png" group-title="📰 HABER KANALLARI", BHA TV
 https://live.euromediacenter.com/bhatv/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-logo="" group-title="Ulusal", TV 4
+#EXTINF:-1 tvg-logo="" group-title="🌐 ULUSAL KANALLAR", TV 4
 https://turkmedya-live.ercdn.net/tv4/tv4.m3u8
-#EXTINF:-1 tvg-logo="" group-title="Belgesel", Fanatik Prime Ed Stafford
+#EXTINF:-1 tvg-logo="" group-title="🧭 BELGESEL KANALLARI", Fanatik Prime Ed Stafford
 https://raw.githubusercontent.com/kadirsener1/catcast/refs/heads/main/catcast/fanatikprimeEdStafford.m3u8
