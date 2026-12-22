@@ -478,33 +478,33 @@ https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/atom/s-spor
 #EXTVLCOPT:http-referrer=https://mahsunsports34.xyz/
 https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/mahsun/S%20SPORT%201-M.m3u8
 
-#GİZLE:-1 tvg-logo="https://resmim.net/cdn/2026/12/20/HOFfmx.png" group-title="⚽ S SPORT KANALLARI",S SPORT 1-V
+#GİZLİ:-1 tvg-logo="https://resmim.net/cdn/2026/12/20/HOFfmx.png" group-title="⚽ S SPORT KANALLARI",S SPORT 1-V
 #EXTVLCOPT:http-User-Agent=vavoo/2.6
 https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/vavoo/ssport1.m3u8
 
-#GİZLE:-1 tvg-logo="https://resmim.net/cdn/2026/12/20/HOFfmx.png" group-title="⚽ S SPORT KANALLARI",S SPORT 1-VY0
+#GİZLİ:-1 tvg-logo="https://resmim.net/cdn/2026/12/20/HOFfmx.png" group-title="⚽ S SPORT KANALLARI",S SPORT 1-VY0
 #EXTVLCOPT:http-User-Agent=vavoo/2.6
 https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/vavoo/ssport1y0.m3u8
 
-#GİZLE:-1 tvg-logo="https://resmim.net/cdn/2026/12/20/HOFfmx.png" group-title="⚽ S SPORT KANALLARI",S SPORT 1-VY1
+#GİZLİ:-1 tvg-logo="https://resmim.net/cdn/2026/12/20/HOFfmx.png" group-title="⚽ S SPORT KANALLARI",S SPORT 1-VY1
 #EXTVLCOPT:http-User-Agent=vavoo/2.6
 https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/vavoo/ssport1y1.m3u8
 
-#GİZLE:-1 tvg-logo="https://resmim.net/cdn/2026/12/20/HOFfmx.png" group-title="⚽ S SPORT KANALLARI",S SPORT 1-VY2
+#GİZLİ:-1 tvg-logo="https://resmim.net/cdn/2026/12/20/HOFfmx.png" group-title="⚽ S SPORT KANALLARI",S SPORT 1-VY2
 #EXTVLCOPT:http-User-Agent=vavoo/2.6
 https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/vavoo/ssport1y2.m3u8
 
-#GİZLE:-1 tvg-logo="https://resmim.net/cdn/2026/12/20/HOFfmx.png" group-title="⚽ S SPORT KANALLARI",S SPORT 1-VY3
+#GİZLİ:-1 tvg-logo="https://resmim.net/cdn/2026/12/20/HOFfmx.png" group-title="⚽ S SPORT KANALLARI",S SPORT 1-VY3
 #EXTVLCOPT:http-User-Agent=vavoo/2.6
 https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/vavoo/ssport1y3.m3u8
-#GİZLE:-1 tvg-logo="https://resmim.net/cdn/2026/12/20/HOFfmx.png" group-title="⚽ S SPORT KANALLARI",S SPORT 1-VY4
+#GİZLİ:-1 tvg-logo="https://resmim.net/cdn/2026/12/20/HOFfmx.png" group-title="⚽ S SPORT KANALLARI",S SPORT 1-VY4
 #EXTVLCOPT:http-User-Agent=vavoo/2.6
 https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/vavoo/ssport1y4.m3u8
-#GİZLE:-1 tvg-logo="https://resmim.net/cdn/2026/12/20/HOFfmx.png" group-title="⚽ S SPORT KANALLARI",S SPORT 1-VY5
+#GİZLİ:-1 tvg-logo="https://resmim.net/cdn/2026/12/20/HOFfmx.png" group-title="⚽ S SPORT KANALLARI",S SPORT 1-VY5
 #EXTVLCOPT:http-User-Agent=vavoo/2.6
 https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/vavoo/ssport1y5.m3u8
 
-#GİZLE:-1 tvg-logo="https://resmim.net/cdn/2026/12/20/HOFfmx.png" group-title="⚽ S SPORT KANALLARI",S SPORT 1-VY6
+#GİZLİ:-1 tvg-logo="https://resmim.net/cdn/2026/12/20/HOFfmx.png" group-title="⚽ S SPORT KANALLARI",S SPORT 1-VY6
 #EXTVLCOPT:http-User-Agent=vavoo/2.6
 https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/vavoo/ssport1y6.m3u8
 
@@ -655,9 +655,14 @@ https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/mahsun/SMAR
 #EXTINF:-1 tvg-logo="" group-title="⚽ SPOR KANALLARI", ----------------
 https://
 
-#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/12/20/HOUGzD.png" group-title="⚽ SPOR KANALLARI", EUROSPORT 1-V
+#GİZLİ:-1 tvg-logo="https://resmim.net/cdn/2026/12/20/HOUGzD.png" group-title="⚽ SPOR KANALLARI", EUROSPORT 1-V
 #EXTVLCOPT:http-User-Agent=vavoo/2.6
 https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/vavoo/eurosport1.m3u8
+
+#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/12/20/HOUGzD.png" group-title="⚽ SPOR KANALLARI", EUROSPORT 1-V
+#EXTVLCOPT:http-User-Agent=vavoo/2.6
+https://vavooproxy.dpdns.org/manifest.m3u8?url=https://vavoo.to/vavoo-iptv/play/3793200644fd418f955402
+
 #EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/12/20/HOUGzD.png" group-title="⚽ SPOR KANALLARI", EURO SPORT 1-M
 #EXTVLCOPT:http-referrer=https://mahsunsports34.xyz/
 https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/mahsun/EURO%20SPORT%201-M.m3u8
