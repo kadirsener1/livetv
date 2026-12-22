@@ -1148,48 +1148,100 @@ https://raw.githubusercontent.com/kadirsener1/catcast/refs/heads/main/catcast/fa
 https://raw.githubusercontent.com/kadirsener1/catcast/refs/heads/main/catcast/fanatikprimeavrupayakasi.m3u8
 
 
+#GİZLİ:-1 tvg-logo="" group-title="🧭 BELGESEL KANALLARI", NATIONAL GEOGRAPHIC-VV
+#EXTVLCOPT:http-User-Agent=vavoo/2.6
+https://vavoo.alwaysdata.net/resolver.php?url=https://vavoo.to/vavoo-iptv/play/1514492628e6d09b31660c
+#GİZLİ:-1 tvg-logo="" group-title="🧭 BELGESEL KANALLARI", NATIONAL GEOGRAPHIC-V
+#EXTVLCOPT:http-User-Agent=vavoo/2.6
+https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/vavoo/natgeo.m3u8
+#GİZLİ:-1 tvg-logo="" group-title="🧭 BELGESEL KANALLARI", NATIONAL GEOGRAPHIC WILD-V
+#EXTVLCOPT:http-User-Agent=vavoo/2.6
+https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/vavoo/natgeowild.m3u8
+#GİZLİ:-1 group-title="🧭 BELGESEL KANALLARI", DİSCOVERY CHANNEL-V
+#EXTVLCOPT:http-User-Agent=vavoo/2.6
+https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/vavoo/discovery.m3u8
+#EXTINF:-1 tvg-logo="" group-title="🧭 BELGESEL KANALLARI", INVESTIGATION DISCOVERY
+http://65.108.239.207/discs/index
+#GİZLİ:-1 tvg-logo="" group-title="🧭 BELGESEL KANALLARI", INVESTIGATION DISCOVERY-V
+#EXTVLCOPT:http-User-Agent=vavoo/2.6
+https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/vavoo/id.m3u8
+#GİZLİ:-1 group-title="🧭 BELGESEL KANALLARI", BBC EARTH-V
+#EXTVLCOPT:http-User-Agent=vavoo/2.6
+https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/vavoo/bbcearth.m3u8
+#GİZLİ:-1 tvg-logo="" group-title="🧭 BELGESEL KANALLARI", VİASAT HİSTORY-V
+#EXTVLCOPT:http-User-Agent=vavoo/2.6
+https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/vavoo/viasathistory.m3u8
+#GİZLİ:-1 tvg-logo="" group-title="🧭 BELGESEL KANALLARI", LOVE NATURE-V
+#EXTVLCOPT:http-User-Agent=vavoo/2.6
+https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/vavoo/lovenature.m3u8
+
+#GİZLİ:-1 tvg-logo="" group-title="🧭 BELGESEL KANALLARI", SPECİAL BOX BELGESEL-V
+#EXTVLCOPT:http-User-Agent=vavoo/2.6
+https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/vavoo/specialboxbelgesel.m3u8
+
+#GİZLİ:-1 tvg-logo="" group-title="🧭 BELGESEL KANALLARI", TARİH TV-V
+#EXTVLCOPT:http-User-Agent=vavoo/2.6
+https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/vavoo/tarihtv.m3u8
+
+#GİZLİ:-1 tvg-logo="https://i.postimg.cc/xTTxc9G3/Bein-gurme-removebg-preview.png" group-title="🧭 BELGESEL KANALLARI", beIN GURME-V
+#EXTVLCOPT:http-User-Agent=vavoo/2.6
+https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/vavoo/beingurme.m3u8
+#GİZLİ:-1 group-title="🧭 BELGESEL KANALLARI", BEİN İZ-V
+#EXTVLCOPT:http-User-Agent=vavoo/2.6
+https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/vavoo/beiniz.m3u8
+
+#GİZLİ:-1 tvg-logo="" group-title="🧭 BELGESEL KANALLARI", KÖY TV-V
+#EXTVLCOPT:http-User-Agent=vavoo/2.6
+https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/vavoo/koytv.m3u8
+
+
+
 #EXTINF:-1 tvg-logo="" group-title="🧭 BELGESEL KANALLARI", NATIONAL GEOGRAPHIC-VV
 #EXTVLCOPT:http-User-Agent=vavoo/2.6
 https://vavoo.alwaysdata.net/resolver.php?url=https://vavoo.to/vavoo-iptv/play/1514492628e6d09b31660c
 #EXTINF:-1 tvg-logo="" group-title="🧭 BELGESEL KANALLARI", NATIONAL GEOGRAPHIC-V
 #EXTVLCOPT:http-User-Agent=vavoo/2.6
-https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/vavoo/natgeo.m3u8
+https://vavooproxy.dpdns.org/manifest.m3u8?url=https://vavoo.to/vavoo-iptv/play/1514492628e6d09b31660c
 #EXTINF:-1 tvg-logo="" group-title="🧭 BELGESEL KANALLARI", NATIONAL GEOGRAPHIC WILD-V
 #EXTVLCOPT:http-User-Agent=vavoo/2.6
-https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/vavoo/natgeowild.m3u8
+https://vavooproxy.dpdns.org/manifest.m3u8?url=https://vavoo.to/vavoo-iptv/play/1324166169d75d5197aa7
 #EXTINF:-1 group-title="🧭 BELGESEL KANALLARI", DİSCOVERY CHANNEL-V
 #EXTVLCOPT:http-User-Agent=vavoo/2.6
-https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/vavoo/discovery.m3u8
+https://vavooproxy.dpdns.org/manifest.m3u8?url=https://vavoo.to/vavoo-iptv/play/4017734592f45fd8456678
 #EXTINF:-1 tvg-logo="" group-title="🧭 BELGESEL KANALLARI", INVESTIGATION DISCOVERY
 http://65.108.239.207/discs/index
 #EXTINF:-1 tvg-logo="" group-title="🧭 BELGESEL KANALLARI", INVESTIGATION DISCOVERY-V
 #EXTVLCOPT:http-User-Agent=vavoo/2.6
-https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/vavoo/id.m3u8
+https://vavooproxy.dpdns.org/manifest.m3u8?url=https://vavoo.to/vavoo-iptv/play/9700986623c97a7651f69
 #EXTINF:-1 group-title="🧭 BELGESEL KANALLARI", BBC EARTH-V
 #EXTVLCOPT:http-User-Agent=vavoo/2.6
-https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/vavoo/bbcearth.m3u8
+https://vavooproxy.dpdns.org/manifest.m3u8?url=https://vavoo.to/vavoo-iptv/play/3542661904b4290d308828
 #EXTINF:-1 tvg-logo="" group-title="🧭 BELGESEL KANALLARI", VİASAT HİSTORY
 #EXTVLCOPT:http-User-Agent=vavoo/2.6
-https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/vavoo/viasathistory.m3u8
+https://vavooproxy.dpdns.org/manifest.m3u8?url=https://vavoo.to/vavoo-iptv/play/1165670263945583e36e19
 #EXTINF:-1 tvg-logo="" group-title="🧭 BELGESEL KANALLARI", LOVE NATURE-V
 #EXTVLCOPT:http-User-Agent=vavoo/2.6
-https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/vavoo/lovenature.m3u8
+https://vavooproxy.dpdns.org/manifest.m3u8?url=https://vavoo.to/vavoo-iptv/play/3309481234d6bfa8dd5880
 
 #EXTINF:-1 tvg-logo="" group-title="🧭 BELGESEL KANALLARI", SPECİAL BOX BELGESEL-V
 #EXTVLCOPT:http-User-Agent=vavoo/2.6
-https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/vavoo/specialboxbelgesel.m3u8
+https://vavooproxy.dpdns.org/manifest.m3u8?url=https://vavoo.to/vavoo-iptv/play/17854799144cbb1c340ac1
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/xTTxc9G3/Bein-gurme-removebg-preview.png" group-title="🧭 BELGESEL KANALLARI", beIN GURME-V
+#EXTVLCOPT:http-User-Agent=vavoo/2.6
+https://vavooproxy.dpdns.org/manifest.m3u8?url=https://vavoo.to/vavoo-iptv/play/35832308581a7336e4ddeb
+#EXTINF:-1 group-title="🧭 BELGESEL KANALLARI", BEİN İZ-V
+#EXTVLCOPT:http-User-Agent=vavoo/2.6
+https://vavooproxy.dpdns.org/manifest.m3u8?url=https://vavoo.to/vavoo-iptv/play/31561783590bdea7d4bf69
 
 #EXTINF:-1 tvg-logo="" group-title="🧭 BELGESEL KANALLARI", TARİH TV-V
 #EXTVLCOPT:http-User-Agent=vavoo/2.6
-https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/vavoo/tarihtv.m3u8
+https://vavooproxy.dpdns.org/manifest.m3u8?url=https://vavoo.to/vavoo-iptv/play/3856957052050da882aa10
+
+
 #EXTINF:-1 tvg-logo="" group-title="🧭 BELGESEL KANALLARI", TRT BELGESEL
 https://tv-trtbelgesel.medya.trt.com.tr/master_1080.m3u8
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/xTTxc9G3/Bein-gurme-removebg-preview.png" group-title="🧭 BELGESEL KANALLARI", beIN GURME-V
-#EXTVLCOPT:http-User-Agent=vavoo/2.6
-https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/vavoo/beingurme.m3u8
-#EXTINF:-1 group-title="🧭 BELGESEL KANALLARI", BEİN İZ-V
-#EXTVLCOPT:http-User-Agent=vavoo/2.6
-https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/vavoo/beiniz.m3u8
+
 #EXTINF:-1 tvg-logo="" group-title="🧭 BELGESEL KANALLARI", ÇİFTÇİ TV
 https://live.artidijitalmedya.com/artidijital_ciftcitv/ciftcitv/playlist.m3u8
 #EXTINF:-1 tvg-logo="" group-title="🧭 BELGESEL KANALLARI", YABAN TV-V
@@ -1197,9 +1249,11 @@ https://live.artidijitalmedya.com/artidijital_ciftcitv/ciftcitv/playlist.m3u8
 https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/vavoo/yabantv.m3u8
 #EXTINF:-1 tvg-logo="" group-title="🧭 BELGESEL KANALLARI", KÖY TV
 https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/koytv.m3u8
+
 #EXTINF:-1 tvg-logo="" group-title="🧭 BELGESEL KANALLARI", KÖY TV-V
 #EXTVLCOPT:http-User-Agent=vavoo/2.6
-https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/vavoo/koytv.m3u8
+https://vavooproxy.dpdns.org/manifest.m3u8?url=https://vavoo.to/vavoo-iptv/play/685300988b10d8590b08d
+
 #EXTINF:-1 tvg-logo="" group-title="🧭 BELGESEL KANALLARI", TARIM TV
 https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/vavoo/tarimtv.m3u8
 #EXTINF:-1 tvg-logo="" group-title="🧭 BELGESEL KANALLARI", TOPRAK TV
