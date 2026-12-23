@@ -858,7 +858,9 @@ https://tv-trt1.medya.trt.com.tr/master_1080.m3u8
 https://tv-trt1.medya.trt.com.tr/master_720.m3u8
 #EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/12/23/HVhYwn.png" group-title="🌐 ULUSAL KANALLAR", TRT 2
 https://tv-trt2.medya.trt.com.tr/master_1080.m3u8
-#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/12/23/HVh7Ck.png" group-title="🌐 ULUSAL KANALLAR", Kanal D
+#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/12/23/HVh7Ck.png" group-title="🌐 ULUSAL KANALLAR", Kanal D 4K
+https://live.duhnet.tv/S2/HLS_LIVE/kanalddainp/playlist.m3u8
+#GİZLİ:-1 tvg-logo="https://resmim.net/cdn/2026/12/23/HVh7Ck.png" group-title="🌐 ULUSAL KANALLAR", Kanal D
 https://ackaxsqacw.turknet.ercdn.net/ozfkfbbjba/kanald/kanald_1080p.m3u8
 #EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/12/23/HVhs72.png" group-title="🌐 ULUSAL KANALLAR", ATV
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/atv/atv.m3u8
@@ -903,6 +905,9 @@ https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/a2tv/a2tv_1080p.m3u8
 https://demiroren.daioncdn.net/teve2/teve2.m3u8?ce=3&app=6aab838a-437e-4a1b-bbd0-e30f79cdbbbd&
 #EXTINF:-1 tvg-id="39" tvg-logo="https://feo.kablowebtv.com/resize/168A635D265A4328C2883FB4CD8FF/0/0/Vod/HLS/00a59236-8875-4555-a97c-94b7633e14fa.png" group-title="🌐 ULUSAL KANALLAR", TRT GENÇ
 https://tv-trtgenc.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/12/23/HVhBpj.png" group-title="🌐 ULUSAL KANALLAR", TV 4
+https://turkmedya-live.ercdn.net/tv4/tv4.m3u8
+
 #EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/12/23/HVhIto.png" group-title="📰 HABER KANALLARI", TRT HABER
 https://tv-trthaber.medya.trt.com.tr/master.m3u8
 #EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/12/23/HVhpuq.png" group-title="📰 HABER KANALLARI", NTV
@@ -2686,7 +2691,6 @@ https://raw.githubusercontent.com/kadirsener1/catcast/refs/heads/main/catcast/fa
 https://playlist.fasttvcdn.com/pl/rfrk9821hdy9dayo8wfyha/belgesel-tv/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://vipotv.com/wp-content/uploads/2019/05/24tv.png" group-title="📰 HABER KANALLARI", BHA TV
 https://live.euromediacenter.com/bhatv/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-logo="" group-title="🌐 ULUSAL KANALLAR", TV 4
-https://turkmedya-live.ercdn.net/tv4/tv4.m3u8
+
 #EXTINF:-1 tvg-logo="" group-title="🧭 BELGESEL KANALLARI", Fanatik Prime Ed Stafford
 https://raw.githubusercontent.com/kadirsener1/catcast/refs/heads/main/catcast/fanatikprimeEdStafford.m3u8
