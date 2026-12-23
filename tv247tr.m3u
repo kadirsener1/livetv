@@ -866,56 +866,56 @@ https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/mahsun/EXXE
 
 
 
-#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/10/28/HwtvL2.png" group-title="🌐 ULUSAL KANALLAR", TRT 1 2K
+#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/12/23/HVhePD.png" group-title="🌐 ULUSAL KANALLAR", TRT 1 2K
 https://tv-trt1.medya.trt.com.tr/master_1440.m3u8
-#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/10/28/HwtvL2.png" group-title="🌐 ULUSAL KANALLAR", TRT 1 FHD
+#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/12/23/HVhePD.png" group-title="🌐 ULUSAL KANALLAR", TRT 1 FHD
 https://tv-trt1.medya.trt.com.tr/master_1080.m3u8
-#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/10/28/HwtvL2.png" group-title="🌐 ULUSAL KANALLAR", TRT 1 HD
+#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/12/23/HVhePD.png" group-title="🌐 ULUSAL KANALLAR", TRT 1 HD
 https://tv-trt1.medya.trt.com.tr/master_720.m3u8
-#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/10/28/Hwt218.png" group-title="🌐 ULUSAL KANALLAR", TRT 2
+#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/12/23/HVhYwn.png" group-title="🌐 ULUSAL KANALLAR", TRT 2
 https://tv-trt2.medya.trt.com.tr/master_1080.m3u8
-#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/10/28/Hwxg3Q.png" group-title="🌐 ULUSAL KANALLAR", Kanal D
+#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/12/23/HVh7Ck.png" group-title="🌐 ULUSAL KANALLAR", Kanal D
 https://ackaxsqacw.turknet.ercdn.net/ozfkfbbjba/kanald/kanald_1080p.m3u8
-#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/12/21/HQO2Yc.png" group-title="🌐 ULUSAL KANALLAR", ATV
+#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/12/23/HVhs72.png" group-title="🌐 ULUSAL KANALLAR", ATV
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/atv/atv.m3u8
 
-#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/12/21/HQO2Yc.png" group-title="🌐 ULUSAL KANALLAR", ATV FHD-V
+#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/12/23/HVhs72.png" group-title="🌐 ULUSAL KANALLAR", ATV FHD-V
 #EXTVLCOPT:http-User-Agent=vavoo/2.6
 https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/vavoo/atv.m3u8
-#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/12/21/HQO2Yc.png" group-title="🌐 ULUSAL KANALLAR", ATV FHD-V2
+#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/12/23/HVhs72.png" group-title="🌐 ULUSAL KANALLAR", ATV FHD-V2
 #EXTVLCOPT:http-User-Agent=vavoo/2.6
 https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/vavoo/atv2.m3u8
 #EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/12/21/HQOv6R.png" group-title="🌐 ULUSAL KANALLAR", Show Tv
 https://rmtftbjlne.turknet.ercdn.net/bpeytmnqyp/showtv/showtv_1080p.m3u8
-#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/10/28/Hwx7EZ.png" group-title="🌐 ULUSAL KANALLAR", Star Tv
+#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/12/23/HVhk67.png" group-title="🌐 ULUSAL KANALLAR", Star Tv
 http://dygvideo.dygdigital.com/live/hls/startv4puhu?m3u8
-#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/10/28/HwxrDR.png" group-title="🌐 ULUSAL KANALLAR", Now Tv
+#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/12/23/HVhrmI.png" group-title="🌐 ULUSAL KANALLAR", Now Tv
 https://uycyyuuzyh.turknet.ercdn.net/nphindgytw/nowtv/nowtv_720p.m3u8
-#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/10/28/HwxrDR.png" group-title="🌐 ULUSAL KANALLAR", Now Tv-FBX
+#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/12/23/HVhrmI.png" group-title="🌐 ULUSAL KANALLAR", Now Tv-FBX
 https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/nowhd.m3u8
-#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/10/28/HwxrDR.png" group-title="🌐 ULUSAL KANALLAR", NOW FHD-V
+#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/12/23/HVhrmI.png" group-title="🌐 ULUSAL KANALLAR", NOW FHD-V
 #EXTVLCOPT:http-User-Agent=vavoo/2.6
 https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/vavoo/now.m3u8
-#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/10/28/HwxrDR.png" group-title="🌐 ULUSAL KANALLAR", NOW FHD-V2
+#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/12/23/HVhrmI.png" group-title="🌐 ULUSAL KANALLAR", NOW FHD-V2
 #EXTVLCOPT:http-User-Agent=vavoo/2.6
 https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/vavoo/now2.m3u8
-#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/10/29/HCY8Hy.png" group-title="🌐 ULUSAL KANALLAR", Tv 8
+#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/12/23/HVhybb.png" group-title="🌐 ULUSAL KANALLAR", Tv 8
 https://tv8.daioncdn.net/tv8/tv8_1080p.m3u8?&sid=7uwoyq6usvp2&app=7ddc255a-ef47-4e81-ab14-c0e5f2949788&ce=2
-#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/10/29/HCYk8R.png" group-title="🌐 ULUSAL KANALLAR", TV 8.5
+#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/12/23/HVhdYq.png" group-title="🌐 ULUSAL KANALLAR", TV 8.5
 https://tv8.daioncdn.net/tv8bucuk/tv8bucuk_480p.m3u8?&sid=7tra76g4cefx&app=bf58ab52-4865-4c81-b223-26b41009801e&ce=3
-#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/c/ce/Kanal_7_logosu.png" group-title="🌐 ULUSAL KANALLAR", Kanal 7
+#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/12/23/HVhlvH.png" group-title="🌐 ULUSAL KANALLAR", Kanal 7
 https://yurhnwtpys.turknet.ercdn.net/cvmbjbpmdx/kanal7/kanal7_1080p.m3u8
-#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/12/21/HQOF0q.png" group-title="🌐 ULUSAL KANALLAR", BEYAZ TV
+#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/12/23/HVh1v6.png" group-title="🌐 ULUSAL KANALLAR", BEYAZ TV
 https://beyaztv-live.daioncdn.net/beyaztv/beyaztv_1080p.m3u8
-#EXTINF:-1 tvg-logo="" group-title="🌐 ULUSAL KANALLAR", DMAX
+#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/12/23/HVh0uZ.png" group-title="🌐 ULUSAL KANALLAR", DMAX
 https://dogus.daioncdn.net/dmax/dmax.m3u8?ce=3&app=5a02c599-d17e-4982-9b04-090934d51af7&token=dUtLcFk4TkM1YjBOWlFIa1huL0UrMUYvcjhEcStnVU1TZUpsOVo5QXV4ST0=.m3u8
-#EXTINF:-1 tvg-logo="" group-title="🌐 ULUSAL KANALLAR", TLC TV
+#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/12/23/HVhHm3.png" group-title="🌐 ULUSAL KANALLAR", TLC TV
 https://dogus.daioncdn.net/tlc/tlc.m3u8?ce=3&app=1aca0aa1-06e3-41ff-a8e5-38d7df475469&token=V1JHMUZBdGFOV0k2d2szUm5hVzA4RFdmejliTEVnQkZEQWNEN29qNzJ6Yz0=.m3u8
-#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/12/21/HQQZln.png" group-title="🌐 ULUSAL KANALLAR", Tv 360
+#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/12/23/HVhb1y.png" group-title="🌐 ULUSAL KANALLAR", Tv 360
 https://turkmedya-live.ercdn.net/tv360/tv360.m3u8
-#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/12/21/HQQMvj.png" group-title="🌐 ULUSAL KANALLAR", A2
+#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/12/23/HVhipx.png" group-title="🌐 ULUSAL KANALLAR", A2
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/a2tv/a2tv_1080p.m3u8
-#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/c/ce/Kanal_7_logosu.png" group-title="🌐 ULUSAL KANALLAR", TEVE2
+#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/12/23/HVhCLQ.png" group-title="🌐 ULUSAL KANALLAR", TEVE2
 https://demiroren.daioncdn.net/teve2/teve2.m3u8?ce=3&app=6aab838a-437e-4a1b-bbd0-e30f79cdbbbd&
 #EXTINF:-1 tvg-id="39" tvg-logo="https://feo.kablowebtv.com/resize/168A635D265A4328C2883FB4CD8FF/0/0/Vod/HLS/00a59236-8875-4555-a97c-94b7633e14fa.png" group-title="🌐 ULUSAL KANALLAR", TRT GENÇ
 https://tv-trtgenc.medya.trt.com.tr/master.m3u8
