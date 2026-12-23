@@ -858,10 +858,11 @@ https://tv-trt1.medya.trt.com.tr/master_1080.m3u8
 https://tv-trt1.medya.trt.com.tr/master_720.m3u8
 #EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/12/23/HVhYwn.png" group-title="🌐 ULUSAL KANALLAR", TRT 2
 https://tv-trt2.medya.trt.com.tr/master_1080.m3u8
-#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/12/23/HVh7Ck.png" group-title="🌐 ULUSAL KANALLAR", Kanal D 4K
-https://live.duhnet.tv/S2/HLS_LIVE/kanalddainp/playlist.m3u8
-#GİZLİ:-1 tvg-logo="https://resmim.net/cdn/2026/12/23/HVh7Ck.png" group-title="🌐 ULUSAL KANALLAR", Kanal D
+
+#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/12/23/HVh7Ck.png" group-title="🌐 ULUSAL KANALLAR", Kanal D FHD
 https://ackaxsqacw.turknet.ercdn.net/ozfkfbbjba/kanald/kanald_1080p.m3u8
+#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/12/23/HVh7Ck.png" group-title="🌐 ULUSAL KANALLAR", Kanal D HD
+https://live.duhnet.tv/S2/HLS_LIVE/kanalddainp/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/12/23/HVhs72.png" group-title="🌐 ULUSAL KANALLAR", ATV
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/atv/atv.m3u8
 
