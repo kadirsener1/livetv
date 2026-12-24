@@ -1,8 +1,10 @@
 #!/usr/bin/env python3
 """
-BeIN Sports Super Lig mac ozetlerini cekip tv247tr.m3u playlist'inin basina ekler.
-Sadece group-title="Süper Lig Özetleri" olan eski kayitlari silip yenilerini en basa yazar,
+BeIN Sports Super Lig mac ozetlerini cekip tv247tr.m3u playlist'inde
+icinde 'info' gecen kategoriden hemen sonraya ekler.
+Sadece eski Süper Lig Özetleri kayitlarini silip yenilerini yazar,
 listedeki diger kanallara dokunmaz.
+Siteye erisilemezse veya 0 ozet donerse mevcut dosyayi korur.
 
 Kullanim:
     python scrape_macozetleri.py
@@ -20,7 +22,8 @@ LIST_URL = "https://beinsports.com.tr/mac-ozetleri-goller/super-lig"
 BASE = "https://beinsports.com.tr"
 UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
       "(KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36")
-GROUP = "Süper Lig Özetleri"
+GROUP = "🏆 Süper Lig Özetleri"
+OLD_GROUPS = {"Süper Lig Özetleri", GROUP}
 PLACEHOLDER_MARKERS = ("ligtvcomtr_tauri_haber_26_11_bas11_23kas_ip",)
 
 
@@ -104,11 +107,13 @@ def is_placeholder_url(url, name="", tvg_id=""):
 def filter_other_channels(lines):
     """
     Mevcut M3U satirlarini tarar:
-    - group-title="Süper Lig Özetleri" olan kanallari cikarir.
+    - Eski 'Süper Lig Özetleri' ve '🏆 Süper Lig Özetleri' kayitlarini cikarir.
     - Diger tum kanallari ve ust bilgileri (#EXTM3U vb.) korur.
-    - #EXTM3U basliginin hemen altini (ekleme noktasi) dondurur.
+    - Icinde 'info' kelimesi gecen kategorideki son kanalin hemen altini dondurur.
+      Bulunamazsa #EXTM3U basliginin hemen altini (indeks 1) dondurur.
     """
     kept_lines = []
+    after_info_idx = None
     i = 0
     n = len(lines)
 
@@ -118,7 +123,7 @@ def filter_other_channels(lines):
 
         if stripped.startswith("#EXTINF"):
             m_group = re.search(r'group-title="([^"]*)"', raw_line)
-            group_val = m_group.group(1) if m_group else ""
+            group_val = m_group.group(1).strip() if m_group else ""
 
             block_end = i + 1
             while block_end < n:
@@ -131,22 +136,26 @@ def filter_other_channels(lines):
                     block_end += 1
                     break
 
-            if group_val == GROUP:
+            if group_val in OLD_GROUPS:
                 i = block_end
                 continue
             else:
                 for k in range(i, block_end):
                     kept_lines.append(lines[k].rstrip("\r\n"))
+                if re.search(r"\binfo\b", group_val, re.IGNORECASE):
+                    after_info_idx = len(kept_lines)
                 i = block_end
         else:
             kept_lines.append(raw_line)
             i += 1
 
-    # #EXTM3U basligi yoksa en basa ekle, varsa hemen altindan ekleme yap
+    # #EXTM3U basligi yoksa en basa ekle
     if not kept_lines or not kept_lines[0].lstrip().startswith("#EXTM3U"):
         kept_lines.insert(0, "#EXTM3U")
+        if after_info_idx is not None:
+            after_info_idx += 1
 
-    insert_idx = 1
+    insert_idx = after_info_idx if after_info_idx is not None else 1
     return kept_lines, insert_idx
 
 
@@ -159,8 +168,9 @@ def main():
     try:
         paths = get_summary_paths()
     except Exception as e:
-        print("ERROR fetching list page:", e, file=sys.stderr)
-        paths = []
+        print(f"ERROR fetching list page: {e}", file=sys.stderr)
+        print(f"Keeping existing '{out_path}' unchanged.", file=sys.stderr)
+        return
 
     for path in paths:
         try:
@@ -182,7 +192,15 @@ def main():
             "url": video_url,
         })
 
-    # Mevcut tv247tr.m3u dosyasını oku ve sadece Süper Lig Özetleri grubunu temizle
+    # Güvenlik kontrolü: 0 geçerli özet döndüyse mevcut dosyayı ve eski özetleri koru
+    if not new_entries:
+        print(
+            f"WARN: 0 valid summaries fetched. Keeping existing '{out_path}' unchanged.",
+            file=sys.stderr,
+        )
+        return
+
+    # Mevcut tv247tr.m3u dosyasını oku ve eski özetleri temizle
     existing_lines = []
     if os.path.exists(out_path):
         with open(out_path, encoding="utf-8") as f:
@@ -205,14 +223,14 @@ def main():
         )
         new_lines.append(e["url"])
 
-    # Yeni özetleri #EXTM3U satırının hemen altına (listenin en başına) yerleştir
+    # Yeni özetleri 'info' kategorisinin hemen altına yerleştir
     final_lines = kept_lines[:insert_idx] + new_lines + kept_lines[insert_idx:]
 
     content = "\n".join(final_lines).rstrip("\n") + "\n"
     with open(out_path, "w", encoding="utf-8", newline="\n") as f:
         f.write(content)
 
-    print(f"Updated {out_path}: wrote {len(new_entries)} '{GROUP}' entries at top (other channels preserved).")
+    print(f"Updated {out_path}: wrote {len(new_entries)} '{GROUP}' entries after 'info' (other channels preserved).")
 
 
 if __name__ == "__main__":
