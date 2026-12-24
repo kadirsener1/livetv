@@ -880,7 +880,7 @@ https://dogus.daioncdn.net/dmax/dmax.m3u8?ce=3&app=5a02c599-d17e-4982-9b04-09093
 #EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/12/23/HVhHm3.png" group-title="🌐 ULUSAL KANALLAR", TLC TV
 https://dogus.daioncdn.net/tlc/tlc.m3u8?ce=3&app=1aca0aa1-06e3-41ff-a8e5-38d7df475469&token=V1JHMUZBdGFOV0k2d2szUm5hVzA4RFdmejliTEVnQkZEQWNEN29qNzJ6Yz0=.m3u8
 #EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/12/23/HVhb1y.png" group-title="🌐 ULUSAL KANALLAR", Tv 360
-https://turkmedya-live.ercdn.net/tv360/tv360.m3u8
+https://360tv-live.lg.mncdn.com/tv360_turkmedya/live_1080p3000000kbps/index.m3u8
 #EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/12/23/HVhipx.png" group-title="🌐 ULUSAL KANALLAR", A2
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/a2tv/a2tv_1080p.m3u8
 #EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/12/23/HVhCLQ.png" group-title="🌐 ULUSAL KANALLAR", TEVE2
@@ -888,7 +888,7 @@ https://demiroren.daioncdn.net/teve2/teve2.m3u8?ce=3&app=6aab838a-437e-4a1b-bbd0
 #EXTINF:-1 tvg-id="39" tvg-logo="https://feo.kablowebtv.com/resize/168A635D265A4328C2883FB4CD8FF/0/0/Vod/HLS/00a59236-8875-4555-a97c-94b7633e14fa.png" group-title="🌐 ULUSAL KANALLAR", TRT GENÇ
 https://tv-trtgenc.medya.trt.com.tr/master.m3u8
 #EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/12/23/HVhBpj.png" group-title="🌐 ULUSAL KANALLAR", TV 4
-https://turkmedya-live.ercdn.net/tv4/tv4.m3u8
+https://tv4-live.lg.mncdn.com/tv4_turkmedya/live_1080p3000000kbps/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/12/23/HVhIto.png" group-title="📰 HABER KANALLARI", TRT HABER
 https://tv-trthaber.medya.trt.com.tr/master.m3u8
