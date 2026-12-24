@@ -160,70 +160,272 @@ https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/atom/bein-s
 #EXTVLCOPT:http-referrer=https://mahsunsports34.xyz/
 https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/mahsun/BEIN%20SPORTS%20MAX%202-M.m3u8
 
-#EXTINF:-1 tvg-logo="" group-title="⚽ SPOR KANALLARI", ----------------
-https://
+#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/12/20/HOFfmx.png" group-title="⚽ SPOR KANALLARI",S SPORT 1-Mİ
+#EXTVLCOPT:http-referrer=https://macizle1.com/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/maciz/S%20SPORT%201.m3u8
+
+#EXTINF:-1 tvg-id="s-sport" tvg-logo="https://resmim.net/cdn/2026/12/20/HOFfmx.png" group-title="⚽ SPOR KANALLARI",S SPORT-A
+https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/atom/s-sport.m3u8
+
+#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/12/20/HOFfmx.png" group-title="⚽ SPOR KANALLARI", S SPORT 1-M
+#EXTVLCOPT:http-referrer=https://mahsunsports34.xyz/
+https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/mahsun/S%20SPORT%201-M.m3u8
 
 
-#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/11/10/H33d28.png" group-title="⚽ SPOR VAVOO-BEİN-YEDEK", BEIN 1 360p (360P)
+#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/12/20/HOFfmx.png" group-title="⚽ SPOR KANALLARI",S SPORT 1-V
+#EXTVLCOPT:http-User-Agent=vavoo/2.6
+https://vavooproxy.dpdns.org/manifest.m3u8?url=https://vavoo.to/vavoo-iptv/play/37183362955b988ce99242
+
+#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/12/20/HOFfmx.png" group-title="⚽ SPOR KANALLARI",S SPORT 1-VY0
+#EXTVLCOPT:http-User-Agent=vavoo/2.6
+https://vavooproxy.dpdns.org/manifest.m3u8?url=https://vavoo.to/vavoo-iptv/play/3962972352ea44b8b75128
+
+#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/12/20/HOFfmx.png" group-title="⚽ SPOR KANALLARI",S SPORT 1-VY1
+#EXTVLCOPT:http-User-Agent=vavoo/2.6
+https://vavooproxy.dpdns.org/manifest.m3u8?url=https://vavoo.to/vavoo-iptv/play/21232735984a3f0b463d66
+
+#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/12/20/HOFfmx.png" group-title="⚽ SPOR KANALLARI",S SPORT 1-VY2
+#EXTVLCOPT:http-User-Agent=vavoo/2.6
+https://vavooproxy.dpdns.org/manifest.m3u8?url=https://vavoo.to/vavoo-iptv/play/33465497225b9857743b71
+
+#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/12/20/HOFfmx.png" group-title="⚽ SPOR KANALLARI",S SPORT 1-VY3
+#EXTVLCOPT:http-User-Agent=vavoo/2.6
+https://vavooproxy.dpdns.org/manifest.m3u8?url=https://vavoo.to/vavoo-iptv/play/3531762195c7260405eaad
+
+#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/12/20/HOFfmx.png" group-title="⚽ SPOR KANALLARI",S SPORT 1-VY4
+#EXTVLCOPT:http-User-Agent=vavoo/2.6
+https://vavooproxy.dpdns.org/manifest.m3u8?url=https://vavoo.to/vavoo-iptv/play/919993168ebbbfbeecc50
+
+#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/12/20/HOFfmx.png" group-title="⚽ SPOR KANALLARI",S SPORT 1-VY5
+#EXTVLCOPT:http-User-Agent=vavoo/2.6
+https://vavooproxy.dpdns.org/manifest.m3u8?url=https://vavoo.to/vavoo-iptv/play/403604621968c940720735
+
+#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/12/20/HOFfmx.png" group-title="⚽ SPOR KANALLARI",S SPORT 1-VY6
+#EXTVLCOPT:http-User-Agent=vavoo/2.6
+https://vavooproxy.dpdns.org/manifest.m3u8?url=https://vavoo.to/vavoo-iptv/play/3202905239f7c8981cff1
+
+
+
+#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/12/20/HOFfmx.png" group-title="⚽ SPOR KANALLARI",S SPORT PLUS-Mİ
+#EXTVLCOPT:http-referrer=https://macizle1.com/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/maciz/S%20SPORT%20PLUS.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/12/20/HOFX7G.png" group-title="⚽ SPOR KANALLARI",S SPORT 2-Mİ
+#EXTVLCOPT:http-referrer=https://macizle1.com/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/maciz/S%20SPORT%202.m3u8
+
+#EXTINF:-1 tvg-id="s-sport-2" tvg-logo="https://resmim.net/cdn/2026/12/20/HOFX7G.png" group-title="⚽ SPOR KANALLARI",S SPORT 2-A
+https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/atom/s-sport-2.m3u8
+
+#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/12/20/HOFX7G.png" group-title="⚽ SPOR KANALLARI", S SPORT 2-M
+#EXTVLCOPT:http-referrer=https://mahsunsports34.xyz/
+https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/mahsun/S%20SPORT%202-M.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/12/20/HOFX7G.png" group-title="⚽ SPOR KANALLARI", S SPORT 2-V
+#EXTVLCOPT:http-User-Agent=vavoo/2.6
+https://vavooproxy.dpdns.org/manifest.m3u8?url=https://vavoo.to/vavoo-iptv/play/1234604880d226de6d47be
+
+
+
+
+
+#EXTINF:-1 tvg-id="tivibu_spor" tvg-logo="https://resmim.net/cdn/2026/12/20/HOF7Fb.png" group-title="⚽ SPOR KANALLARI", TİVİBUSPOR 1-Mİ
+#EXTVLCOPT:http-referrer=https://macizle1.com/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+https://edge447222111.apexsworker.com/ch/MzY6MTc5NzQ2NTcyMg.ef014b5908996462/live.jpg
+#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/12/20/HOF7Fb.png" group-title="⚽ SPOR KANALLARI", TİVİBU SPOR 1-M
+#EXTVLCOPT:http-referrer=https://mahsunsports34.xyz/
+https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/mahsun/TİVİBU%20SPOR%201-M.m3u8
+
+
+#EXTINF:-1 tvg-id="tivibu_spor" tvg-logo="https://resmim.net/cdn/2026/12/20/HOF4tI.png" group-title="⚽ SPOR KANALLARI", TİVİBUSPOR 2-Mİ
+#EXTVLCOPT:http-referrer=https://macizle1.com/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+https://edge447222111.apexsworker.com/ch/MjU6MTc5NzQ2NTcyMg.28d5ebd1d95cfd68/live.jpg
+#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/12/20/HOF4tI.png" group-title="⚽ SPOR KANALLARI", TİVİBU SPOR 2-M
+#EXTVLCOPT:http-referrer=https://mahsunsports34.xyz/
+https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/mahsun/TİVİBU%20SPOR%202-M.m3u8
+
+
+
+#EXTINF:-1 tvg-id="tivibu_spor" tvg-logo="https://resmim.net/cdn/2026/12/20/HOFxEZ.png" group-title="⚽ SPOR KANALLARI", TİVİBUSPOR 3-Mİ
+#EXTVLCOPT:http-referrer=https://macizle1.com/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+https://edge447222111.apexsworker.com/ch/MjY6MTc5NzQ2NTcyMg.6131afbb57c4f354/live.jpg
+#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/12/20/HOFxEZ.png" group-title="⚽ SPOR KANALLARI", TİVİBU SPOR 3-M
+#EXTVLCOPT:http-referrer=https://mahsunsports34.xyz/
+https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/mahsun/TİVİBU%20SPOR%203-M.m3u8
+
+
+#EXTINF:-1 tvg-id="tivibu_spor" tvg-logo="https://resmim.net/cdn/2026/12/20/HOFO56.png" group-title="⚽ SPOR KANALLARI", TİVİBUSPOR 4-Mİ
+#EXTVLCOPT:http-referrer=https://macizle1.com/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+https://edge447222111.apexsworker.com/ch/Mjc6MTc5NzQ2NTcyMg.a8d7f7f5f83a0a54/live.jpg
+#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/12/20/HOFO56.png" group-title="⚽ SPOR KANALLARI", TİVİBU SPOR 4-M
+#EXTVLCOPT:http-referrer=https://mahsunsports34.xyz/
+https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/mahsun/TİVİBU%20SPOR%204-M.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/12/20/HOFLxC.png" group-title="⚽ SPOR KANALLARI",SMART SPOR-Mİ
+#EXTVLCOPT:http-referrer=https://macizle1.com/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+https://edge447222111.apexsworker.com/ch/MTY6MTc5NzQ2NTcyMg.80f4700806741d74/live.jpg
+
+
+#EXTINF:-1 tvg-id="spor_smart" tvg-logo="https://resmim.net/cdn/2026/12/20/HOFLxC.png" group-title="⚽ SPOR KANALLARI", Spor Smart 1-İP
+https://65.108.239.207/smart1/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/12/20/HOFLxC.png" group-title="⚽ SPOR KANALLARI", SMART SPOR 1-M
+#EXTVLCOPT:http-referrer=https://mahsunsports34.xyz/
+https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/mahsun/SMART%20SPOR%201-M.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/12/20/HOFJgi.png" group-title="⚽ SPOR KANALLARI",SMART SPOR 2-Mİ
+#EXTVLCOPT:http-referrer=https://macizle1.com/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+https://edge447222111.apexsworker.com/ch/MTc6MTc5NzQ2NTcyMg.4c085f743ee5344e/live.jpg
+
+#EXTINF:-1 tvg-id="spor_smart" tvg-logo="https://resmim.net/cdn/2026/12/20/HOFJgi.png" group-title="⚽ SPOR KANALLARI", Spor Smart 2-İP
+https://65.108.239.207/smart2/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/12/20/HOFJgi.png" group-title="⚽ SPOR KANALLARI", SMART SPOR 2-M
+#EXTVLCOPT:http-referrer=https://mahsunsports34.xyz/
+https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/mahsun/SMART%20SPOR%202-M.m3u8
+
+
+
+#GİZLİ:-1 tvg-logo="https://resmim.net/cdn/2026/12/20/HOUGzD.png" group-title="⚽ SPOR KANALLARI", EUROSPORT 1-V
+#EXTVLCOPT:http-User-Agent=vavoo/2.6
+https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/vavoo/eurosport1.m3u8
+
+#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/12/20/HOUGzD.png" group-title="⚽ SPOR KANALLARI", EUROSPORT 1-V
+#EXTVLCOPT:http-User-Agent=vavoo/2.6
+https://vavooproxy.dpdns.org/manifest.m3u8?url=https://vavoo.to/vavoo-iptv/play/3793200644fd418f955402
+
+#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/12/20/HOUGzD.png" group-title="⚽ SPOR KANALLARI", EURO SPORT 1-M
+#EXTVLCOPT:http-referrer=https://mahsunsports34.xyz/
+https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/mahsun/EURO%20SPORT%201-M.m3u8
+
+#GİZLİ:-1 tvg-logo="https://resmim.net/cdn/2026/12/20/HOUcdI.png" group-title="⚽ SPOR KANALLARI", EURO SPORT 2-V
+#EXTVLCOPT:http-User-Agent=vavoo/2.6
+https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/vavoo/eurosport2.m3u8
+
+#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/12/20/HOUcdI.png" group-title="⚽ SPOR KANALLARI", EURO SPORT 2-V
+#EXTVLCOPT:http-User-Agent=vavoo/2.6
+https://vavooproxy.dpdns.org/manifest.m3u8?url=https://vavoo.to/vavoo-iptv/play/223746421983f4d7bb23cf
+
+#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/12/20/HOUcdI.png" group-title="⚽ SPOR KANALLARI", EURO SPORT 2-M
+#EXTVLCOPT:http-referrer=https://mahsunsports34.xyz/
+https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/mahsun/EURO%20SPORT%202-M.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/12/20/HOUJIR.png" group-title="⚽ SPOR KANALLARI", İDMAN TV-V
+#EXTVLCOPT:http-User-Agent=vavoo/2.6
+https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/vavoo/idmantv.m3u8
+
+
+-----------------------------------------------YEDEK-------------------------------------------------------------------
+
+#GİZLİ:-1 tvg-logo="https://resmim.net/cdn/2026/11/10/H33d28.png" group-title="⚽ SPOR VAVOO-BEİN-YEDEK", BEIN 1 360p (360P)
 #EXTVLCOPT:http-User-Agent=vavoo/2.6
 https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/vavoo/bein1sd360p.m3u8
-#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/11/10/H33d28.png" group-title="⚽ SPOR VAVOO-BEİN-YEDEK", BEIN SPORTS SD (480P)
+#GİZLİ:-1 tvg-logo="https://resmim.net/cdn/2026/11/10/H33d28.png" group-title="⚽ SPOR VAVOO-BEİN-YEDEK", BEIN SPORTS SD (480P)
 #EXTVLCOPT:http-User-Agent=vavoo/2.6
 https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/vavoo/bein1sd480p.m3u8
-#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/11/10/H33d28.png" group-title="⚽ SPOR VAVOO-BEİN-YEDEK", BEIN 1 SD (720P)
+#GİZLİ:-1 tvg-logo="https://resmim.net/cdn/2026/11/10/H33d28.png" group-title="⚽ SPOR VAVOO-BEİN-YEDEK", BEIN 1 SD (720P)
 #EXTVLCOPT:http-User-Agent=vavoo/2.6
 https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/vavoo/beinsport1sd.m3u8
-#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/11/10/H33d28.png" group-title="⚽ SPOR VAVOO-BEİN-YEDEK", BEIN 1 FEED (720P)
+#GİZLİ:-1 tvg-logo="https://resmim.net/cdn/2026/11/10/H33d28.png" group-title="⚽ SPOR VAVOO-BEİN-YEDEK", BEIN 1 FEED (720P)
 #EXTVLCOPT:http-User-Agent=vavoo/2.6
 https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/vavoo/bein1feed720p.m3u8
 
-#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/11/10/H33d28.png" group-title="⚽ SPOR VAVOO-BEİN-YEDEK", BEIN SPORTS 1 (720P)
+#GİZLİ:-1 tvg-logo="https://resmim.net/cdn/2026/11/10/H33d28.png" group-title="⚽ SPOR VAVOO-BEİN-YEDEK", BEIN SPORTS 1 (720P)
 #EXTVLCOPT:http-User-Agent=vavoo/2.6
 https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/vavoo/beinsports1720p.m3u8
-#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/11/10/H33d28.png" group-title="⚽ SPOR VAVOO-BEİN-YEDEK", BEIN SPORTS 1 (720PFEED)
+#GİZLİ:-1 tvg-logo="https://resmim.net/cdn/2026/11/10/H33d28.png" group-title="⚽ SPOR VAVOO-BEİN-YEDEK", BEIN SPORTS 1 (720PFEED)
 #EXTVLCOPT:http-User-Agent=vavoo/2.6
 https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/vavoo/beinsports1720pfeed.m3u8
-#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/11/10/H33d28.png" group-title="⚽ SPOR VAVOO-BEİN-YEDEK", BEIN SPORTS 1
+#GİZLİ:-1 tvg-logo="https://resmim.net/cdn/2026/11/10/H33d28.png" group-title="⚽ SPOR VAVOO-BEİN-YEDEK", BEIN SPORTS 1
 #EXTVLCOPT:http-User-Agent=vavoo/2.6
 https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/vavoo/beinsports1.m3u8
-#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/11/10/H33d28.png" group-title="⚽ SPOR VAVOO-BEİN-YEDEK", BEIN SPORTS 1 HD
+#GİZLİ:-1 tvg-logo="https://resmim.net/cdn/2026/11/10/H33d28.png" group-title="⚽ SPOR VAVOO-BEİN-YEDEK", BEIN SPORTS 1 HD
 #EXTVLCOPT:http-User-Agent=vavoo/2.6
 https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/vavoo/beinsports1hd.m3u8
-#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/11/10/H33d28.png" group-title="⚽ SPOR VAVOO-BEİN-YEDEK", BEIN SPORTS 1 [LIVE DURING EVENTS ONLY]
+#GİZLİ:-1 tvg-logo="https://resmim.net/cdn/2026/11/10/H33d28.png" group-title="⚽ SPOR VAVOO-BEİN-YEDEK", BEIN SPORTS 1 [LIVE DURING EVENTS ONLY]
 #EXTVLCOPT:http-User-Agent=vavoo/2.6
 https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/vavoo/beinsports1liveduringeventsonly.m3u8
-#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/11/10/H33d28.png" group-title="⚽ SPOR VAVOO-BEİN-YEDEK", BEIN SPORTS 1 +
+#GİZLİ:-1 tvg-logo="https://resmim.net/cdn/2026/11/10/H33d28.png" group-title="⚽ SPOR VAVOO-BEİN-YEDEK", BEIN SPORTS 1 +
 #EXTVLCOPT:http-User-Agent=vavoo/2.6
 https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/vavoo/beinsports1plus.m3u8
-#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/11/10/H33d28.png" group-title="⚽ SPOR VAVOO-BEİN-YEDEK", BEIN SPORTS 1 50 FPS
+#GİZLİ:-1 tvg-logo="https://resmim.net/cdn/2026/11/10/H33d28.png" group-title="⚽ SPOR VAVOO-BEİN-YEDEK", BEIN SPORTS 1 50 FPS
 #EXTVLCOPT:http-User-Agent=vavoo/2.6
 https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/vavoo/beinsports150fps.m3u8
-#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/11/10/H33d28.png" group-title="⚽ SPOR VAVOO-BEİN-YEDEK", BEIN SPORTS 1 FEED
+#GİZLİ:-1 tvg-logo="https://resmim.net/cdn/2026/11/10/H33d28.png" group-title="⚽ SPOR VAVOO-BEİN-YEDEK", BEIN SPORTS 1 FEED
 #EXTVLCOPT:http-User-Agent=vavoo/2.6
 https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/vavoo/beinsports1feed.m3u8
-#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/11/10/H33d28.png" group-title="⚽ SPOR VAVOO-BEİN-YEDEK", BEIN SPORTS 1 H265
+#GİZLİ:-1 tvg-logo="https://resmim.net/cdn/2026/11/10/H33d28.png" group-title="⚽ SPOR VAVOO-BEİN-YEDEK", BEIN SPORTS 1 H265
 #EXTVLCOPT:http-User-Agent=vavoo/2.6
 https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/vavoo/beinsports1h265.m3u8
-#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/11/10/H33d28.png" group-title="⚽ SPOR VAVOO-BEİN-YEDEK", BEIN SPORTS 1 HD (TURKEY)
+#GİZLİ:-1 tvg-logo="https://resmim.net/cdn/2026/11/10/H33d28.png" group-title="⚽ SPOR VAVOO-BEİN-YEDEK", BEIN SPORTS 1 HD (TURKEY)
 #EXTVLCOPT:http-User-Agent=vavoo/2.6
 https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/vavoo/beinsports1hdturkey.m3u8
-#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/11/10/H33d28.png" group-title="⚽ SPOR VAVOO-BEİN-YEDEK", BEIN SPORTS 720P FEED
+#GİZLİ:-1 tvg-logo="https://resmim.net/cdn/2026/11/10/H33d28.png" group-title="⚽ SPOR VAVOO-BEİN-YEDEK", BEIN SPORTS 720P FEED
 #EXTVLCOPT:http-User-Agent=vavoo/2.6
 https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/vavoo/beinsports720pfeed.m3u8
-#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/11/10/H33d28.png" group-title="⚽ SPOR VAVOO-BEİN-YEDEK", BEIN SPORTS 8K FEED
+#GİZLİ:-1 tvg-logo="https://resmim.net/cdn/2026/11/10/H33d28.png" group-title="⚽ SPOR VAVOO-BEİN-YEDEK", BEIN SPORTS 8K FEED
 #EXTVLCOPT:http-User-Agent=vavoo/2.6
 https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/vavoo/beinsports8kfeed.m3u8
-#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/11/10/H33d28.png" group-title="⚽ SPOR VAVOO-BEİN-YEDEK", BEIN SPORTS FEED (OZEL FEED YAYIN)
+#GİZLİ:-1 tvg-logo="https://resmim.net/cdn/2026/11/10/H33d28.png" group-title="⚽ SPOR VAVOO-BEİN-YEDEK", BEIN SPORTS FEED (OZEL FEED YAYIN)
 #EXTVLCOPT:http-User-Agent=vavoo/2.6
 https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/vavoo/beinsportsfeedozelfeedyayin.m3u8
-#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/11/10/H33d28.png" group-title="⚽ SPOR VAVOO-BEİN-YEDEK", BEIN SPORTS 4K FEED(KUTU)
+#GİZLİ:-1 tvg-logo="https://resmim.net/cdn/2026/11/10/H33d28.png" group-title="⚽ SPOR VAVOO-BEİN-YEDEK", BEIN SPORTS 4K FEED(KUTU)
 #EXTVLCOPT:http-User-Agent=vavoo/2.6
 https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/vavoo/beinsports4kfeedkutu.m3u8
-#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/11/10/H33d28.png" group-title="⚽ SPOR VAVOO-BEİN-YEDEK", BEIN SPORTS 4K FEED(UYDU)
+#GİZLİ:-1 tvg-logo="https://resmim.net/cdn/2026/11/10/H33d28.png" group-title="⚽ SPOR VAVOO-BEİN-YEDEK", BEIN SPORTS 4K FEED(UYDU)
 #EXTVLCOPT:http-User-Agent=vavoo/2.6
 https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/vavoo/beinsports4kfeeduydu.m3u8
 
+#GİZLİ:-1 tvg-logo="https://resmim.net/cdn/2026/12/20/HOFfmx.png" group-title="⚽ SPOR KANALLARI",S SPORT 1-V
+#EXTVLCOPT:http-User-Agent=vavoo/2.6
+https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/vavoo/ssport1.m3u8
 
+#GİZLİ:-1 tvg-logo="https://resmim.net/cdn/2026/12/20/HOFfmx.png" group-title="⚽ SPOR KANALLARI",S SPORT 1-VY0
+#EXTVLCOPT:http-User-Agent=vavoo/2.6
+https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/vavoo/ssport1y0.m3u8
+
+#GİZLİ:-1 tvg-logo="https://resmim.net/cdn/2026/12/20/HOFfmx.png" group-title="⚽ SPOR KANALLARI",S SPORT 1-VY1
+#EXTVLCOPT:http-User-Agent=vavoo/2.6
+https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/vavoo/ssport1y1.m3u8
+
+#GİZLİ:-1 tvg-logo="https://resmim.net/cdn/2026/12/20/HOFfmx.png" group-title="⚽ SPOR KANALLARI",S SPORT 1-VY2
+#EXTVLCOPT:http-User-Agent=vavoo/2.6
+https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/vavoo/ssport1y2.m3u8
+
+#GİZLİ:-1 tvg-logo="https://resmim.net/cdn/2026/12/20/HOFfmx.png" group-title="⚽ SPOR KANALLARI",S SPORT 1-VY3
+#EXTVLCOPT:http-User-Agent=vavoo/2.6
+https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/vavoo/ssport1y3.m3u8
+#GİZLİ:-1 tvg-logo="https://resmim.net/cdn/2026/12/20/HOFfmx.png" group-title="⚽ SPOR KANALLARI",S SPORT 1-VY4
+#EXTVLCOPT:http-User-Agent=vavoo/2.6
+https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/vavoo/ssport1y4.m3u8
+#GİZLİ:-1 tvg-logo="https://resmim.net/cdn/2026/12/20/HOFfmx.png" group-title="⚽ SPOR KANALLARI",S SPORT 1-VY5
+#EXTVLCOPT:http-User-Agent=vavoo/2.6
+https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/vavoo/ssport1y5.m3u8
+
+#GİZLİ:-1 tvg-logo="https://resmim.net/cdn/2026/12/20/HOFfmx.png" group-title="⚽ SPOR KANALLARI",S SPORT 1-VY6
+#EXTVLCOPT:http-User-Agent=vavoo/2.6
+https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/vavoo/ssport1y6.m3u8
+
+#GİZLİ:-1 tvg-logo="https://resmim.net/cdn/2026/12/20/HOFX7G.png" group-title="⚽ SPOR KANALLARI", S SPORT 2-V
+#EXTVLCOPT:http-User-Agent=vavoo/2.6
+https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/vavoo/ssport2.m3u8
+
+
+------------------------------------------------------------------------------------------------------------------------
 
 #EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/11/10/H33d28.png" group-title="⚽ SPOR VAVOO-BEİN", BEIN 1 360p (360P)
 #EXTVLCOPT:http-User-Agent=vavoo/2.6
@@ -466,228 +668,9 @@ https://vavooproxy.dpdns.org/manifest.m3u8?url=https://vavoo.to/vavoo-iptv/play/
 #EXTINF:-1 group-title="Vavoo Spor" tvg-logo="https://raw.githubusercontent.com/kadirsener1/logolar/refs/heads/master/kanallogolari/beIN-SPORTS-1-HD.png" tvg-id="beinsportsmax2.tr",SPOR SMART 2 HD
 https://vavooproxy.dpdns.org/manifest.m3u8?url=https://vavoo.to/vavoo-iptv/play/2726496671ea6fd3c6dc54
 
-#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/12/20/HOFfmx.png" group-title="⚽ S SPORT KANALLARI",S SPORT 1-Mİ
-#EXTVLCOPT:http-referrer=https://macizle1.com/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
-https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/maciz/S%20SPORT%201.m3u8
-
-#EXTINF:-1 tvg-id="s-sport" tvg-logo="https://resmim.net/cdn/2026/12/20/HOFfmx.png" group-title="⚽ S SPORT KANALLARI",S SPORT-A
-https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/atom/s-sport.m3u8
-
-#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/12/20/HOFfmx.png" group-title="⚽ S SPORT KANALLARI", S SPORT 1-M
-#EXTVLCOPT:http-referrer=https://mahsunsports34.xyz/
-https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/mahsun/S%20SPORT%201-M.m3u8
-
-#GİZLİ:-1 tvg-logo="https://resmim.net/cdn/2026/12/20/HOFfmx.png" group-title="⚽ S SPORT KANALLARI",S SPORT 1-V
-#EXTVLCOPT:http-User-Agent=vavoo/2.6
-https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/vavoo/ssport1.m3u8
-
-#GİZLİ:-1 tvg-logo="https://resmim.net/cdn/2026/12/20/HOFfmx.png" group-title="⚽ S SPORT KANALLARI",S SPORT 1-VY0
-#EXTVLCOPT:http-User-Agent=vavoo/2.6
-https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/vavoo/ssport1y0.m3u8
-
-#GİZLİ:-1 tvg-logo="https://resmim.net/cdn/2026/12/20/HOFfmx.png" group-title="⚽ S SPORT KANALLARI",S SPORT 1-VY1
-#EXTVLCOPT:http-User-Agent=vavoo/2.6
-https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/vavoo/ssport1y1.m3u8
-
-#GİZLİ:-1 tvg-logo="https://resmim.net/cdn/2026/12/20/HOFfmx.png" group-title="⚽ S SPORT KANALLARI",S SPORT 1-VY2
-#EXTVLCOPT:http-User-Agent=vavoo/2.6
-https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/vavoo/ssport1y2.m3u8
-
-#GİZLİ:-1 tvg-logo="https://resmim.net/cdn/2026/12/20/HOFfmx.png" group-title="⚽ S SPORT KANALLARI",S SPORT 1-VY3
-#EXTVLCOPT:http-User-Agent=vavoo/2.6
-https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/vavoo/ssport1y3.m3u8
-#GİZLİ:-1 tvg-logo="https://resmim.net/cdn/2026/12/20/HOFfmx.png" group-title="⚽ S SPORT KANALLARI",S SPORT 1-VY4
-#EXTVLCOPT:http-User-Agent=vavoo/2.6
-https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/vavoo/ssport1y4.m3u8
-#GİZLİ:-1 tvg-logo="https://resmim.net/cdn/2026/12/20/HOFfmx.png" group-title="⚽ S SPORT KANALLARI",S SPORT 1-VY5
-#EXTVLCOPT:http-User-Agent=vavoo/2.6
-https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/vavoo/ssport1y5.m3u8
-
-#GİZLİ:-1 tvg-logo="https://resmim.net/cdn/2026/12/20/HOFfmx.png" group-title="⚽ S SPORT KANALLARI",S SPORT 1-VY6
-#EXTVLCOPT:http-User-Agent=vavoo/2.6
-https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/vavoo/ssport1y6.m3u8
 
 
 
-#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/12/20/HOFfmx.png" group-title="⚽ S SPORT KANALLARI",S SPORT 1-V
-#EXTVLCOPT:http-User-Agent=vavoo/2.6
-https://vavooproxy.dpdns.org/manifest.m3u8?url=https://vavoo.to/vavoo-iptv/play/37183362955b988ce99242
-
-#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/12/20/HOFfmx.png" group-title="⚽ S SPORT KANALLARI",S SPORT 1-VY0
-#EXTVLCOPT:http-User-Agent=vavoo/2.6
-https://vavooproxy.dpdns.org/manifest.m3u8?url=https://vavoo.to/vavoo-iptv/play/3962972352ea44b8b75128
-
-#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/12/20/HOFfmx.png" group-title="⚽ S SPORT KANALLARI",S SPORT 1-VY1
-#EXTVLCOPT:http-User-Agent=vavoo/2.6
-https://vavooproxy.dpdns.org/manifest.m3u8?url=https://vavoo.to/vavoo-iptv/play/21232735984a3f0b463d66
-
-#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/12/20/HOFfmx.png" group-title="⚽ S SPORT KANALLARI",S SPORT 1-VY2
-#EXTVLCOPT:http-User-Agent=vavoo/2.6
-https://vavooproxy.dpdns.org/manifest.m3u8?url=https://vavoo.to/vavoo-iptv/play/33465497225b9857743b71
-
-#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/12/20/HOFfmx.png" group-title="⚽ S SPORT KANALLARI",S SPORT 1-VY3
-#EXTVLCOPT:http-User-Agent=vavoo/2.6
-https://vavooproxy.dpdns.org/manifest.m3u8?url=https://vavoo.to/vavoo-iptv/play/3531762195c7260405eaad
-
-#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/12/20/HOFfmx.png" group-title="⚽ S SPORT KANALLARI",S SPORT 1-VY4
-#EXTVLCOPT:http-User-Agent=vavoo/2.6
-https://vavooproxy.dpdns.org/manifest.m3u8?url=https://vavoo.to/vavoo-iptv/play/919993168ebbbfbeecc50
-
-#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/12/20/HOFfmx.png" group-title="⚽ S SPORT KANALLARI",S SPORT 1-VY5
-#EXTVLCOPT:http-User-Agent=vavoo/2.6
-https://vavooproxy.dpdns.org/manifest.m3u8?url=https://vavoo.to/vavoo-iptv/play/403604621968c940720735
-
-#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/12/20/HOFfmx.png" group-title="⚽ S SPORT KANALLARI",S SPORT 1-VY6
-#EXTVLCOPT:http-User-Agent=vavoo/2.6
-https://vavooproxy.dpdns.org/manifest.m3u8?url=https://vavoo.to/vavoo-iptv/play/3202905239f7c8981cff1
-
-
-
-#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/12/20/HOFfmx.png" group-title="⚽ S SPORT KANALLARI",S SPORT PLUS-Mİ
-#EXTVLCOPT:http-referrer=https://macizle1.com/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
-https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/maciz/S%20SPORT%20PLUS.m3u8
-
-#EXTINF:-1 tvg-logo="" group-title="⚽ S SPORT KANALLARI", ----------------
-https://
-
-#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/12/20/HOFX7G.png" group-title="⚽ S SPORT KANALLARI",S SPORT 2-Mİ
-#EXTVLCOPT:http-referrer=https://macizle1.com/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
-https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/maciz/S%20SPORT%202.m3u8
-
-#EXTINF:-1 tvg-id="s-sport-2" tvg-logo="https://resmim.net/cdn/2026/12/20/HOFX7G.png" group-title="⚽ S SPORT KANALLARI",S SPORT 2-A
-https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/atom/s-sport-2.m3u8
-
-#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/12/20/HOFX7G.png" group-title="⚽ S SPORT KANALLARI", S SPORT 2-M
-#EXTVLCOPT:http-referrer=https://mahsunsports34.xyz/
-https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/mahsun/S%20SPORT%202-M.m3u8
-
-#GİZLİ:-1 tvg-logo="https://resmim.net/cdn/2026/12/20/HOFX7G.png" group-title="⚽ S SPORT KANALLARI", S SPORT 2-V
-#EXTVLCOPT:http-User-Agent=vavoo/2.6
-https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/vavoo/ssport2.m3u8
-
-#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/12/20/HOFX7G.png" group-title="⚽ S SPORT KANALLARI", S SPORT 2-V
-#EXTVLCOPT:http-User-Agent=vavoo/2.6
-https://vavooproxy.dpdns.org/manifest.m3u8?url=https://vavoo.to/vavoo-iptv/play/1234604880d226de6d47be
-
-#EXTINF:-1 tvg-id="tivibu_spor" tvg-logo="https://resmim.net/cdn/2026/12/20/HOF7Fb.png" group-title="⚽ SPOR KANALLARI", TİVİBUSPOR 1-Mİ
-#EXTVLCOPT:http-referrer=https://macizle1.com/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
-https://edge447222111.apexsworker.com/ch/MzY6MTc5NzQ2NTcyMg.ef014b5908996462/live.jpg
-#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/12/20/HOF7Fb.png" group-title="⚽ SPOR KANALLARI", TİVİBU SPOR 1-M
-#EXTVLCOPT:http-referrer=https://mahsunsports34.xyz/
-https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/mahsun/TİVİBU%20SPOR%201-M.m3u8
-
-
-#EXTINF:-1 tvg-logo="" group-title="⚽ SPOR KANALLARI", ----------------
-https://
-
-
-#EXTINF:-1 tvg-id="tivibu_spor" tvg-logo="https://resmim.net/cdn/2026/12/20/HOF4tI.png" group-title="⚽ SPOR KANALLARI", TİVİBUSPOR 2-Mİ
-#EXTVLCOPT:http-referrer=https://macizle1.com/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
-https://edge447222111.apexsworker.com/ch/MjU6MTc5NzQ2NTcyMg.28d5ebd1d95cfd68/live.jpg
-#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/12/20/HOF4tI.png" group-title="⚽ SPOR KANALLARI", TİVİBU SPOR 2-M
-#EXTVLCOPT:http-referrer=https://mahsunsports34.xyz/
-https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/mahsun/TİVİBU%20SPOR%202-M.m3u8
-
-
-#EXTINF:-1 tvg-logo="" group-title="⚽ SPOR KANALLARI", ----------------
-https://
-
-
-#EXTINF:-1 tvg-id="tivibu_spor" tvg-logo="https://resmim.net/cdn/2026/12/20/HOFxEZ.png" group-title="⚽ SPOR KANALLARI", TİVİBUSPOR 3-Mİ
-#EXTVLCOPT:http-referrer=https://macizle1.com/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
-https://edge447222111.apexsworker.com/ch/MjY6MTc5NzQ2NTcyMg.6131afbb57c4f354/live.jpg
-#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/12/20/HOFxEZ.png" group-title="⚽ SPOR KANALLARI", TİVİBU SPOR 3-M
-#EXTVLCOPT:http-referrer=https://mahsunsports34.xyz/
-https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/mahsun/TİVİBU%20SPOR%203-M.m3u8
-
-
-#EXTINF:-1 tvg-logo="" group-title="⚽ SPOR KANALLARI", ----------------
-https://
-
-
-#EXTINF:-1 tvg-id="tivibu_spor" tvg-logo="https://resmim.net/cdn/2026/12/20/HOFO56.png" group-title="⚽ SPOR KANALLARI", TİVİBUSPOR 4-Mİ
-#EXTVLCOPT:http-referrer=https://macizle1.com/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
-https://edge447222111.apexsworker.com/ch/Mjc6MTc5NzQ2NTcyMg.a8d7f7f5f83a0a54/live.jpg
-#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/12/20/HOFO56.png" group-title="⚽ SPOR KANALLARI", TİVİBU SPOR 4-M
-#EXTVLCOPT:http-referrer=https://mahsunsports34.xyz/
-https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/mahsun/TİVİBU%20SPOR%204-M.m3u8
-
-
-#EXTINF:-1 tvg-logo="" group-title="⚽ SPOR KANALLARI", ----------------
-https://
-
-
-#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/12/20/HOFLxC.png" group-title="⚽ SPOR KANALLARI",SMART SPOR-Mİ
-#EXTVLCOPT:http-referrer=https://macizle1.com/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
-https://edge447222111.apexsworker.com/ch/MTY6MTc5NzQ2NTcyMg.80f4700806741d74/live.jpg
-
-
-#EXTINF:-1 tvg-id="spor_smart" tvg-logo="https://resmim.net/cdn/2026/12/20/HOFLxC.png" group-title="⚽ SPOR KANALLARI", Spor Smart 1-İP
-https://65.108.239.207/smart1/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/12/20/HOFLxC.png" group-title="⚽ SPOR KANALLARI", SMART SPOR 1-M
-#EXTVLCOPT:http-referrer=https://mahsunsports34.xyz/
-https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/mahsun/SMART%20SPOR%201-M.m3u8
-
-#EXTINF:-1 tvg-logo="" group-title="⚽ SPOR KANALLARI", ----------------
-https://
-
-#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/12/20/HOFJgi.png" group-title="⚽ SPOR KANALLARI",SMART SPOR 2-Mİ
-#EXTVLCOPT:http-referrer=https://macizle1.com/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
-https://edge447222111.apexsworker.com/ch/MTc6MTc5NzQ2NTcyMg.4c085f743ee5344e/live.jpg
-
-#EXTINF:-1 tvg-id="spor_smart" tvg-logo="https://resmim.net/cdn/2026/12/20/HOFJgi.png" group-title="⚽ SPOR KANALLARI", Spor Smart 2-İP
-https://65.108.239.207/smart2/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/12/20/HOFJgi.png" group-title="⚽ SPOR KANALLARI", SMART SPOR 2-M
-#EXTVLCOPT:http-referrer=https://mahsunsports34.xyz/
-https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/mahsun/SMART%20SPOR%202-M.m3u8
-
-#EXTINF:-1 tvg-logo="" group-title="⚽ SPOR KANALLARI", ----------------
-https://
-
-#GİZLİ:-1 tvg-logo="https://resmim.net/cdn/2026/12/20/HOUGzD.png" group-title="⚽ SPOR KANALLARI", EUROSPORT 1-V
-#EXTVLCOPT:http-User-Agent=vavoo/2.6
-https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/vavoo/eurosport1.m3u8
-
-#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/12/20/HOUGzD.png" group-title="⚽ SPOR KANALLARI", EUROSPORT 1-V
-#EXTVLCOPT:http-User-Agent=vavoo/2.6
-https://vavooproxy.dpdns.org/manifest.m3u8?url=https://vavoo.to/vavoo-iptv/play/3793200644fd418f955402
-
-#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/12/20/HOUGzD.png" group-title="⚽ SPOR KANALLARI", EURO SPORT 1-M
-#EXTVLCOPT:http-referrer=https://mahsunsports34.xyz/
-https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/mahsun/EURO%20SPORT%201-M.m3u8
-
-#EXTINF:-1 tvg-logo="" group-title="⚽ SPOR KANALLARI", ----------------
-https://
-
-#GİZLİ:-1 tvg-logo="https://resmim.net/cdn/2026/12/20/HOUcdI.png" group-title="⚽ SPOR KANALLARI", EURO SPORT 2-V
-#EXTVLCOPT:http-User-Agent=vavoo/2.6
-https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/vavoo/eurosport2.m3u8
-
-#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/12/20/HOUcdI.png" group-title="⚽ SPOR KANALLARI", EURO SPORT 2-V
-#EXTVLCOPT:http-User-Agent=vavoo/2.6
-https://vavooproxy.dpdns.org/manifest.m3u8?url=https://vavoo.to/vavoo-iptv/play/223746421983f4d7bb23cf
-
-#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/12/20/HOUcdI.png" group-title="⚽ SPOR KANALLARI", EURO SPORT 2-M
-#EXTVLCOPT:http-referrer=https://mahsunsports34.xyz/
-https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/mahsun/EURO%20SPORT%202-M.m3u8
-
-#EXTINF:-1 tvg-logo="" group-title="⚽ SPOR KANALLARI", ----------------
-https://
-
-#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/12/20/HOUJIR.png" group-title="⚽ SPOR KANALLARI", İDMAN TV-V
-#EXTVLCOPT:http-User-Agent=vavoo/2.6
-https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/vavoo/idmantv.m3u8
 
 #EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/12/20/HOqY0H.png" group-title="🇹🇷 TR SPOR KANALLARI", TRT SPOR*
 https://tv-trtspor1.medya.trt.com.tr/master_1080.m3u8
