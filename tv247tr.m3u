@@ -994,6 +994,9 @@ https://603c568fccdf5.streamlock.net/live2/dhaweb2/playlist.m3u8
 https://live01.iha.tv/webabone/live/chunks.m3u8
 #EXTINF:-1 tvg-logo="https://vipotv.com/wp-content/uploads/2019/05/24tv.png" group-title="📰 HABER KANALLARI", İHA 2
 https://live01.iha.tv/webabone/live2/chunks.m3u8
+#EXTINF:-1 tvg-logo="https://vipotv.com/wp-content/uploads/2019/05/24tv.png" group-title="📰 HABER KANALLARI", BHA TV
+https://live.euromediacenter.com/bhatv/tracks-v1a1/mono.m3u8
+
 #EXTINF:-1 tvg-id="1" tvg-logo="https://feo.kablowebtv.com/resize/168A635D265A4328C2883FB4CD8FF/0/0/Vod/HLS/22c5fe05-d70b-4c68-98fb-03bae4870e81.png" group-title="🎬 SİNEMA KANALLARI", Sinema Tv
 http://65.108.239.207/sinema/index.m3u8
 #EXTINF:-1 tvg-id="1" tvg-logo="https://itv224226.tmp.tivibu.com.tr:6430/images/poster/20250801839032.png" group-title="🎬 SİNEMA KANALLARI", Sinema Tv 2
@@ -1204,6 +1207,10 @@ https://vavooproxy.dpdns.org/manifest.m3u8?url=https://vavoo.to/vavoo-iptv/play/
 
 #EXTINF:-1 tvg-logo="" group-title="🧭 BELGESEL KANALLARI", TRT BELGESEL
 https://tv-trtbelgesel.medya.trt.com.tr/master_1080.m3u8
+#EXTINF:-1 tvg-logo="" group-title="🧭 BELGESEL KANALLARI", BELGESEL TV
+https://playlist.fasttvcdn.com/pl/rfrk9821hdy9dayo8wfyha/belgesel-tv/playlist.m3u8
+#EXTINF:-1 tvg-logo="" group-title="🧭 BELGESEL KANALLARI", Fanatik Prime Ed Stafford
+https://raw.githubusercontent.com/kadirsener1/catcast/refs/heads/main/catcast/fanatikprimeEdStafford.m3u8
 
 #EXTINF:-1 tvg-logo="" group-title="🧭 BELGESEL KANALLARI", ÇİFTÇİ TV
 https://live.artidijitalmedya.com/artidijital_ciftcitv/ciftcitv/playlist.m3u8
@@ -1225,6 +1232,11 @@ https://streams.uzunmuhalefet.com/stream/54fd8806-0142-4839-930e-aa1d662ad866.m3
 https://agro.fatihdemirsoy.com:8181/memfs/efe70a0b-aea8-48f3-bfda-72fff7f48a7b_output_0.m3u8?session=WiBL6q6PzoRV7DTJZaMvmo
 #EXTINF:-1 tvg-logo="" group-title="🧭 BELGESEL KANALLARI", Nature Time FR
 https://bamusa-naturetime-emea-fra-rakuten.amagi.tv/playlist1080_pl.m3u8
+
+#EXTINF:-1 tvg-logo="" group-title="🧭 BELGESEL KANALLARI", TRAVELXP EN
+https://travelxp-travelxp-1-nz.samsung.wurl.tv/playlist.m3u8
+
+
 #EXTINF:-1 tvg-logo="http://bluelogo8991.duckdns.org:2095/LOGO.YENI/TR/COCUKK/TRT.COCUK.png" group-title="😊 ÇOCUK KANALLARI", Trt Çocuk
 https://tv-trtcocuk.medya.trt.com.tr/master.m3u8
 #EXTINF:-1 tvg-id="123" tvg-logo="http://bluelogo8991.duckdns.org:2095/LOGO.YENI/TR/COCUKK/TRT.DIYANET.COCUK.png" group-title="😊 ÇOCUK KANALLARI", Trt Diyanet Çocuk
@@ -1278,6 +1290,12 @@ https://raw.githubusercontent.com/kadirsener1/catcast/refs/heads/main/catcast/fa
 https://raw.githubusercontent.com/kadirsener1/catcast/refs/heads/main/catcast/fanatikkidspepee.m3u8
 #EXTINF:-1 tvg-logo="" group-title="😊 ÇOCUK KANALLARI", Fanatik Kids Caillou
 https://raw.githubusercontent.com/kadirsener1/catcast/refs/heads/main/catcast/fanatikkidscaillou.m3u8
+
+
+#EXTINF:-1 tvg-logo="" group-title="😊 ÇOCUK KANALLARI", Fanatik Kids Şarkılar
+https://raw.githubusercontent.com/kadirsener1/catcast/refs/heads/main/catcast/fanatikkidsarkilar.m3u8
+
+
 #EXTINF:-1 group-title="🎵 MÜZİK KANALLARI" tvg-logo="https://cdn-i.pr.trt.com.tr/trtportal/17936234.png" tvg-id="" , TRT MÜZİK
 https://tv-trtmuzik.medya.trt.com.tr/master_1080.m3u8
 #EXTINF:-1 group-title="🎵 MÜZİK KANALLARI" tvg-logo="https://i.ibb.co/fxRrKmB/dream-turk.png" tvg-id="DreamTurk.tr" , DREAM TÜRK
@@ -1328,6 +1346,8 @@ https://raw.githubusercontent.com/kadirsener1/catcast/refs/heads/main/catcast/fa
 https://raw.githubusercontent.com/kadirsener1/catcast/refs/heads/main/catcast/fanatikmusicrojda.m3u8
 #EXTINF:-1 tvg-logo="" group-title="🎵 MÜZİK KANALLARI", Fanatik Music Neşet Ertaş
 https://raw.githubusercontent.com/kadirsener1/catcast/refs/heads/main/catcast/fanatikmusicnesetertas.m3u8
+
+
 #EXTINF:1 group-title="📻 RADYO KANALLARI", ASPOR
 http://trkvz-radyolar.ercdn.net/asporradyo/playlist.m3u8
 #EXTINF:1 group-title="📻 RADYO KANALLARI", GİMSA RADYO
@@ -2658,14 +2678,6 @@ https://moondigitaledge.radyotvonline.net/radyolanddoksanlar/playlist.m3u8
 http://37.247.98.8/stream/34/
 #EXTINF:1 group-title="📻 RADYO KANALLARI", X Radio
 https://stream.xradio.com.tr:8770/stream
-#EXTINF:-1 tvg-logo="" group-title="🧭 BELGESEL KANALLARI", TRAVELXP EN
-https://travelxp-travelxp-1-nz.samsung.wurl.tv/playlist.m3u8
-#EXTINF:-1 tvg-logo="" group-title="😊 ÇOCUK KANALLARI", Fanatik Kids Şarkılar
-https://raw.githubusercontent.com/kadirsener1/catcast/refs/heads/main/catcast/fanatikkidsarkilar.m3u8
-#EXTINF:-1 tvg-logo="" group-title="🧭 BELGESEL KANALLARI", BELGESEL TV
-https://playlist.fasttvcdn.com/pl/rfrk9821hdy9dayo8wfyha/belgesel-tv/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://vipotv.com/wp-content/uploads/2019/05/24tv.png" group-title="📰 HABER KANALLARI", BHA TV
-https://live.euromediacenter.com/bhatv/tracks-v1a1/mono.m3u8
 
-#EXTINF:-1 tvg-logo="" group-title="🧭 BELGESEL KANALLARI", Fanatik Prime Ed Stafford
-https://raw.githubusercontent.com/kadirsener1/catcast/refs/heads/main/catcast/fanatikprimeEdStafford.m3u8
+
+
