@@ -35,7 +35,7 @@ https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/maciz/beIN%
 https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/atom/bein-sports-1.m3u8
 #EXTINF:-1 tvg-name="beIN Sports 1" tvg-logo="https://resmim.net/cdn/2026/11/10/H33d28.png" group-title="⚽ SPOR KANALLARI", BEIN SPORTS 1-50 fps-V
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
-https://vavoo.alwaysdata.net/resolver.php?url=https://vavoo.to/vavoo-iptv/play/13524210538e192d878d20
+https://vavooproxy.dpdns.org/manifest.m3u8?url=https://vavoo.to/vavoo-iptv/play/13524210538e192d878d20
 
 #EXTINF:-1 tvg-id="bein-sports-1" tvg-logo="https://resmim.net/cdn/2026/11/10/H33d28.png" group-title="⚽ SPOR KANALLARI",BEIN SPORTS 1-E
 http://edge02.cdn.omxx.net:80/live/tr/tr/unit/beIN_Sports_1/index.m3u8
