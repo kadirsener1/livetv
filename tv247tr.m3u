@@ -164,62 +164,62 @@ https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/mahsun/BEIN
 https://
 
 
-#GİZLİ:-1 tvg-logo="https://resmim.net/cdn/2026/11/10/H33d28.png" group-title="⚽ SPOR VAVOO-BEİN", BEIN 1 360p (360P)
+#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/11/10/H33d28.png" group-title="⚽ SPOR VAVOO-BEİN", BEIN 1 360p (360P)
 #EXTVLCOPT:http-User-Agent=vavoo/2.6
 https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/vavoo/bein1sd360p.m3u8
-#GİZLİ:-1 tvg-logo="https://resmim.net/cdn/2026/11/10/H33d28.png" group-title="⚽ SPOR VAVOO-BEİN", BEIN SPORTS SD (480P)
+#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/11/10/H33d28.png" group-title="⚽ SPOR VAVOO-BEİN", BEIN SPORTS SD (480P)
 #EXTVLCOPT:http-User-Agent=vavoo/2.6
 https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/vavoo/bein1sd480p.m3u8
-#GİZLİ:-1 tvg-logo="https://resmim.net/cdn/2026/11/10/H33d28.png" group-title="⚽ SPOR VAVOO-BEİN", BEIN 1 SD (720P)
+#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/11/10/H33d28.png" group-title="⚽ SPOR VAVOO-BEİN", BEIN 1 SD (720P)
 #EXTVLCOPT:http-User-Agent=vavoo/2.6
 https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/vavoo/beinsport1sd.m3u8
-#GİZLİ:-1 tvg-logo="https://resmim.net/cdn/2026/11/10/H33d28.png" group-title="⚽ SPOR VAVOO-BEİN", BEIN 1 FEED (720P)
+#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/11/10/H33d28.png" group-title="⚽ SPOR VAVOO-BEİN", BEIN 1 FEED (720P)
 #EXTVLCOPT:http-User-Agent=vavoo/2.6
 https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/vavoo/bein1feed720p.m3u8
 
-#GİZLİ:-1 tvg-logo="https://resmim.net/cdn/2026/11/10/H33d28.png" group-title="⚽ SPOR VAVOO-BEİN", BEIN SPORTS 1 (720P)
+#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/11/10/H33d28.png" group-title="⚽ SPOR VAVOO-BEİN", BEIN SPORTS 1 (720P)
 #EXTVLCOPT:http-User-Agent=vavoo/2.6
 https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/vavoo/beinsports1720p.m3u8
-#GİZLİ:-1 tvg-logo="https://resmim.net/cdn/2026/11/10/H33d28.png" group-title="⚽ SPOR VAVOO-BEİN", BEIN SPORTS 1 (720PFEED)
+#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/11/10/H33d28.png" group-title="⚽ SPOR VAVOO-BEİN", BEIN SPORTS 1 (720PFEED)
 #EXTVLCOPT:http-User-Agent=vavoo/2.6
 https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/vavoo/beinsports1720pfeed.m3u8
-#GİZLİ:-1 tvg-logo="https://resmim.net/cdn/2026/11/10/H33d28.png" group-title="⚽ SPOR VAVOO-BEİN", BEIN SPORTS 1
+#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/11/10/H33d28.png" group-title="⚽ SPOR VAVOO-BEİN", BEIN SPORTS 1
 #EXTVLCOPT:http-User-Agent=vavoo/2.6
 https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/vavoo/beinsports1.m3u8
-#GİZLİ:-1 tvg-logo="https://resmim.net/cdn/2026/11/10/H33d28.png" group-title="⚽ SPOR VAVOO-BEİN", BEIN SPORTS 1 HD
+#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/11/10/H33d28.png" group-title="⚽ SPOR VAVOO-BEİN", BEIN SPORTS 1 HD
 #EXTVLCOPT:http-User-Agent=vavoo/2.6
 https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/vavoo/beinsports1hd.m3u8
-#GİZLİ:-1 tvg-logo="https://resmim.net/cdn/2026/11/10/H33d28.png" group-title="⚽ SPOR VAVOO-BEİN", BEIN SPORTS 1 [LIVE DURING EVENTS ONLY]
+#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/11/10/H33d28.png" group-title="⚽ SPOR VAVOO-BEİN", BEIN SPORTS 1 [LIVE DURING EVENTS ONLY]
 #EXTVLCOPT:http-User-Agent=vavoo/2.6
 https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/vavoo/beinsports1liveduringeventsonly.m3u8
-#GİZLİ:-1 tvg-logo="https://resmim.net/cdn/2026/11/10/H33d28.png" group-title="⚽ SPOR VAVOO-BEİN", BEIN SPORTS 1 +
+#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/11/10/H33d28.png" group-title="⚽ SPOR VAVOO-BEİN", BEIN SPORTS 1 +
 #EXTVLCOPT:http-User-Agent=vavoo/2.6
 https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/vavoo/beinsports1plus.m3u8
-#GİZLİ:-1 tvg-logo="https://resmim.net/cdn/2026/11/10/H33d28.png" group-title="⚽ SPOR VAVOO-BEİN", BEIN SPORTS 1 50 FPS
+#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/11/10/H33d28.png" group-title="⚽ SPOR VAVOO-BEİN", BEIN SPORTS 1 50 FPS
 #EXTVLCOPT:http-User-Agent=vavoo/2.6
 https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/vavoo/beinsports150fps.m3u8
-#GİZLİ:-1 tvg-logo="https://resmim.net/cdn/2026/11/10/H33d28.png" group-title="⚽ SPOR VAVOO-BEİN", BEIN SPORTS 1 FEED
+#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/11/10/H33d28.png" group-title="⚽ SPOR VAVOO-BEİN", BEIN SPORTS 1 FEED
 #EXTVLCOPT:http-User-Agent=vavoo/2.6
 https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/vavoo/beinsports1feed.m3u8
-#GİZLİ:-1 tvg-logo="https://resmim.net/cdn/2026/11/10/H33d28.png" group-title="⚽ SPOR VAVOO-BEİN", BEIN SPORTS 1 H265
+#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/11/10/H33d28.png" group-title="⚽ SPOR VAVOO-BEİN", BEIN SPORTS 1 H265
 #EXTVLCOPT:http-User-Agent=vavoo/2.6
 https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/vavoo/beinsports1h265.m3u8
-#GİZLİ:-1 tvg-logo="https://resmim.net/cdn/2026/11/10/H33d28.png" group-title="⚽ SPOR VAVOO-BEİN", BEIN SPORTS 1 HD (TURKEY)
+#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/11/10/H33d28.png" group-title="⚽ SPOR VAVOO-BEİN", BEIN SPORTS 1 HD (TURKEY)
 #EXTVLCOPT:http-User-Agent=vavoo/2.6
 https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/vavoo/beinsports1hdturkey.m3u8
-#GİZLİ:-1 tvg-logo="https://resmim.net/cdn/2026/11/10/H33d28.png" group-title="⚽ SPOR VAVOO-BEİN", BEIN SPORTS 720P FEED
+#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/11/10/H33d28.png" group-title="⚽ SPOR VAVOO-BEİN", BEIN SPORTS 720P FEED
 #EXTVLCOPT:http-User-Agent=vavoo/2.6
 https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/vavoo/beinsports720pfeed.m3u8
-#GİZLİ:-1 tvg-logo="https://resmim.net/cdn/2026/11/10/H33d28.png" group-title="⚽ SPOR VAVOO-BEİN", BEIN SPORTS 8K FEED
+#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/11/10/H33d28.png" group-title="⚽ SPOR VAVOO-BEİN", BEIN SPORTS 8K FEED
 #EXTVLCOPT:http-User-Agent=vavoo/2.6
 https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/vavoo/beinsports8kfeed.m3u8
-#GİZLİ:-1 tvg-logo="https://resmim.net/cdn/2026/11/10/H33d28.png" group-title="⚽ SPOR VAVOO-BEİN", BEIN SPORTS FEED (OZEL FEED YAYIN)
+#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/11/10/H33d28.png" group-title="⚽ SPOR VAVOO-BEİN", BEIN SPORTS FEED (OZEL FEED YAYIN)
 #EXTVLCOPT:http-User-Agent=vavoo/2.6
 https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/vavoo/beinsportsfeedozelfeedyayin.m3u8
-#GİZLİ:-1 tvg-logo="https://resmim.net/cdn/2026/11/10/H33d28.png" group-title="⚽ SPOR VAVOO-BEİN", BEIN SPORTS 4K FEED(KUTU)
+#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/11/10/H33d28.png" group-title="⚽ SPOR VAVOO-BEİN", BEIN SPORTS 4K FEED(KUTU)
 #EXTVLCOPT:http-User-Agent=vavoo/2.6
 https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/vavoo/beinsports4kfeedkutu.m3u8
-#GİZLİ:-1 tvg-logo="https://resmim.net/cdn/2026/11/10/H33d28.png" group-title="⚽ SPOR VAVOO-BEİN", BEIN SPORTS 4K FEED(UYDU)
+#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/11/10/H33d28.png" group-title="⚽ SPOR VAVOO-BEİN", BEIN SPORTS 4K FEED(UYDU)
 #EXTVLCOPT:http-User-Agent=vavoo/2.6
 https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/vavoo/beinsports4kfeeduydu.m3u8
 
