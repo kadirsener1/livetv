@@ -1127,8 +1127,6 @@ https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/vavoo/natge
 #GİZLİ:-1 group-title="🧭 BELGESEL KANALLARI", DİSCOVERY CHANNEL-V
 #EXTVLCOPT:http-User-Agent=vavoo/2.6
 https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/vavoo/discovery.m3u8
-#EXTINF:-1 tvg-logo="" group-title="🧭 BELGESEL KANALLARI", INVESTIGATION DISCOVERY
-http://65.108.239.207/discs/index
 #GİZLİ:-1 tvg-logo="" group-title="🧭 BELGESEL KANALLARI", INVESTIGATION DISCOVERY-V
 #EXTVLCOPT:http-User-Agent=vavoo/2.6
 https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/vavoo/id.m3u8
@@ -1172,6 +1170,7 @@ https://vavooproxy.dpdns.org/manifest.m3u8?url=https://vavoo.to/vavoo-iptv/play/
 #EXTINF:-1 group-title="🧭 BELGESEL KANALLARI", DİSCOVERY CHANNEL-V
 #EXTVLCOPT:http-User-Agent=vavoo/2.6
 https://vavooproxy.dpdns.org/manifest.m3u8?url=https://vavoo.to/vavoo-iptv/play/4017734592f45fd8456678
+
 #EXTINF:-1 tvg-logo="" group-title="🧭 BELGESEL KANALLARI", INVESTIGATION DISCOVERY
 http://65.108.239.207/discs/index
 #EXTINF:-1 tvg-logo="" group-title="🧭 BELGESEL KANALLARI", INVESTIGATION DISCOVERY-V
