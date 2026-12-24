@@ -990,8 +990,7 @@ https://603c568fccdf5.streamlock.net/live2/dhaweb2/playlist.m3u8
 https://live01.iha.tv/webabone/live/chunks.m3u8
 #EXTINF:-1 tvg-logo="https://vipotv.com/wp-content/uploads/2019/05/24tv.png" group-title="📰 HABER KANALLARI", İHA 2
 https://live01.iha.tv/webabone/live2/chunks.m3u8
-#EXTINF:-1 tvg-logo="https://vipotv.com/wp-content/uploads/2019/05/24tv.png" group-title="📰 HABER KANALLARI", BHA TV
-https://live.euromediacenter.com/bhatv/tracks-v1a1/mono.m3u8
+
 
 #EXTINF:-1 tvg-id="1" tvg-logo="https://feo.kablowebtv.com/resize/168A635D265A4328C2883FB4CD8FF/0/0/Vod/HLS/22c5fe05-d70b-4c68-98fb-03bae4870e81.png" group-title="🎬 SİNEMA KANALLARI", Sinema Tv
 http://65.108.239.207/sinema/index.m3u8
