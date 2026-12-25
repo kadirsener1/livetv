@@ -150,10 +150,11 @@ https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/atom/bein-s
 #EXTVLCOPT:http-referrer=https://mahsunsports34.xyz/
 https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/mahsun/BEIN%20SPORTS%20MAX%202-M.m3u8
 
-#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/12/20/HOFfmx.png" group-title="⚽ SPOR KANALLARI",S SPORT 1-Mİ
-#EXTVLCOPT:http-referrer=https://macizle1.com/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
-https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/maciz/S%20SPORT%201.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/12/20/HOFfmx.png" group-title="⚽ SPOR KANALLARI",S SPORT 1-V
+#EXTVLCOPT:http-User-Agent=vavoo/2.6
+https://vavooproxy.dpdns.org/manifest.m3u8?url=https://vavoo.to/vavoo-iptv/play/37183362955b988ce99242
 
 #EXTINF:-1 tvg-id="s-sport" tvg-logo="https://resmim.net/cdn/2026/12/20/HOFfmx.png" group-title="⚽ SPOR KANALLARI",S SPORT-A
 https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/atom/s-sport.m3u8
@@ -162,10 +163,17 @@ https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/atom/s-spor
 #EXTVLCOPT:http-referrer=https://mahsunsports34.xyz/
 https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/mahsun/S%20SPORT%201-M.m3u8
 
+#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/12/20/HOFfmx.png" group-title="⚽ SPOR KANALLARI",S SPORT 1-R
+https://one.st23.lol/hls/ss11/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/12/20/HOFfmx.png" group-title="⚽ SPOR KANALLARI",S SPORT 1-V
-#EXTVLCOPT:http-User-Agent=vavoo/2.6
-https://vavooproxy.dpdns.org/manifest.m3u8?url=https://vavoo.to/vavoo-iptv/play/37183362955b988ce99242
+#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/12/20/HOFfmx.png" group-title="⚽ SPOR KANALLARI",S SPORT 1-Mİ
+#EXTVLCOPT:http-referrer=https://macizle1.com/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/maciz/S%20SPORT%201.m3u8
+
+
+
+
 
 #EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/12/20/HOFfmx.png" group-title="⚽ SPOR KANALLARI",S SPORT 1-VY0
 #EXTVLCOPT:http-User-Agent=vavoo/2.6
@@ -203,10 +211,9 @@ https://vavooproxy.dpdns.org/manifest.m3u8?url=https://vavoo.to/vavoo-iptv/play/
 https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/maciz/S%20SPORT%20PLUS.m3u8
 
 
-#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/12/20/HOFX7G.png" group-title="⚽ SPOR KANALLARI",S SPORT 2-Mİ
-#EXTVLCOPT:http-referrer=https://macizle1.com/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
-https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/maciz/S%20SPORT%202.m3u8
+#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/12/20/HOFX7G.png" group-title="⚽ SPOR KANALLARI", S SPORT 2-V
+#EXTVLCOPT:http-User-Agent=vavoo/2.6
+https://vavooproxy.dpdns.org/manifest.m3u8?url=https://vavoo.to/vavoo-iptv/play/1234604880d226de6d47be
 
 #EXTINF:-1 tvg-id="s-sport-2" tvg-logo="https://resmim.net/cdn/2026/12/20/HOFX7G.png" group-title="⚽ SPOR KANALLARI",S SPORT 2-A
 https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/atom/s-sport-2.m3u8
@@ -215,10 +222,13 @@ https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/atom/s-spor
 #EXTVLCOPT:http-referrer=https://mahsunsports34.xyz/
 https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/mahsun/S%20SPORT%202-M.m3u8
 
+#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/12/20/HOFX7G.png" group-title="⚽ SPOR KANALLARI",S SPORT 2-Mİ
+#EXTVLCOPT:http-referrer=https://macizle1.com/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/maciz/S%20SPORT%202.m3u8
+#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/12/20/HOFX7G.png" group-title="⚽ SPOR KANALLARI", S SPORT 2-R
+https://one.st23.lol/hls/ss2/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/12/20/HOFX7G.png" group-title="⚽ SPOR KANALLARI", S SPORT 2-V
-#EXTVLCOPT:http-User-Agent=vavoo/2.6
-https://vavooproxy.dpdns.org/manifest.m3u8?url=https://vavoo.to/vavoo-iptv/play/1234604880d226de6d47be
 
 
 
@@ -881,7 +891,7 @@ https://dogus.daioncdn.net/ntv/ntv.m3u8?app=7c4bb802-0c41-409e-8cd2-799984995694
 #EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/12/23/HVhUM7.png" group-title="📰 HABER KANALLARI", CNN TÜRK
 http://85.117.61.84/cnnturk/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/12/23/HVhUM7.png" group-title="📰 HABER KANALLARI", CNN TÜRK-FBX
-https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/cnnturkhd.m3u8
+https://one.st23.lol/hls/cnn/index.m3u8
 #EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/12/23/HVhUM7.png" group-title="📰 HABER KANALLARI", CNN TÜRK-V
 #EXTVLCOPT:http-User-Agent=vavoo/2.6
 https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/vavoo/cnn.m3u8
@@ -909,8 +919,8 @@ https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/a
 #EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/12/23/HVhn5K.png" group-title="📰 HABER KANALLARI", AKİT TV-V
 #EXTVLCOPT:http-User-Agent=vavoo/2.6
 https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/vavoo/akit.m3u8
-#EXTINF:-1 tvg-logo="https://vipotv.com/wp-content/uploads/2019/05/24tv.png" group-title="📰 HABER KANALLARI", SÖZCÜ TV
-https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/szchd.m3u8
+#EXTINF:-1 tvg-logo="https://vipotv.com/wp-content/uploads/2019/05/24tv.png" group-title="📰 HABER KANALLARI", SÖZCÜ TV-R
+https://one.st23.lol/hls/sozcutv/index.m3u8
 #EXTINF:-1 tvg-logo="https://vipotv.com/wp-content/uploads/2019/05/24tv.png" group-title="📰 HABER KANALLARI", SÖZCÜ TV-V
 #EXTVLCOPT:http-User-Agent=vavoo/2.6
 https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/vavoo/szc.m3u8
