@@ -853,8 +853,8 @@ https://rmtftbjlne.turknet.ercdn.net/bpeytmnqyp/showtv/showtv_1080p.m3u8
 http://dygvideo.dygdigital.com/live/hls/startv4puhu?m3u8
 #EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/12/23/HVhrmI.png" group-title="🇹🇷 ULUSAL KANALLAR", Now Tv
 https://uycyyuuzyh.turknet.ercdn.net/nphindgytw/nowtv/nowtv_720p.m3u8
-#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/12/23/HVhrmI.png" group-title="🇹🇷 ULUSAL KANALLAR", Now Tv-FBX
-https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/nowhd.m3u8
+#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/12/23/HVhrmI.png" group-title="🇹🇷 ULUSAL KANALLAR", Now TV-RR
+https://one.st23.lol/hls/fox/index.m3u8
 #EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/12/23/HVhrmI.png" group-title="🇹🇷 ULUSAL KANALLAR", NOW FHD-V
 #EXTVLCOPT:http-User-Agent=vavoo/2.6
 https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/vavoo/now.m3u8
@@ -890,7 +890,7 @@ https://tv-trthaber.medya.trt.com.tr/master.m3u8
 https://dogus.daioncdn.net/ntv/ntv.m3u8?app=7c4bb802-0c41-409e-8cd2-799984995694
 #EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/12/23/HVhUM7.png" group-title="📰 HABER KANALLARI", CNN TÜRK
 http://85.117.61.84/cnnturk/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/12/23/HVhUM7.png" group-title="📰 HABER KANALLARI", CNN TÜRK-FBX
+#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/12/23/HVhUM7.png" group-title="📰 HABER KANALLARI", CNN TÜRK-R
 https://one.st23.lol/hls/cnn/index.m3u8
 #EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/12/23/HVhUM7.png" group-title="📰 HABER KANALLARI", CNN TÜRK-V
 #EXTVLCOPT:http-User-Agent=vavoo/2.6
