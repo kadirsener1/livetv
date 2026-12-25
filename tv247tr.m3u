@@ -1247,7 +1247,7 @@ http://65.108.239.207:80/cartoonnetwork/index.m3u8
 #EXTINF:-1 tvg-id="127" tvg-logo="https://resmim.net/cdn/2026/12/23/HVu9YZ.png" group-title="😊 ÇOCUK KANALLARI", Disney Junior
 https://saran-live.ercdn.net/disneyjunior/index.m3u8
 
-#EXTINF:-1 tvg-id="minikago" tvg-logo="https://img.dsmartgo.com.tr/content/I/WS/13404/Thumbnail.png" tvg-name="Minika Go" group-title="😊 ÇOCUK KANALLARI", Çocuk Smart
+#EXTINF:-1 tvg-id="minikago" tvg-logo="https://resmim.net/cdn/2026/12/24/H6rZrK.png" tvg-name="Minika Go" group-title="😊 ÇOCUK KANALLARI", Çocuk Smart
 #EXTVLCOPT:http-User-Agent=vavoo/2.6
 https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/vavoo/smartcocuk.m3u8
 
@@ -1265,7 +1265,7 @@ https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/vavoo/davin
 
 #EXTINF:-1 tvg-id="126" tvg-logo="https://resmim.net/cdn/2026/12/23/HVunWb.png" group-title="😊 ÇOCUK KANALLARI", Baby Tv
 https://saran-live.ercdn.net/babytv/index.m3u8
-#EXTINF:-1 tvg-id="126" tvg-logo="https://feo.kablowebtv.com/resize/168A635D265A4328C2883FB4CD8FF/0/0/Vod/HLS/2442b7b7-04da-41c1-a7ca-03466853040e.png" group-title="😊 ÇOCUK KANALLARI", Spacetoon
+#EXTINF:-1 tvg-id="126" tvg-logo="https://resmim.net/cdn/2026/12/24/H6o2so.png" group-title="😊 ÇOCUK KANALLARI", Spacetoon
 https://live-tr-next.spacetoongo.com/ST_TR_NEXT/hls/h7qefeiwfbjn1.m3u8
 #EXTINF:-1 tvg-id="137" tvg-logo="https://resmim.net/cdn/2026/12/24/H6op8G.png" group-title="😊 ÇOCUK KANALLARI", TRT Eba TV
 https://tv-e-okul01.medya.trt.com.tr/master.m3u8
