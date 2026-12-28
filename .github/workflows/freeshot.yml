@@ -4,24 +4,25 @@ on:
   workflow_dispatch:
     inputs:
       country:
-        description: 'Ülke slug (örn: turkey, usa) veya "all"'
+        description: 'Ülke slug veya "all"'
         required: false
         default: 'all'
         type: string
   schedule:
     - cron: '0 */6 * * *'
 
+permissions:
+  contents: write          # ← git push için ŞART
+
 jobs:
   run:
     runs-on: ubuntu-latest
-    timeout-minutes: 90
+    timeout-minutes: 60
 
     steps:
-      - name: Checkout
-        uses: actions/checkout@v4
+      - uses: actions/checkout@v4
 
-      - name: Setup Python
-        uses: actions/setup-python@v5
+      - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
 
@@ -33,8 +34,21 @@ jobs:
           PYTHONUNBUFFERED: '1'
         run: python freeshot.py "${{ github.event.inputs.country || 'all' }}"
 
-      - name: Upload playlist
-        uses: actions/upload-artifact@v4
+      - name: Check playlist
+        run: |
+          ls -la playlist.m3u || echo "playlist.m3u YOK!"
+          echo "---"
+          head -20 playlist.m3u || true
+
+      - name: Commit and push
+        run: |
+          git config user.email "action@github.com"
+          git config user.name "GitHub Action"
+          git add playlist.m3u
+          git diff --staged --quiet || git commit -m "Update playlist $(date -u +'%Y-%m-%d %H:%M UTC')"
+          git push
+
+      - uses: actions/upload-artifact@v4
         if: always()
         with:
           name: playlist
