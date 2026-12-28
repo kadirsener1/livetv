@@ -2672,7 +2672,7 @@ http://37.247.98.8/stream/34/
 #EXTINF:1 group-title="📻 RADYO KANALLARI", X Radio
 https://stream.xradio.com.tr:8770/stream
 
-#EXTINF:-1 tvg-name="Bein Sports 1 TR" tvg-logo="https://tflix-document-channels.cloudvix001.workers.dev/logos/bein-sports-1-4k.png" group-title="Spor-BS",Bein Sports 1 TR1
+#EXTINF:-1 tvg-name="Bein Sports 1 TR" tvg-logo="https://tflix-document-channels.cloudvix001.workers.dev/logos/bein-sports-1-4k.png" group-title="Spor-BS",Bein Sports 1 TR
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:network-caching=5000
 #EXTVLCOPT:live-caching=5000
@@ -2682,8 +2682,7 @@ https://elif.eromaxe.com/rumsog/media/bcc0f75fb43f7c1f0b85ff381943f7e44be4ebcea9
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:network-caching=5000
 #EXTVLCOPT:live-caching=5000
-https://pdg854df9gddsfg59xfcg5695df9g85s9fdgsd9f5g95d5fhg9.pokemon596.store/rumsog/mjhourmkls/9a8e5de4b5035fa6a573579e2030aa5341405fb791213844274603eee81a5f0b/1798465137/bein2tr.m3u8
-
+https://elif.eromaxe.com/rumsog/media/38dfe44eb1268196d53256b4070aec3dd6a6aaa7477de8584125f72605ab9eb8/1798466170/aHR0cHM6Ly9uZXdyZS5tYXJndXRtLnN1L2JlaW4ydHIvdHJhY2tzLXYxYTEvbW9uby5tM3U4
 #EXTINF:-1 tvg-name="Bein Sports 3 TR" tvg-logo="https://tflix-document-channels.cloudvix001.workers.dev/logos/bein-sports-3-4k.png" group-title="Spor-BS",Bein Sports 3 TR
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:network-caching=5000
