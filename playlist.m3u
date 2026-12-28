@@ -1,3 +1,40 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="Kanal_1" group-title="Yayinlar", Yayin 1
-http://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/WpBuu_HnAqEOpABS656qUg2F5zEUmwhHA2Zt5mmkaLHdEYYaK01gz43xgZ4BJ9NPhd45VAb30fLXydBDURJsDy0JRCu0_oSZhRvKEeiY5WPh3KMtv4orhbxC7EsJYI823VpC3RIQLh4mpKAb10Of6YGR5l6bfqbPKU-weG29tRfCspRp8p3P08xeteCim4i7zGy4f3pcNXlp3b6LqIICF4N3c4FzIYLRsgcHwdxSlgHaMQG1RQKtd3KLAeT-n0URwgtxB00VVGGDRLTr5KXMqTzmHi0cGNJodoMjhD_GMwI36aFLLkwnpGhhJb8H2g_8/hls/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.hizliresim.com/8xzjgqv.jpg" group-title="Freeshot-Panel", Tivibu SPOR 3 Turkey
+#EXTVLCOPT:http-referrer=https://wideiptv.top/
+https://cdn.hdm1.net/TivibuSPOR3/index.m3u8?token=VGl2aWJ1U1BPUjN8bm9fY2hlY2tfaXB8MTc5ODQ2MTQ4NQ==.198a54efa6504498d7bdbbf50a2ae970149226ae717b019cd8bb3b4059662c97
+#EXTINF:-1 tvg-logo="https://i.hizliresim.com/8xzjgqv.jpg" group-title="Freeshot-Panel", sports tv Turkey
+#EXTVLCOPT:http-referrer=https://wideiptv.top/
+https://cdn.hdm1.net/SportsTV/index.m3u8?token=U3BvcnRzVFZ8bm9fY2hlY2tfaXB8MTc5ODQ2MTQ4NQ==.955608fc59470a45f779b799ffca8c4d4a6de6577f13a4dafb90b4173bec245f
+#EXTINF:-1 tvg-logo="https://i.hizliresim.com/8xzjgqv.jpg" group-title="Freeshot-Panel", EUROSPORT 1 Turkey
+#EXTVLCOPT:http-referrer=https://wideiptv.top/
+https://cdn.hdm1.net/Euro1TR/index.m3u8?token=RXVybzFUUnxub19jaGVja19pcHwxNzk4NDYxNDg1.7124c1a0b47f3846252453e4df460aa0d0180489ad388d15ecab6bea1fefa7a0
+#EXTINF:-1 tvg-logo="https://i.hizliresim.com/8xzjgqv.jpg" group-title="Freeshot-Panel", A Spor
+#EXTVLCOPT:http-referrer=https://wideiptv.top/
+https://cdn.hdm1.net/ASPORTR/index.m3u8?token=QVNQT1JUUnxub19jaGVja19pcHwxNzk4NDYxNDg1.c9e72dcb768a948dd51c7a3d07647215430692d683eea3e58831244fee59a089
+#EXTINF:-1 tvg-logo="https://i.hizliresim.com/8xzjgqv.jpg" group-title="Freeshot-Panel", Tivibu SPOR 2 Turkey
+#EXTVLCOPT:http-referrer=https://wideiptv.top/
+https://cdn.hdm1.net/TivibuSPOR2/index.m3u8?token=VGl2aWJ1U1BPUjJ8bm9fY2hlY2tfaXB8MTc5ODQ2MTQ4NQ==.bc1243bc00d3ff0cd507e3ffb4c205966d1589fe8f3da6aa2ce00c88dd080fa6
+#EXTINF:-1 tvg-logo="https://i.hizliresim.com/8xzjgqv.jpg" group-title="Freeshot-Panel", EUROSPORT 2 Turkey
+#EXTVLCOPT:http-referrer=https://wideiptv.top/
+https://cdn.hdm1.net/Euro2TR/index.m3u8?token=RXVybzJUUnxub19jaGVja19pcHwxNzk4NDYxNDg1.8d5fcac8c4fe83e6103a4937a6a612363c2abaf6510b25a2df47995af3bbb51f
+#EXTINF:-1 tvg-logo="https://i.hizliresim.com/8xzjgqv.jpg" group-title="Freeshot-Panel", TRT Spor Yıldız Turk...
+#EXTVLCOPT:http-referrer=https://wideiptv.top/
+https://cdn.hdm1.net/TRTSPORY/index.m3u8?token=VFJUU1BPUll8bm9fY2hlY2tfaXB8MTc5ODQ2MTQ4Ng==.fe6a117233dad11e4c162b3ba225d87434aba32a59b5d451fc664265ca0c59a8
+#EXTINF:-1 tvg-logo="https://i.hizliresim.com/8xzjgqv.jpg" group-title="Freeshot-Panel", beIN SPORTS 1 Turkey
+#EXTVLCOPT:http-referrer=https://wideiptv.top/
+https://cdn.hdm1.net/beINSPORTS1TR/index.m3u8?token=YmVJTlNQT1JUUzFUUnxub19jaGVja19pcHwxNzk4NDYxNDg2.fa609a1be449ad1e3da15394d6748eed782cf5c4a4e9fa80b02e101fc72392e6
+#EXTINF:-1 tvg-logo="https://i.hizliresim.com/8xzjgqv.jpg" group-title="Freeshot-Panel", Tivibu SPOR Turkey
+#EXTVLCOPT:http-referrer=https://wideiptv.top/
+https://cdn.hdm1.net/TivibuSPOR/index.m3u8?token=VGl2aWJ1U1BPUnxub19jaGVja19pcHwxNzk4NDYxNDg2.4b03c91eaa86ad58a02f623d6e6c86874c4f420f91f116667eeed1fae63c748b
+#EXTINF:-1 tvg-logo="https://i.hizliresim.com/8xzjgqv.jpg" group-title="Freeshot-Panel", beIN SPORTS 3 Turkey
+#EXTVLCOPT:http-referrer=https://wideiptv.top/
+https://cdn.hdm1.net/beINSPORTS3TR/index.m3u8?token=YmVJTlNQT1JUUzNUUnxub19jaGVja19pcHwxNzk4NDYxNDg2.6648229e9c117b0bd766f8d38c96eb948f530b3895bc5f2f8f013f593ba2a684
+#EXTINF:-1 tvg-logo="https://i.hizliresim.com/8xzjgqv.jpg" group-title="Freeshot-Panel", beIN SPORTS 4 Turkey
+#EXTVLCOPT:http-referrer=https://wideiptv.top/
+https://cdn.hdm1.net/BEINSPORT4TR/index.m3u8?token=QkVJTlNQT1JUNFRSfG5vX2NoZWNrX2lwfDE3OTg0NjE0ODY=.61d7875437b6729120eedd63c8f281bf48d5982590467640583dab5b0f842cd6
+#EXTINF:-1 tvg-logo="https://i.hizliresim.com/8xzjgqv.jpg" group-title="Freeshot-Panel", beIN SPORTS 5 Turkey
+#EXTVLCOPT:http-referrer=https://wideiptv.top/
+https://cdn.hdm1.net/beINSPORTS5TR/index.m3u8?token=YmVJTlNQT1JUUzVUUnxub19jaGVja19pcHwxNzk4NDYxNDg2.a643c569a7b20988830f422ec1fcf8f36f9c45f062300b8bdf7b5a84fc914175
+#EXTINF:-1 tvg-logo="https://i.hizliresim.com/8xzjgqv.jpg" group-title="Freeshot-Panel", beIN SPORTS 2 Turkey
+#EXTVLCOPT:http-referrer=https://wideiptv.top/
+https://cdn.hdm1.net/beINSPORTS2TR/index.m3u8?token=YmVJTlNQT1JUUzJUUnxub19jaGVja19pcHwxNzk4NDYxNDg2.5943cc1ab3b0aab5e9a1456aab797f42b2d5eb0ab789ca4f66921fe5637270bd
