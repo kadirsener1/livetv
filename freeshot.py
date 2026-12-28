@@ -1,6 +1,7 @@
 import re
 import sys
 import time
+from concurrent.futures import ThreadPoolExecutor, as_completed
 
 import requests
 from bs4 import BeautifulSoup
@@ -13,6 +14,14 @@ REFERER = "https://wideiptv.top/"
 LOGO = "https://i.hizliresim.com/8xzjgqv.jpg"
 GROUP = "Freeshot-Panel"
 OUT_FILE = "playlist.m3u"
+
+# ── HIZ AYARLARI ─────────────────────────────────────────────
+WORKERS = 16          # paralel kanal resolve sayısı
+PAGE_WORKERS = 6      # paralel sayfa çekme
+SLEEP = 0.05          # istekler arası bekleme (0.3 → 0.05)
+TIMEOUT = 20          # 30 → 20 sn
+RETRIES = 2           # hata olursa kaç kez tekrar dene
+# ─────────────────────────────────────────────────────────────
 
 COUNTRIES = {
     "Turkiye": "turkey", "USA": "usa", "United Kingdom": "united-kingdom",
@@ -37,6 +46,9 @@ FALLBACKS = [
 ]
 
 sess = requests.Session()
+# connection pool'u büyüt → paralel isteklerde tıkanma olmasın
+sess.mount("https://", requests.adapters.HTTPAdapter(pool_connections=64, pool_maxsize=64))
+sess.mount("http://", requests.adapters.HTTPAdapter(pool_connections=64, pool_maxsize=64))
 
 
 def get(url, ref=None):
@@ -47,7 +59,15 @@ def get(url, ref=None):
     }
     if ref:
         h["Referer"] = ref
-    return sess.get(url, headers=h, timeout=30).text
+    last = None
+    for _ in range(RETRIES):
+        try:
+            r = sess.get(url, headers=h, timeout=TIMEOUT)
+            return r.text
+        except Exception as e:
+            last = e
+            time.sleep(0.2)
+    raise last
 
 
 def proxied(u):
@@ -67,17 +87,36 @@ def parse_channels(html):
     return out
 
 
+def _fetch_page(slug, page):
+    try:
+        return parse_channels(get(f"{BASE}/live-tv/{slug}?page={page}", BASE))
+    except Exception as e:
+        print(f"[{slug}] sayfa {page} hata: {e}", file=sys.stderr)
+        return []
+
+
 def list_channels(slug):
+    """Sayfaları paralel çek, ilk boş sayfada dur."""
     res = []
-    for page in range(1, 11):
-        try:
-            chunk = parse_channels(get(f"{BASE}/live-tv/{slug}?page={page}", BASE))
-        except Exception as e:
-            print(f"sayfa {page} hata: {e}", file=sys.stderr)
-            continue
-        if not chunk:
-            break
-        res.extend(chunk)
+    page = 1
+    with ThreadPoolExecutor(max_workers=PAGE_WORKERS) as ex:
+        while page <= 10:
+            batch = list(range(page, min(page + PAGE_WORKERS, 11)))
+            futures = {ex.submit(_fetch_page, slug, p): p for p in batch}
+            results = {}
+            for fut in as_completed(futures):
+                results[futures[fut]] = fut.result()
+            # sıralı birleştir
+            stop = False
+            for p in batch:
+                chunk = results.get(p, [])
+                if not chunk:
+                    stop = True
+                    break
+                res.extend(chunk)
+            if stop:
+                break
+            page += PAGE_WORKERS
     return res
 
 
@@ -138,23 +177,39 @@ def choose():
         print("Geçersiz seçim")
 
 
+def _resolve_one(ch):
+    try:
+        link = resolve(ch["url"])
+    except Exception as e:
+        return ch["name"], None, str(e)
+    return ch["name"], link, None
+
+
 def main():
+    t0 = time.time()
     items = []
+
     for slug in choose():
+        t_slug = time.time()
         channels = list_channels(slug)
-        print(f"\n{slug}: {len(channels)} kanal")
-        for ch in channels:
-            try:
-                link = resolve(ch["url"])
-            except Exception as e:
-                link = None
-                print(f"hata {ch['name']}: {e}")
-            print(("OK  " if link else "YOK ") + ch["name"])
-            if link:
-                items.append((ch["name"], link))
-            time.sleep(0.3)
+        print(f"\n{slug}: {len(channels)} kanal  ({time.time()-t_slug:.1f}s)")
+
+        # Kanal resolve'larını PARALEL yap
+        with ThreadPoolExecutor(max_workers=WORKERS) as ex:
+            futures = {ex.submit(_resolve_one, ch): ch for ch in channels}
+            for fut in as_completed(futures):
+                name, link, err = fut.result()
+                if err:
+                    print(f"hata {name}: {err}")
+                print(("OK  " if link else "YOK ") + name)
+                if link:
+                    items.append((name, link))
+
+        # istekler arası ufak bekleme (sunucuyu boğmamak için)
+        time.sleep(SLEEP)
+
     save(items)
-    print(f"\n{len(items)} kanal -> {OUT_FILE}")
+    print(f"\n{len(items)} kanal -> {OUT_FILE}  |  toplam {time.time()-t0:.1f}s")
 
 
 if __name__ == "__main__":
