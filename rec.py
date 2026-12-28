@@ -3,6 +3,7 @@ import hmac
 import json
 import os
 import re
+import sys
 import time
 from typing import Any
 from urllib.parse import urlparse
@@ -29,7 +30,7 @@ CFG = {
     "f5": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
     "max_pages": 15,
     "group_title": "DeaTHLesS",
-    "output_filename": "DeaTHLesSTv.m3u",
+    "output_filename": "rec.m3u",   # <-- güncellendi
 }
 
 BEIN_SLOTS: list[tuple[str, list[str]]] = [
@@ -44,6 +45,9 @@ BEIN_SLOTS: list[tuple[str, list[str]]] = [
 
 
 def get_output_path() -> str:
+    # CI / Linux ortamında doğrudan çalışma dizinine yaz
+    if os.environ.get("CI") == "true":
+        return os.path.abspath(CFG["output_filename"])
     android_storage = "/storage/emulated/0"
     if os.path.isdir(android_storage) and os.access(android_storage, os.W_OK):
         test_path = os.path.join(android_storage, CFG["output_filename"])
@@ -271,6 +275,10 @@ def save_m3u(output_path: str) -> tuple[str, int]:
 
 
 if __name__ == "__main__":
-    out_file = get_output_path()
-    used_base, total_exported = save_m3u(out_file)
-    print(f"Aktif base: {used_base} | Eklenen yayın: {total_exported} | Dosya: {out_file}")
+    try:
+        out_file = get_output_path()
+        used_base, total_exported = save_m3u(out_file)
+        print(f"Aktif base: {used_base} | Eklenen yayın: {total_exported} | Dosya: {out_file}")
+    except Exception as e:
+        print(f"HATA: {e}", file=sys.stderr)
+        sys.exit(1)
