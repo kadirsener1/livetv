@@ -1,7 +1,6 @@
-name: Freeshot Playlist Generator
+name: Run freeshot.py
 
 on:
-  # Manuel tetikleme (ülke seçerek)
   workflow_dispatch:
     inputs:
       country:
@@ -9,72 +8,35 @@ on:
         required: false
         default: 'all'
         type: string
-  # Her 6 saatte bir otomatik çalıştırma
   schedule:
     - cron: '0 */6 * * *'
-  # freeshot.py değişince otomatik çalıştırma
-  push:
-    branches: [ main, master ]
-    paths:
-      - 'freeshot.py'
-      - '.github/workflows/playlist.yml'
 
 jobs:
-  build-playlist:
+  run:
     runs-on: ubuntu-latest
     timeout-minutes: 90
 
     steps:
-      - name: Checkout repository
+      - name: Checkout
         uses: actions/checkout@v4
 
-      - name: Set up Python
+      - name: Setup Python
         uses: actions/setup-python@v5
         with:
           python-version: '3.11'
-          cache: 'pip'
 
-      - name: Install dependencies
-        run: |
-          python -m pip install --upgrade pip
-          pip install requests beautifulsoup4
+      - name: Install deps
+        run: pip install requests beautifulsoup4
 
       - name: Run freeshot.py
         env:
           PYTHONUNBUFFERED: '1'
-        run: |
-          if [ -n "${{ github.event.inputs.country }}" ]; then
-            python freeshot.py "${{ github.event.inputs.country }}"
-          else
-            python freeshot.py all
-          fi
+        run: python freeshot.py "${{ github.event.inputs.country || 'all' }}"
 
-      - name: Upload playlist as artifact
+      - name: Upload playlist
         uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: playlist-${{ github.run_number }}
+          name: playlist
           path: playlist.m3u
           retention-days: 30
-
-      - name: Commit and push playlist
-        if: success()
-        run: |
-          git config --local user.email "action@github.com"
-          git config --local user.name "GitHub Action"
-          git add playlist.m3u
-          git diff --staged --quiet || git commit -m "Update playlist $(date -u +'%Y-%m-%d %H:%M UTC')"
-          git push
-
-      - name: Show playlist summary
-        if: success()
-        run: |
-          echo "## 📺 Playlist Özeti" >> $GITHUB_STEP_SUMMARY
-          echo "" >> $GITHUB_STEP_SUMMARY
-          echo "**Kanal sayısı:** $(grep -c '^#EXTINF' playlist.m3u || echo 0)" >> $GITHUB_STEP_SUMMARY
-          echo "**Dosya boyutu:** $(du -h playlist.m3u | cut -f1)" >> $GITHUB_STEP_SUMMARY
-          echo "" >> $GITHUB_STEP_SUMMARY
-          echo "### İlk 20 Kanal" >> $GITHUB_STEP_SUMMARY
-          echo '```' >> $GITHUB_STEP_SUMMARY
-          grep '^#EXTINF' playlist.m3u | head -20 >> $GITHUB_STEP_SUMMARY
-          echo '```' >> $GITHUB_STEP_SUMMARY
