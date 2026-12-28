@@ -2671,3 +2671,147 @@ https://moondigitaledge.radyotvonline.net/radyolanddoksanlar/playlist.m3u8
 http://37.247.98.8/stream/34/
 #EXTINF:1 group-title="📻 RADYO KANALLARI", X Radio
 https://stream.xradio.com.tr:8770/stream
+
+#EXTINF:-1 tvg-name="Bein Sports 1 TR" tvg-logo="https://tflix-document-channels.cloudvix001.workers.dev/logos/bein-sports-1-4k.png" group-title="Spor-BS",Bein Sports 1 TR
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:network-caching=5000
+#EXTVLCOPT:live-caching=5000
+https://pdg854df9gddsfg59xfcg5695df9g85s9fdgsd9f5g95d5fhg9.pokemon596.store/rumsog/mjhourmkls/aad4e00c969b6dc3bf28ade366546f0bf5263faab2f520863d360ab9166d6f2b/1798465137/bein1tr.m3u8
+
+#EXTINF:-1 tvg-name="Bein Sports 2 TR" tvg-logo="https://tflix-document-channels.cloudvix001.workers.dev/logos/bein-sports-2-4k.png" group-title="Spor-BS",Bein Sports 2 TR
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:network-caching=5000
+#EXTVLCOPT:live-caching=5000
+https://pdg854df9gddsfg59xfcg5695df9g85s9fdgsd9f5g95d5fhg9.pokemon596.store/rumsog/mjhourmkls/9a8e5de4b5035fa6a573579e2030aa5341405fb791213844274603eee81a5f0b/1798465137/bein2tr.m3u8
+
+#EXTINF:-1 tvg-name="Bein Sports 3 TR" tvg-logo="https://tflix-document-channels.cloudvix001.workers.dev/logos/bein-sports-3-4k.png" group-title="Spor-BS",Bein Sports 3 TR
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:network-caching=5000
+#EXTVLCOPT:live-caching=5000
+https://pdg854df9gddsfg59xfcg5695df9g85s9fdgsd9f5g95d5fhg9.pokemon596.store/rumsog/mjhourmkls/4ec339c430aa5bb86123f86b87f18462e14aa705aa5e125f98d1a74e27fc85d3/1798465137/bein3tr.m3u8
+
+#EXTINF:-1 tvg-name="Bein Sports 4 TR" tvg-logo="https://tflix-document-channels.cloudvix001.workers.dev/logos/bein-sports-4-hd.png" group-title="Spor-BS",Bein Sports 4 TR
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:network-caching=5000
+#EXTVLCOPT:live-caching=5000
+https://pdg854df9gddsfg59xfcg5695df9g85s9fdgsd9f5g95d5fhg9.pokemon596.store/rumsog/mjhourmkls/0949a4e4319c3c833b201d4db8480386a510f66837ae92e57d66012b568cc934/1798465137/bein4tr.m3u8
+
+#EXTINF:-1 tvg-name="Bein Sports 5 TR" tvg-logo="https://tflix-document-channels.cloudvix001.workers.dev/logos/bein-sports-5-hd-7fd6f7a3dc.png" group-title="Spor-BS",Bein Sports 5 TR
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:network-caching=5000
+#EXTVLCOPT:live-caching=5000
+https://pdg854df9gddsfg59xfcg5695df9g85s9fdgsd9f5g95d5fhg9.pokemon596.store/rumsog/mjhourmkls/40f524a7b84053bdb4ded1fe6894ca50fd22179c59103d738234e315d564205a/1798465141/bein5tr.m3u8
+
+#EXTINF:-1 tvg-name="Bein Sports Max 1 TR" tvg-logo="https://tflix-document-channels.cloudvix001.workers.dev/logos/bein-sports-max-1-hd-fd63b361ac.png" group-title="Spor-BS",Bein Sports Max 1 TR
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:network-caching=5000
+#EXTVLCOPT:live-caching=5000
+https://pdg854df9gddsfg59xfcg5695df9g85s9fdgsd9f5g95d5fhg9.pokemon596.store/rumsog/mjhourmkls/9d4ef75ad5ce81bae21635791774a1c1feb390b63f6de92bf9508822275058b5/1798465141/beinmax1tr.m3u8
+
+#EXTINF:-1 tvg-name="Bein Sports Max 2 TR" tvg-logo="https://tflix-document-channels.cloudvix001.workers.dev/logos/bein-sports-max-2-hd-e436a0ab22.png" group-title="Spor-BS",Bein Sports Max 2 TR
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:network-caching=5000
+#EXTVLCOPT:live-caching=5000
+https://pdg854df9gddsfg59xfcg5695df9g85s9fdgsd9f5g95d5fhg9.pokemon596.store/rumsog/mjhourmkls/6e5515b793aec7916031b865b73d904c4f22834421b09ae6d111c0a8b593d7fb/1798465141/beinmax2tr.m3u8
+
+#EXTINF:-1 tvg-name="Bein Sports Haber TR" tvg-logo="https://tflix-document-channels.cloudvix001.workers.dev/logos/097de801326b8f8b.jpg" group-title="Spor-BS",Bein Sports Haber TR
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:network-caching=5000
+#EXTVLCOPT:live-caching=5000
+https://pdg854df9gddsfg59xfcg5695df9g85s9fdgsd9f5g95d5fhg9.pokemon596.store/rumsog/mjhourmkls/065442bbd67f110b60277c2a063864d12b18fb7bcbda1e5419cd3f01b9ab14fa/1798465141/beinhabertr.m3u8
+
+#EXTINF:-1 tvg-name="S Sport 1 TR" tvg-logo="https://tflix-document-channels.cloudvix001.workers.dev/logos/s-sport-1-hd.png" group-title="Spor-BS",S Sport 1 TR
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:network-caching=5000
+#EXTVLCOPT:live-caching=5000
+https://pdg854df9gddsfg59xfcg5695df9g85s9fdgsd9f5g95d5fhg9.pokemon596.store/rumsog/mjhourmkls/e80dde0fb0db1faa0f0fed92d0bc904d5da33e3db6ce43131ba74ccbeebd0227/1798465145/ssport1tr.m3u8
+
+#EXTINF:-1 tvg-name="S Sport 2 TR" tvg-logo="https://tflix-document-channels.cloudvix001.workers.dev/logos/s-sport-2-hd.png" group-title="Spor-BS",S Sport 2 TR
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:network-caching=5000
+#EXTVLCOPT:live-caching=5000
+https://pdg854df9gddsfg59xfcg5695df9g85s9fdgsd9f5g95d5fhg9.pokemon596.store/rumsog/mjhourmkls/6619938fe55f3a41e595f984cd030ca1a10fbe45d5fe1c1ef0f414f28a85dfed/1798465145/ssport2tr.m3u8
+
+#EXTINF:-1 tvg-name="A Spor TR" tvg-logo="https://tflix-document-channels.cloudvix001.workers.dev/logos/a-spor-hd.png" group-title="Spor-BS",A Spor TR
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:network-caching=5000
+#EXTVLCOPT:live-caching=5000
+https://pdg854df9gddsfg59xfcg5695df9g85s9fdgsd9f5g95d5fhg9.pokemon596.store/rumsog/mjhourmkls/66d1dfde58bf1d636bae3b4615afa8ae3dae478c31fec76cec320b905a928fea/1798465145/asport.m3u8
+
+#EXTINF:-1 tvg-name="TRT Sport TR" tvg-logo="https://tflix-document-channels.cloudvix001.workers.dev/logos/trt-spor-hd.png" group-title="Spor-BS",TRT Sport TR
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:network-caching=5000
+#EXTVLCOPT:live-caching=5000
+https://pdg854df9gddsfg59xfcg5695df9g85s9fdgsd9f5g95d5fhg9.pokemon596.store/rumsog/mjhourmkls/11981c9e6db88af3720175849e45daa2f0e430c7cba90dd83e30472f93b84926/1798465145/trtsport.m3u8
+
+#EXTINF:-1 tvg-name="EUROSPORT 1 TR" tvg-logo="https://tflix-document-channels.cloudvix001.workers.dev/logos/f792ac3139ea9b41.png" group-title="Spor-BS",EUROSPORT 1 TR
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:network-caching=5000
+#EXTVLCOPT:live-caching=5000
+https://pdg854df9gddsfg59xfcg5695df9g85s9fdgsd9f5g95d5fhg9.pokemon596.store/rumsog/mjhourmkls/c88a97621b348f1740f516a605aa142dd9a4adc40c293b5a4dce2bc5d2fff148/1798465149/eruosport1.m3u8
+
+#EXTINF:-1 tvg-name="EUROSPORT 2 TR" tvg-logo="https://tflix-document-channels.cloudvix001.workers.dev/logos/d27d6f7732bb5775.png" group-title="Spor-BS",EUROSPORT 2 TR
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:network-caching=5000
+#EXTVLCOPT:live-caching=5000
+https://pdg854df9gddsfg59xfcg5695df9g85s9fdgsd9f5g95d5fhg9.pokemon596.store/rumsog/mjhourmkls/f22c0d151442d09a7ac1a60da27c120448c33a4e3be251dc52b1ab1dfdb4955c/1798465149/eruosport2.m3u8
+
+#EXTINF:-1 tvg-name="FENERBAHCE TV TR" tvg-logo="https://tflix-document-channels.cloudvix001.workers.dev/logos/271d8c726437a711.svg" group-title="Spor-BS",FENERBAHCE TV TR
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:network-caching=5000
+#EXTVLCOPT:live-caching=5000
+https://pdg854df9gddsfg59xfcg5695df9g85s9fdgsd9f5g95d5fhg9.pokemon596.store/rumsog/mjhourmkls/8ad0dd4c42157e91342bbd80c1600efdc30239d4e3ccd86483ec7840f22d6f32/1798465149/fenerbahcetv.m3u8
+
+#EXTINF:-1 tvg-name="Galatasaray TV TR" tvg-logo="https://tflix-document-channels.cloudvix001.workers.dev/logos/0b62c5d996fcae2b.png" group-title="Spor-BS",Galatasaray TV TR
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:network-caching=5000
+#EXTVLCOPT:live-caching=5000
+https://pdg854df9gddsfg59xfcg5695df9g85s9fdgsd9f5g95d5fhg9.pokemon596.store/rumsog/mjhourmkls/706e6924f3aca759a5f6f2fea86d2f5f1dd3b5310b5834d036fe022fabb4ac87/1798465149/galatasaraytv.m3u8
+
+#EXTINF:-1 tvg-name="SPOR SMART 1 TR" tvg-logo="https://tflix-document-channels.cloudvix001.workers.dev/logos/9b544c246acdbdc4.png" group-title="Spor-BS",SPOR SMART 1 TR
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:network-caching=5000
+#EXTVLCOPT:live-caching=5000
+https://pdg854df9gddsfg59xfcg5695df9g85s9fdgsd9f5g95d5fhg9.pokemon596.store/rumsog/mjhourmkls/85f222aac9d5ddc6c6afffb18e74e7f9ac6ae9f54189bde92f08a78b70cb029d/1798465153/sportsmart.m3u8
+
+#EXTINF:-1 tvg-name="SPOR SMART 2 TR" tvg-logo="https://tflix-document-channels.cloudvix001.workers.dev/logos/8b854ac4fc5a2f80.png" group-title="Spor-BS",SPOR SMART 2 TR
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:network-caching=5000
+#EXTVLCOPT:live-caching=5000
+https://pdg854df9gddsfg59xfcg5695df9g85s9fdgsd9f5g95d5fhg9.pokemon596.store/rumsog/mjhourmkls/560c3291e9431216f2de646e8fd2df3313da9c6789c9cccb8c5f4291ee108a9a/1798465153/sportsmart2.m3u8
+
+#EXTINF:-1 tvg-name="Tabii Spor TR" tvg-logo="https://tflix-document-channels.cloudvix001.workers.dev/logos/e1b3927c84ddca27.svg" group-title="Spor-BS",Tabii Spor TR
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:network-caching=5000
+#EXTVLCOPT:live-caching=5000
+https://pdg854df9gddsfg59xfcg5695df9g85s9fdgsd9f5g95d5fhg9.pokemon596.store/rumsog/mjhourmkls/084b8067cced48c7d100d6a4ddc5920d22c993025251a32910c98315148523a3/1798465153/tabiisport.m3u8
+
+#EXTINF:-1 tvg-name="Tabii Spor 1 TR" tvg-logo="https://tflix-document-channels.cloudvix001.workers.dev/logos/0b057dee3cd4caa4.svg" group-title="Spor-BS",Tabii Spor 1 TR
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:network-caching=5000
+#EXTVLCOPT:live-caching=5000
+https://pdg854df9gddsfg59xfcg5695df9g85s9fdgsd9f5g95d5fhg9.pokemon596.store/rumsog/mjhourmkls/fb94adc3e313b4ca0eb40905fe78a7596b9ef16fca24b68c53fe4bde81a89b3d/1798465153/tabiisport1.m3u8
+
+#EXTINF:-1 tvg-name="Tabii Spor 2 TR" tvg-logo="https://tflix-document-channels.cloudvix001.workers.dev/logos/a00123184ed3fe94.svg" group-title="Spor-BS",Tabii Spor 2 TR
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:network-caching=5000
+#EXTVLCOPT:live-caching=5000
+https://pdg854df9gddsfg59xfcg5695df9g85s9fdgsd9f5g95d5fhg9.pokemon596.store/rumsog/mjhourmkls/46c98e8a1a2922aaddbf990d840417f96c0138bae2411d107478e365f331972f/1798465157/tabiisport2.m3u8
+
+#EXTINF:-1 tvg-name="Tabii Spor 3 TR" tvg-logo="https://tflix-document-channels.cloudvix001.workers.dev/logos/b753d24ba14f7606.svg" group-title="Spor-BS",Tabii Spor 3 TR
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:network-caching=5000
+#EXTVLCOPT:live-caching=5000
+https://pdg854df9gddsfg59xfcg5695df9g85s9fdgsd9f5g95d5fhg9.pokemon596.store/rumsog/mjhourmkls/9dc823156008d80096b35eaae8d45290df7410165bf294683a82d68203e92f73/1798465157/tabiisport3.m3u8
+
+#EXTINF:-1 tvg-name="Tabii Spor 4 TR" tvg-logo="https://tflix-document-channels.cloudvix001.workers.dev/logos/e7f2d7e25eb6baf2.svg" group-title="Spor-BS",Tabii Spor 4 TR
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:network-caching=5000
+#EXTVLCOPT:live-caching=5000
+https://pdg854df9gddsfg59xfcg5695df9g85s9fdgsd9f5g95d5fhg9.pokemon596.store/rumsog/mjhourmkls/25e3cf54cc8d89b2bdb8d36193415e7f36332544c64b76d5054c818ca85eec25/1798465157/tabiisport4.m3u8
+
+#EXTINF:-1 tvg-name="ATV TR" tvg-logo="https://tflix-document-channels.cloudvix001.workers.dev/logos/atv-hd.png" group-title="Spor-BS",ATV TR
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:network-caching=5000
+#EXTVLCOPT:live-caching=5000
+https://pdg854df9gddsfg59xfcg5695df9g85s9fdgsd9f5g95d5fhg9.pokemon596.store/rumsog/mjhourmkls/53097e9f1788582cbe7254219e29f1bb9c3b67f9c8118a8c2779d7522f8827de/1798465157/atv.m3u8
