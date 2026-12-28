@@ -956,7 +956,7 @@ https://cdn-haber61tv.yayin.com.tr/haber61tv/smil:haber61tv.smil/index.m3u8
 #EXTINF:-1 tvg-logo="https://vipotv.com/wp-content/uploads/2019/05/24tv.png" group-title="📰 HABER KANALLARI", OLAY TÜRK
 https://live.artidijitalmedya.com/artidijital_olayturk/olayturk/playlist.m3u8
 #EXTINF:-1 group-title="📰 HABER KANALLARI", KOZA TV
-https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/kozatvhd.m3u8
+https://live.artidijitalmedya.com/artidijital_kozatv/kozatv/chunks.m3u8
 #EXTINF:-1 tvg-logo="https://www.haberrize.com.tr/uploads/logo-1732632177.png" group-title="📰 HABER KANALLARI", HABER RİZE TV
 https://cdn4.yayin.com.tr/haberrize/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-logo="https://meltemtv.com.tr/uploads/logo.png" group-title="📰 HABER KANALLARI", MELTEM TV
@@ -1308,16 +1308,17 @@ https://vavoorender-vuzs.onrender.com/manifest.m3u8?url=https://vavoo.to/vavoo-i
 #EXTINF:-1 tvg-id="minikago" tvg-logo="https://img.dsmartgo.com.tr/content/I/WS/13404/Thumbnail.png" tvg-name="Minika Go" group-title="😊 ÇOCUK KANALLARI", Anigo Zorex Tv
 #EXTVLCOPT:http-User-Agent=vavoo/2.6
 https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/vavoo/anigo.m3u8
-
+#EXTINF:-1 tvg-id="126" tvg-logo="https://resmim.net/cdn/2026/12/24/H6o2so.png" group-title="😊 ÇOCUK KANALLARI", Spacetoon
+https://live-tr-next.spacetoongo.com/ST_TR_NEXT/hls/h7qefeiwfbjn1.m3u8
 
 #EXTINF:-1 tvg-id="minikago" tvg-logo="https://resmim.net/cdn/2026/12/23/HVuhan.png" tvg-name="Minika Go" group-title="😊 ÇOCUK KANALLARI", Da Vinci Learning
 #EXTVLCOPT:http-User-Agent=vavoo/2.6
 https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/vavoo/davinci.m3u8
-
+#EXTINF:-1 tvg-id="126" tvg-logo="https://resmim.net/cdn/2026/12/23/HVunWb.png" group-title="😊 ÇOCUK KANALLARI", PATİ TV
+https://patitv.radyotelekomtv.com:3958/live/patitvlive.m3u8
 #EXTINF:-1 tvg-id="126" tvg-logo="https://resmim.net/cdn/2026/12/23/HVunWb.png" group-title="😊 ÇOCUK KANALLARI", Baby Tv
 https://saran-live.ercdn.net/babytv/index.m3u8
-#EXTINF:-1 tvg-id="126" tvg-logo="https://resmim.net/cdn/2026/12/24/H6o2so.png" group-title="😊 ÇOCUK KANALLARI", Spacetoon
-https://live-tr-next.spacetoongo.com/ST_TR_NEXT/hls/h7qefeiwfbjn1.m3u8
+
 #EXTINF:-1 tvg-id="137" tvg-logo="https://resmim.net/cdn/2026/12/24/H6op8G.png" group-title="😊 ÇOCUK KANALLARI", TRT Eba TV
 https://tv-e-okul01.medya.trt.com.tr/master.m3u8
 
@@ -1382,6 +1383,8 @@ http://livetv.powerapp.com.tr/dance/dance.smil/playlist.m3u8
 https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/u_stream_5c9e2aa8acf44_1/playlist.m3u8
 #EXTINF:-1 group-title="🎵 MÜZİK KANALLARI" tvg-logo="https://i.ibb.co/VLQ6cmV/plove.png" tvg-id="Dummy" , POWER LOVE
 http://livetv.powerapp.com.tr/plove/love.smil/playlist.m3u8
+#EXTINF:-1 group-title="🎵 MÜZİK KANALLARI" tvg-logo="https://i.ibb.co/VLQ6cmV/plove.png" tvg-id="Dummy" , FİNEST TV
+https://media.finest.tv/hls/live.m3u8
 #EXTINF:-1 group-title="🎵 MÜZİK KANALLARI" tvg-logo="https://i.ibb.co/VLQ6cmV/plove.png" tvg-id="Dummy" , CHİLL TV
 https://playlist.fasttvcdn.com/pl/rfrk9821hdy9dayo8wfyha/chill-tv/playlist.m3u8
 #EXTINF:-1 group-title="🎵 MÜZİK KANALLARI" tvg-logo="https://cdn-i.pr.trt.com.tr/trtportal/17936234.png" tvg-id="" , TMB TV
