@@ -1,6 +1,7 @@
 import re
 import sys
 import time
+import os
 from concurrent.futures import ThreadPoolExecutor, as_completed
 
 import requests
@@ -14,13 +15,14 @@ REFERER = "https://wideiptv.top/"
 LOGO = "https://i.hizliresim.com/8xzjgqv.jpg"
 GROUP = "Freeshot-Panel"
 OUT_FILE = "playlist.m3u"
+OUT_DIR = "freeshot"          # ← kanal başına m3u8 klasörü
 
 # ── HIZ AYARLARI ─────────────────────────────────────────────
-WORKERS = 16          # paralel kanal resolve sayısı
-PAGE_WORKERS = 6      # paralel sayfa çekme
-SLEEP = 0.05          # istekler arası bekleme (0.3 → 0.05)
-TIMEOUT = 20          # 30 → 20 sn
-RETRIES = 2           # hata olursa kaç kez tekrar dene
+WORKERS = 16
+PAGE_WORKERS = 6
+SLEEP = 0.05
+TIMEOUT = 20
+RETRIES = 2
 # ─────────────────────────────────────────────────────────────
 
 COUNTRIES = {
@@ -46,7 +48,6 @@ FALLBACKS = [
 ]
 
 sess = requests.Session()
-# connection pool'u büyüt → paralel isteklerde tıkanma olmasın
 sess.mount("https://", requests.adapters.HTTPAdapter(pool_connections=64, pool_maxsize=64))
 sess.mount("http://", requests.adapters.HTTPAdapter(pool_connections=64, pool_maxsize=64))
 
@@ -74,6 +75,15 @@ def proxied(u):
     return u if u.startswith(PROXY) else PROXY + u
 
 
+def safe_name(name):
+    """Dosya adı için güvenli hale getir."""
+    name = name.strip()
+    name = re.sub(r'[\\/:*?"<>|]+', '_', name)
+    name = re.sub(r'\s+', ' ', name)
+    name = name.strip('. ')
+    return name or "kanal"
+
+
 def parse_channels(html):
     out = []
     for a in BeautifulSoup(html, "html.parser").select("a.icon"):
@@ -96,7 +106,6 @@ def _fetch_page(slug, page):
 
 
 def list_channels(slug):
-    """Sayfaları paralel çek, ilk boş sayfada dur."""
     res = []
     page = 1
     with ThreadPoolExecutor(max_workers=PAGE_WORKERS) as ex:
@@ -106,7 +115,6 @@ def list_channels(slug):
             results = {}
             for fut in as_completed(futures):
                 results[futures[fut]] = fut.result()
-            # sıralı birleştir
             stop = False
             for p in batch:
                 chunk = results.get(p, [])
@@ -147,12 +155,37 @@ def resolve(url):
 
 
 def save(items):
+    """Birleşik playlist.m3u"""
     with open(OUT_FILE, "w", encoding="utf-8") as f:
         f.write("#EXTM3U\n")
         for name, link in items:
             f.write(f'#EXTINF:-1 tvg-logo="{LOGO}" group-title="{GROUP}", {name}\n')
             f.write(f"#EXTVLCOPT:http-referrer={REFERER}\n")
             f.write(link + "\n")
+
+
+def save_per_channel(items):
+    """Her kanal için freeshot/<kanal>.m3u8 dosyası yaz."""
+    os.makedirs(OUT_DIR, exist_ok=True)
+    used = {}   # aynı isim çakışmasını önle
+    written = 0
+    for name, link in items:
+        base = safe_name(name)
+        # çakışma varsa _2, _3 diye ekle
+        count = used.get(base.lower(), 0)
+        used[base.lower()] = count + 1
+        fname = f"{base}.m3u8" if count == 0 else f"{base}_{count+1}.m3u8"
+        path = os.path.join(OUT_DIR, fname)
+        try:
+            with open(path, "w", encoding="utf-8") as f:
+                f.write("#EXTM3U\n")
+                f.write(f'#EXTINF:-1 tvg-logo="{LOGO}" group-title="{GROUP}", {name}\n')
+                f.write(f"#EXTVLCOPT:http-referrer={REFERER}\n")
+                f.write(link + "\n")
+            written += 1
+        except Exception as e:
+            print(f"yazma hatası {fname}: {e}", file=sys.stderr)
+    return written
 
 
 def choose():
@@ -194,7 +227,6 @@ def main():
         channels = list_channels(slug)
         print(f"\n{slug}: {len(channels)} kanal  ({time.time()-t_slug:.1f}s)")
 
-        # Kanal resolve'larını PARALEL yap
         with ThreadPoolExecutor(max_workers=WORKERS) as ex:
             futures = {ex.submit(_resolve_one, ch): ch for ch in channels}
             for fut in as_completed(futures):
@@ -205,11 +237,16 @@ def main():
                 if link:
                     items.append((name, link))
 
-        # istekler arası ufak bekleme (sunucuyu boğmamak için)
         time.sleep(SLEEP)
 
+    # 1) birleşik playlist
     save(items)
-    print(f"\n{len(items)} kanal -> {OUT_FILE}  |  toplam {time.time()-t0:.1f}s")
+
+    # 2) kanal başına ayrı .m3u8
+    written = save_per_channel(items)
+
+    print(f"\n{len(items)} kanal -> {OUT_FILE}")
+    print(f"{written} dosya -> {OUT_DIR}/  |  toplam {time.time()-t0:.1f}s")
 
 
 if __name__ == "__main__":
