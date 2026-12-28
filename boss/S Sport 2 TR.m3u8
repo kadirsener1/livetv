@@ -1,0 +1,6 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="S Sport 2 TR" tvg-logo="https://tflix-document-channels.cloudvix001.workers.dev/logos/s-sport-2-hd.png" group-title="Spor-BS",S Sport 2 TR
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:network-caching=5000
+#EXTVLCOPT:live-caching=5000
+https://elif.eromaxe.com/rumsog/mjhourmkls/973565061470721596d6dfd8a1910340db4dece0cc2f492f3adbfc8cf5981fcf/1798466693/ssport2tr.m3u8

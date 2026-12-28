@@ -1,0 +1,6 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="Bein Sports 2 TR" tvg-logo="https://tflix-document-channels.cloudvix001.workers.dev/logos/bein-sports-2-4k.png" group-title="Spor-BS",Bein Sports 2 TR
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:network-caching=5000
+#EXTVLCOPT:live-caching=5000
+https://elif.eromaxe.com/rumsog/mjhourmkls/8cdf798d838cc6d23083e3a52d591edd3a4a3a932ac87512653bd4ec9799966d/1798466685/bein2tr.m3u8

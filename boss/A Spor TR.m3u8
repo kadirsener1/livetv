@@ -1,0 +1,6 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="A Spor TR" tvg-logo="https://tflix-document-channels.cloudvix001.workers.dev/logos/a-spor-hd.png" group-title="Spor-BS",A Spor TR
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:network-caching=5000
+#EXTVLCOPT:live-caching=5000
+https://elif.eromaxe.com/rumsog/mjhourmkls/f1e6479f0b3298a9d9a76a8899ef55bd1d6fe236de2315273f966acb8659291a/1798466693/asport.m3u8

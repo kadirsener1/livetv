@@ -1,0 +1,6 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="FENERBAHCE TV TR" tvg-logo="https://tflix-document-channels.cloudvix001.workers.dev/logos/271d8c726437a711.svg" group-title="Spor-BS",FENERBAHCE TV TR
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:network-caching=5000
+#EXTVLCOPT:live-caching=5000
+https://elif.eromaxe.com/rumsog/mjhourmkls/2b05dff7cc74e8adffd1e4e1ce87495f1c4567c6e4fa76428b4216ffaf761113/1798466697/fenerbahcetv.m3u8
