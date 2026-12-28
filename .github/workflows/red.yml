@@ -1,0 +1,64 @@
+name: RecTV M3U Güncelle
+
+on:
+  schedule:
+    # Her 6 saatte bir çalışır (UTC)
+    - cron: "0 */6 * * *"
+  workflow_dispatch:   # Elle tetikleme
+  push:
+    branches:
+      - main
+    paths:
+      - "rec.py"
+      - ".github/workflows/rec.yml"
+
+permissions:
+  contents: write
+
+jobs:
+  build-m3u:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+
+    steps:
+      - name: Depoyu çek
+        uses: actions/checkout@v4
+
+      - name: Python 3.11 kur
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Bağımlılıkları yükle
+        run: |
+          python -m pip install --upgrade pip
+          pip install requests urllib3
+
+      - name: rec.py çalıştır
+        env:
+          CI: "true"
+        run: |
+          python rec.py
+
+      - name: rec.m3u kontrol et
+        run: |
+          if [ ! -f rec.m3u ]; then
+            echo "rec.m3u oluşmadı!" >&2
+            exit 1
+          fi
+          echo "--- İlk 5 satır ---"
+          head -n 5 rec.m3u
+          echo "--- Toplam satır ---"
+          wc -l rec.m3u
+
+      - name: Değişiklikleri commit et ve pushla
+        run: |
+          git config user.name  "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add rec.m3u
+          if git diff --cached --quiet; then
+            echo "Değişiklik yok, commit atlanıyor."
+          else
+            git commit -m "chore: rec.m3u güncellendi [skip ci]"
+            git push
+          fi
