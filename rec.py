@@ -246,7 +246,6 @@ def save_m3u(output_dir: str) -> tuple[str, int]:
 
     os.makedirs(output_dir, exist_ok=True)
     bein_domain = find_bein_haber_domain(channels)
-    group = CFG["group_title"]
 
     exported = 0
 
@@ -278,9 +277,12 @@ def save_m3u(output_dir: str) -> tuple[str, int]:
         safe_name = sanitize_filename(title)
         file_path = os.path.join(output_dir, f"{safe_name}.m3u8")
 
-        lines: list[str] = ["#EXTM3U"]
+        lines: list[str] = [
+            "#EXTM3U",
+            "#EXT-X-VERSION:3",
+        ]
         for u in target_urls:
-            lines.append(f'#EXTINF:-1 group-title="{group}",{title}')
+            lines.append("#EXT-X-STREAM-INF:BANDWIDTH=8000000")
             lines.append(u)
             exported += 1
 
