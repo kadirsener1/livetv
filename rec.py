@@ -30,7 +30,7 @@ CFG = {
     "f5": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
     "max_pages": 15,
     "group_title": "DeaTHLesS",
-    "output_filename": "rec.m3u",   # <-- güncellendi
+    "output_dir": "rec",
 }
 
 BEIN_SLOTS: list[tuple[str, list[str]]] = [
@@ -44,20 +44,26 @@ BEIN_SLOTS: list[tuple[str, list[str]]] = [
 ]
 
 
-def get_output_path() -> str:
-    # CI / Linux ortamında doğrudan çalışma dizinine yaz
+def get_output_dir() -> str:
+    # CI / Linux ortamında doğrudan çalışma dizinine 'rec' klasörü aç
     if os.environ.get("CI") == "true":
-        return os.path.abspath(CFG["output_filename"])
+        return os.path.abspath(CFG["output_dir"])
     android_storage = "/storage/emulated/0"
     if os.path.isdir(android_storage) and os.access(android_storage, os.W_OK):
-        test_path = os.path.join(android_storage, CFG["output_filename"])
+        test_dir = os.path.join(android_storage, CFG["output_dir"])
         try:
-            with open(test_path, "a", encoding="utf-8"):
-                pass
-            return test_path
+            os.makedirs(test_dir, exist_ok=True)
+            return test_dir
         except Exception:
             pass
-    return os.path.abspath(CFG["output_filename"])
+    return os.path.abspath(CFG["output_dir"])
+
+
+def sanitize_filename(name: str) -> str:
+    # Dosya adında geçersiz karakterleri temizle
+    cleaned = re.sub(r'[\\/*?:"<>|]+', "_", name).strip()
+    cleaned = re.sub(r"\s+", "_", cleaned)
+    return cleaned or "kanal"
 
 
 def hmac_sha256_hex(key_str: str, msg: str) -> str:
@@ -229,7 +235,7 @@ def fetch_all_live_channels(base: str) -> list[dict[str, Any]]:
     return all_rows
 
 
-def save_m3u(output_path: str) -> tuple[str, int]:
+def save_m3u(output_dir: str) -> tuple[str, int]:
     active_base = pick_working_base()
     if not active_base:
         raise RuntimeError("Hiçbir base adresinden geçerli kanal listesi alınamadı.")
@@ -238,10 +244,10 @@ def save_m3u(output_path: str) -> tuple[str, int]:
     if not channels:
         raise RuntimeError(f"{active_base} üzerinde kanal bulunamadı.")
 
+    os.makedirs(output_dir, exist_ok=True)
     bein_domain = find_bein_haber_domain(channels)
     group = CFG["group_title"]
 
-    lines: list[str] = ["#EXTM3U"]
     exported = 0
 
     for item in channels:
@@ -250,11 +256,10 @@ def save_m3u(output_path: str) -> tuple[str, int]:
             continue
 
         urls = get_valid_urls(item)
+        target_urls: list[str] = []
+
         if urls:
-            for u in urls:
-                lines.append(f'#EXTINF:-1 group-title="{group}",{title}')
-                lines.append(u)
-                exported += 1
+            target_urls.extend(urls)
         else:
             slot = match_bein_slot(title)
             if slot and bein_domain:
@@ -262,23 +267,34 @@ def save_m3u(output_path: str) -> tuple[str, int]:
                 try:
                     st, _ = http_get_text(gen_url, timeout=5)
                     if st == 200:
-                        lines.append(f'#EXTINF:-1 group-title="{group}",{title}')
-                        lines.append(gen_url)
-                        exported += 1
+                        target_urls.append(gen_url)
                 except Exception:
                     pass
 
-    with open(output_path, "w", encoding="utf-8") as f:
-        f.write("\n".join(lines) + "\n")
+        if not target_urls:
+            continue
+
+        # Kanal adına göre .m3u8 dosya yolunu belirle
+        safe_name = sanitize_filename(title)
+        file_path = os.path.join(output_dir, f"{safe_name}.m3u8")
+
+        lines: list[str] = ["#EXTM3U"]
+        for u in target_urls:
+            lines.append(f'#EXTINF:-1 group-title="{group}",{title}')
+            lines.append(u)
+            exported += 1
+
+        with open(file_path, "w", encoding="utf-8") as f:
+            f.write("\n".join(lines) + "\n")
 
     return active_base, exported
 
 
 if __name__ == "__main__":
     try:
-        out_file = get_output_path()
-        used_base, total_exported = save_m3u(out_file)
-        print(f"Aktif base: {used_base} | Eklenen yayın: {total_exported} | Dosya: {out_file}")
+        out_dir = get_output_dir()
+        used_base, total_exported = save_m3u(out_dir)
+        print(f"Aktif base: {used_base} | Eklenen yayın: {total_exported} | Klasör: {out_dir}")
     except Exception as e:
         print(f"HATA: {e}", file=sys.stderr)
         sys.exit(1)
