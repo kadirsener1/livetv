@@ -1,4 +1,4 @@
 #EXTM3U
 #EXT-X-VERSION:3
 #EXT-X-STREAM-INF:BANDWIDTH=8000000
-https://live.tvnow247.today/live/67/index.m3u8?v=1&e=1798594301&k=75b680227e2fa638118c3ef9c3c375b1&src=r2
+https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiI2NyIsImNoYWluIjoicjIiLCJlZ3Jlc3NJZCI6IjA2aGJ1cjNobDVsa2RrY3RzZWh2ZDNxNzdsY3J1aGI0cjU0MjgyaHR1amhzb292bDRnYWg4ZTdmb29fYnktdXMtZm10LTUtZWRnZS0zX2JyaW5neW91cl9jb21fNzEzMSIsInRzIjoxNzk4NTE2OTIxNTE0fQ
