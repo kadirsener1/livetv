@@ -1,3 +1,4 @@
 #EXTM3U
-#EXTINF:-1 group-title="DeaTHLesS",GZT TV
+#EXT-X-VERSION:3
+#EXT-X-STREAM-INF:BANDWIDTH=8000000
 https://gzttv-live.lg.mncdn.com/gzttv-live/gzttv/playlist.m3u8

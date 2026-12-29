@@ -1,3 +1,4 @@
 #EXTM3U
-#EXTINF:-1 group-title="DeaTHLesS",Euro Sport 2
+#EXT-X-VERSION:3
+#EXT-X-STREAM-INF:BANDWIDTH=8000000
 https://lord.mariuannastluisborg.autos/euro22/index.m3u8?expires=1798610400&sig=CWxo2Ix6tpo0UxR6YTZA_Q

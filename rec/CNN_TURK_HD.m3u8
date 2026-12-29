@@ -1,3 +1,4 @@
 #EXTM3U
-#EXTINF:-1 group-title="DeaTHLesS",CNN TURK HD
+#EXT-X-VERSION:3
+#EXT-X-STREAM-INF:BANDWIDTH=8000000
 https://one.st23.lol/hls/cnn/index.m3u8?expires=1798610400&sig=bH3hzIBpgJ_7YwsRMQX6fQ

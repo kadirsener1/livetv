@@ -1,3 +1,4 @@
 #EXTM3U
-#EXTINF:-1 group-title="DeaTHLesS",Sinema TV 1001
+#EXT-X-VERSION:3
+#EXT-X-STREAM-INF:BANDWIDTH=8000000
 https://lord.mariuannastluisborg.autos/sinema1001/index.m3u8?expires=1798610400&sig=In9KdqW3p4FKWfL9tlRpGw

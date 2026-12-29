@@ -1,3 +1,4 @@
 #EXTM3U
-#EXTINF:-1 group-title="DeaTHLesS",TRT TÜRK
+#EXT-X-VERSION:3
+#EXT-X-STREAM-INF:BANDWIDTH=8000000
 https://trtturk.blutv.com/blutv_trtturk2/live_720p2000000kbps/index.m3u8

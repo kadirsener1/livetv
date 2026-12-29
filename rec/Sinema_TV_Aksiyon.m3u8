@@ -1,5 +1,6 @@
 #EXTM3U
-#EXTINF:-1 group-title="DeaTHLesS",Sinema TV Aksiyon
+#EXT-X-VERSION:3
+#EXT-X-STREAM-INF:BANDWIDTH=8000000
 https://lord.mariuannastluisborg.autos/sinemaaksiyon2/index.m3u8?expires=1798610400&sig=udWeNJZqG8m_vosOGI09gQ
-#EXTINF:-1 group-title="DeaTHLesS",Sinema TV Aksiyon
+#EXT-X-STREAM-INF:BANDWIDTH=8000000
 https://lord.mariuannastluisborg.autos/sinemaaksiyon/index.m3u8?expires=1798610400&sig=AE22ubvFSvI4oMWlcFg_WA

@@ -1,3 +1,4 @@
 #EXTM3U
-#EXTINF:-1 group-title="DeaTHLesS",DMAX HD
+#EXT-X-VERSION:3
+#EXT-X-STREAM-INF:BANDWIDTH=8000000
 https://lord.mariuannastluisborg.autos/dmax/index.m3u8?expires=1798610400&sig=dyZUTVWH2D1kv0NWREsxLA

@@ -1,3 +1,4 @@
 #EXTM3U
-#EXTINF:-1 group-title="DeaTHLesS",TEVE 2 HD
+#EXT-X-VERSION:3
+#EXT-X-STREAM-INF:BANDWIDTH=8000000
 https://lord.mariuannastluisborg.autos/teve2/index.m3u8?expires=1798610400&sig=rZjbjwvJnCZP96DTW_yH9A

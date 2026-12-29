@@ -1,3 +1,4 @@
 #EXTM3U
-#EXTINF:-1 group-title="DeaTHLesS",Tivibu Spor 2
+#EXT-X-VERSION:3
+#EXT-X-STREAM-INF:BANDWIDTH=8000000
 https://one.st23.lol/hls/t2/index.m3u8?expires=1798610400&sig=nXgzmr1j7g79NX8qsMLExQ
