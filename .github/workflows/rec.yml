@@ -40,25 +40,29 @@ jobs:
         run: |
           python rec.py
 
-      - name: rec.m3u kontrol et
+      - name: rec klasörünü kontrol et
         run: |
-          if [ ! -f rec.m3u ]; then
-            echo "rec.m3u oluşmadı!" >&2
+          if [ ! -d rec ]; then
+            echo "rec klasörü oluşmadı!" >&2
             exit 1
           fi
-          echo "--- İlk 5 satır ---"
-          head -n 5 rec.m3u
-          echo "--- Toplam satır ---"
-          wc -l rec.m3u
+          COUNT=$(find rec -maxdepth 1 -name "*.m3u8" | wc -l)
+          echo "--- Toplam .m3u8 dosyası: $COUNT ---"
+          if [ "$COUNT" -eq 0 ]; then
+            echo "rec klasöründe hiç .m3u8 dosyası bulunamadı!" >&2
+            exit 1
+          fi
+          echo "--- Örnek dosyalar (ilk 10) ---"
+          ls -1 rec | head -n 10
 
       - name: Değişiklikleri commit et ve pushla
         run: |
           git config user.name  "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add rec.m3u
+          git add rec/
           if git diff --cached --quiet; then
             echo "Değişiklik yok, commit atlanıyor."
           else
-            git commit -m "chore: rec.m3u güncellendi [skip ci]"
+            git commit -m "chore: rec klasöründeki m3u8 dosyaları güncellendi [skip ci]"
             git push
           fi
