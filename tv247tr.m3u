@@ -996,13 +996,14 @@ https://live01.iha.tv/webabone/live2/chunks.m3u8
 
 
 #EXTINF:-1 group-title="🎬 SİNEMA KANALLARI",Sinema TV
-https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/rec/Sinema_TV.m3u8
+https://xbyte.lxi.be/vavo.php?ID=2780830033
 #EXTINF:-1 group-title="🎬 SİNEMA KANALLARI",Sinema TV 2
 https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/rec/Sinema_TV_2.m3u8
 #EXTINF:-1 group-title="🎬 SİNEMA KANALLARI",Sinema TV Aksiyon
-https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/rec/Sinema_TV_Aksiyon.m3u8
+https://xbyte.lxi.be/vavo.php?ID=2246993811
 #EXTINF:-1 group-title="🎬 SİNEMA KANALLARI",Sinema TV Aksiyon 2
-https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/rec/Sinema_TV_Aksiyon_2.m3u8
+https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/rec/Sinema_TV_Aksiyon.m3u8
+
 #EXTINF:-1 group-title="🎬 SİNEMA KANALLARI",Sinema TV Komedi
 https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/rec/Sinema_TV_Komedi.m3u8
 #EXTINF:-1 group-title="🎬 SİNEMA KANALLARI",Sinema TV Yerli
@@ -1010,9 +1011,9 @@ https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/rec/Sinema_
 #EXTINF:-1 group-title="🎬 SİNEMA KANALLARI",Sinema TV Aile
 https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/rec/Sinema_TV_Aile.m3u8
 #EXTINF:-1 group-title="🎬 SİNEMA KANALLARI",Sinema TV 1001
-https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/rec/Sinema_TV_1001.m3u8
+https://xbyte.lxi.be/vavo.php?ID=2761385166
 #EXTINF:-1 group-title="🎬 SİNEMA KANALLARI",Sinema TV 1002
-https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/rec/Sinema_TV_1001.m3u8
+https://xbyte.lxi.be/vavo.php?ID=1076643856
 
 
 #EXTINF:-1 tvg-id="1" tvg-logo="https://feo.kablowebtv.com/resize/168A635D265A4328C2883FB4CD8FF/0/0/Vod/HLS/22c5fe05-d70b-4c68-98fb-03bae4870e81.png" group-title="🎬 SİNEMA KANALLARI", Sinema Tv
