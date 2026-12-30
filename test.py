@@ -8,7 +8,7 @@ OUTPUT_FILE = "playlist.m3u"  # Çıktının yazılacağı dosya adı
 CHANNELS_TO_UPDATE = [
     {
         "name": "Koy Tv",  # tv247tr.m3u içerisindeki kanal adı
-        "url": "https://golbettv6.com/kanal-izle/s-sport
+        "url": "https://golbettv6.com/kanal-izle/s-sport"
     }
 ]
 
