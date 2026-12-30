@@ -1,0 +1,41 @@
+name: Run golbet.py
+
+on:
+  schedule:
+    # Her gün UTC 09:00'da çalışır (Türkiye saatiyle 12:00)
+    - cron: '0 9 * * *'
+  workflow_dispatch:  # Manuel tetiklemeyi destekler
+
+permissions:
+  contents: write  # Oluşturulan m3u8 dosyasını depoya geri göndermek için gerekli
+
+jobs:
+  run-golbet:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install playwright requests
+
+      - name: Install Playwright browsers and system dependencies
+        run: python -m playwright install --with-deps chromium
+
+      - name: Run golbet.py
+        run: python golbet.py
+
+      - name: Commit and push generated m3u8 file
+        uses: stefanzweifel/git-auto-commit-action@v5
+        with:
+          commit_message: "Update s-sport.m3u8"
+          file_pattern: golbet/s-sport.m3u8
