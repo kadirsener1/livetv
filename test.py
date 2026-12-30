@@ -2,13 +2,13 @@ import asyncio
 import os
 from playwright.async_api import async_playwright
 
-OUTPUT_FILE = "tv247tr.m3u"  # Çıktının yazılacağı dosya adı
+OUTPUT_FILE = "playlist.m3u"  # Çıktının yazılacağı dosya adı
 
 # Güncellenecek kanallar ve doğrudan taranacak tam linkler
 CHANNELS_TO_UPDATE = [
     {
         "name": "Koy Tv",  # tv247tr.m3u içerisindeki kanal adı
-        "url": "https://trend8.st/live-tv?ch=beinsports1-tr"
+        "url": "https://golbettv6.com/kanal-izle/s-sport
     }
 ]
 
