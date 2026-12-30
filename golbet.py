@@ -29,7 +29,7 @@ async def main():
         page.on("request", on_request)
 
         await page.goto(TARGET_URL, wait_until="networkidle", timeout=60000)
-        await page.wait_for_timeout(3000)
+        await page.wait_for_timeout(8000)  # Tüm kaynakların yüklenmesini bekle
 
         content = await page.content()
         for match in re.findall(r'https?://[^\s"\'<>]+\.m3u8[^\s"\'<>]*', content):
@@ -43,10 +43,25 @@ async def main():
         print("m3u8 bağlantısı bulunamadı.")
         return
 
-    m3u8_url = clean_url(m3u8_urls[0])
-    print(f"Bulunan m3u8: {m3u8_url}")
+    print("Yakalanan tüm m3u8 bağlantıları:")
+    for i, url in enumerate(m3u8_urls):
+        print(f"[{i}] {url}")
 
-    proxied_url = PROXY_PREFIX + m3u8_url
+    # mono.m3u8 içereni önceliklendir
+    target_url = None
+    for url in m3u8_urls:
+        if "mono.m3u8" in url:
+            target_url = url
+            break
+
+    if target_url is None:
+        print("mono.m3u8 bulunamadı, ilk bağlantı kullanılıyor.")
+        target_url = m3u8_urls[0]
+
+    target_url = clean_url(target_url)
+    print(f"\nSeçilen m3u8: {target_url}")
+
+    proxied_url = PROXY_PREFIX + target_url
     print(f"Proxy'li m3u8: {proxied_url}")
 
     with open(OUTPUT_FILE, "w", encoding="utf-8") as f:
