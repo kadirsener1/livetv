@@ -15,7 +15,6 @@ async def main():
         browser = await p.chromium.launch(headless=True)
         page = await browser.new_page()
 
-        # Oynatıcı isteğini yakala; mono.m3u8 içereni önceliklendir
         def on_request(request):
             nonlocal m3u8_url
             url = request.url
@@ -31,23 +30,32 @@ async def main():
         await page.goto(TARGET_URL, wait_until="networkidle", timeout=60000)
         await page.wait_for_timeout(3000)
 
-        # Oynatıcıyı başlatmak için tıklama denemeleri
-        for selector in [
-            "video",
-            "iframe",
-            "button[aria-label*='play']",
-            ".play-button",
-            "#player",
-            ".player",
-        ]:
+        # 1) Ana sayfada tıklama denemeleri
+        for selector in ["video", "iframe", ".play-button", "#player", ".player", "button"]:
             try:
                 await page.click(selector, timeout=2000)
-                print(f"Tıklandı: {selector}")
+                print(f"Ana sayfada tıklandı: {selector}")
                 break
             except Exception:
                 continue
 
-        await page.wait_for_timeout(8000)
+        # 2) iframe içinde tıklama denemeleri
+        for frame in page.frames:
+            if frame == page.main_frame:
+                continue
+            for selector in ["video", ".play-button", "button", "#player"]:
+                try:
+                    await frame.click(selector, timeout=1500)
+                    print(f"Frame içinde tıklandı: {selector}")
+                    break
+                except Exception:
+                    continue
+
+        # 3) Oynatıcının mono.m3u8 isteğini atmasını bekle
+        for _ in range(10):
+            if m3u8_url and "mono.m3u8" in m3u8_url:
+                break
+            await page.wait_for_timeout(1000)
 
         await browser.close()
 
