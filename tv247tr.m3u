@@ -701,6 +701,9 @@ https://tjktv-live.tjk.org/tjktv2/tjktv2.m3u8
 https://duhnet.hipodrom.com/S2/HLS_LIVE/mislitaynp/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/qBVqtYd.png" group-title="⚽ TR SPOR KANALLARI", Bric ve Satranc
 http://139.162.182.79/live/test/index.m3u8
+
+#EXTINF:-1 group-title="⚽ TR SPOR KANALLARI" tvg-logo="https://yt3.ggpht.com/qtn_u6ISz-HvZphchyOE6qFFfA_iu9-8dC8yABZ2E4uAbYbtZci0rki5tQNLdCrfijZkOClRRw" tvg-id="Dummy" , v.NBA ʜᴅ
+http://65.108.239.207:80/yayinnbatv/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/3zHdkYG.png" group-title="⚽ TR SPOR KANALLARI", FİFA +
 https://a62dad94.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWV1X0ZJRkFQbHVzRW5nbGlzaF9ITFM/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/3zHdkYG.png" group-title="⚽ TR SPOR KANALLARI", RED BULL TV
@@ -1106,10 +1109,10 @@ https://raw.githubusercontent.com/ibrahim9071/kick/refs/heads/main/streams/telez
 https://raw.githubusercontent.com/ibrahim9071/kick/refs/heads/main/streams/baska-tv.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/MH2xWgkV/38510246-ico.png" group-title="🎬 SİNEMA KANALLARI", GÖPSEN TV
 https://canli.gopsentv.com:3604/stream/play.m3u8
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/dV3mvSwf/38332657-ico.png" group-title="🎬 SİNEMA KANALLARI", YANSIMA SİNEMA TV
-http://162.212.179.32/akamaissh101/ssh101/ysmtvmedya/chunks.m3u8
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/ZnfBM4Bb/38842185-ico.png" group-title="🎬 SİNEMA KANALLARI", YANSIMA NOSTALJİ TV
-http://162.212.179.32/akamaissh101/ssh101/ymdanstv/chunks.m3u8
+#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/06/16/CIcPbW.png" group-title="🎬 SİNEMA KANALLARI", YANSIMA SİNEMA TV
+https://stream41.radyotelekom.com.tr/stream/m3u8/79adcbd0516d923757328a7ce9d0f37f/79adcbd0516d923757328a7ce9d0f37f.m3u8
+#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/07/31/E8PBuZ.png" group-title="🎬 SİNEMA KANALLARI", YANSIMA NOSTALJİ TV
+https://raw.githubusercontent.com/kadirsener1/catcast/refs/heads/main/catcast/yansımanostalji.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/kGYfx25t/38333816-ico.png" group-title="🎬 SİNEMA KANALLARI", DİGİNET SİNEMA
 https://a8.radyotelekom.com.tr:3276/stream/play.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/NjHpHfvc/TRT-logo-(2018-)-svg.webp" group-title="🎬 SİNEMA KANALLARI", TRT NOSTALJİ
@@ -1142,11 +1145,7 @@ https://raw.githubusercontent.com/kadirsener1/catcast/refs/heads/main/catcast/fa
 #EXTINF:-1 group-title="sinema dizi",HTV
 https://a8.radyotelekom.com.tr:3761/hybrid/play.m3u8
 http://75.119.144.48/KUZEYMAXHD_STREAM/index.m3u8?expires=1797465600&sig=1YeENt2c-PRzIWPpzyfqRg
-#EXTINF:-1 group-title="Film & Dizi" tvg-logo="https://resmim.net/cdn/2026/06/16/CIcPbW.png",1. Yansıma Sinema
-https://stream41.radyotelekom.com.tr/stream/m3u8/79adcbd0516d923757328a7ce9d0f37f/79adcbd0516d923757328a7ce9d0f37f.m3u8
 
-#EXTINF:-1 group-title="Film & Dizi" tvg-logo="https://resmim.net/cdn/2026/07/31/E8PBuZ.png",2. Yansıma Nostalji
-https://catcast.ismailturret.workers.dev/54233.m3u8
 
 #EXTINF:-1 group-title="Film & Dizi" tvg-logo="https://resmim.net/cdn/2026/08/26/Exbav1.png",3. Max Premier
 http://maxmedya.duckdns.org/akamaissh101/ssh101/maxpremier/playlist.m3u8
