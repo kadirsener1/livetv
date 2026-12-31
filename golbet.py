@@ -2,7 +2,7 @@ import asyncio
 import os
 from playwright.async_api import async_playwright
 
-TARGET_URL = "https://golbettv6.com/kanal-izle/s-sport"
+TARGET_URL = "https://gmatv61.live/canli-izle/s-sport"
 OUTPUT_DIR = "golbet"
 OUTPUT_FILE = os.path.join(OUTPUT_DIR, "s-sport.m3u8")
 PROXY_PREFIX = "https://golbet.magnitude2.workers.dev/?url="
