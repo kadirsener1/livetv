@@ -24,9 +24,6 @@ https://dt-vod-beinsports.akamaized.net/3/ab/d95e/ligtvcomtr_tauri_ozt_20262027_
 #EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/11/10/H33d28.png" group-title="⚽ SPOR KANALLARI", BEİN SPORTS 1-TV
 https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/tv247tr/BEIN_SPORTS_1-TV.m3u8
 
-#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/11/10/H33d28.png" group-title="⚽ SPOR KANALLARI", S SPORTS 1-TV
-https://golbet.magnitude2.workers.dev/?url=https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/tv247tr/1.m3u8
-
 
 #EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/11/10/H33d28.png" group-title="⚽ SPOR KANALLARI",beIN SPORTS 1 HD-Mİ
 #EXTVLCOPT:http-referrer=https://macizle1.com/
@@ -161,7 +158,7 @@ https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/mahsun/BEIN
 https://vavooproxy.dpdns.org/manifest.m3u8?url=https://vavoo.to/vavoo-iptv/play/37183362955b988ce99242
 
 #EXTINF:-1 tvg-id="s-sport" tvg-logo="https://resmim.net/cdn/2026/12/20/HOFfmx.png" group-title="⚽ SPOR KANALLARI",S SPORT-G
-https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/golbet/s-sport.m3u8
+https://golbet.magnitude2.workers.dev/?url=https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/tv247tr/1.m3u8
 
 #EXTINF:-1 tvg-id="s-sport" tvg-logo="https://resmim.net/cdn/2026/12/20/HOFfmx.png" group-title="⚽ SPOR KANALLARI",S SPORT-A
 https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/atom/s-sport.m3u8
