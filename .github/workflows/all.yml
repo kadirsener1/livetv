@@ -49,7 +49,7 @@ jobs:
         continue-on-error: true
         run: python macizle.py
 
-      # --- 3. ATOM ---
+      # --- 1. ATOM ---
       # Not: atom.py hata verirse VE hiçbir çıktı üretmezse adım 'warning' ile
       # kırmızıya döner; üretim yaptıysa workflow devam eder.
       - name: Run atom
@@ -57,15 +57,25 @@ jobs:
           python atom.py
       # continue-on-error YOK: atom.py çökerse artık sessizce yutulmaz.
 
-      # --- 4. MAHSUN ---
+      # --- 2. MAHSUN ---
       - name: Run mahsun
         continue-on-error: true
         run: python mahsun.py
 
+      # --- 3. GOLBET ---
+      - name: Run golbet
+        continue-on-error: true
+        run: python golbey.py
+        
         # --- 4. VAVOO ---
       - name: Run VAVOO
         continue-on-error: true
         run: python vavoo.py
+
+        # --- 5. TV247TR ---
+      - name: Run tv247tr
+        continue-on-error: true
+        run: python tv247tr.py
 
       # --- TEŞHİS (push'tan önce) ---
       - name: Teşhis - git durumu
