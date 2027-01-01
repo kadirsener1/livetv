@@ -301,6 +301,8 @@ https://vavooproxy.dpdns.org/manifest.m3u8?url=https://vavoo.to/vavoo-iptv/play/
 
 #EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/12/20/HOUGzD.png" group-title="⚽ SPOR KANALLARI", EUROSPORT 1-G
 https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/golbet/euro-1.m3u8
+#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/12/20/HOUGzD.png" group-title="⚽ SPOR KANALLARI", EUROSPORT 1-R
+https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/rec/Euro_Sport_1.m3u8
 
 #EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/12/20/HOUGzD.png" group-title="⚽ SPOR KANALLARI", EURO SPORT 1-M
 #EXTVLCOPT:http-referrer=https://mahsunsports34.xyz/
@@ -313,6 +315,8 @@ https://vavooproxy.dpdns.org/manifest.m3u8?url=https://vavoo.to/vavoo-iptv/play/
 #EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/12/20/HOUcdI.png" group-title="⚽ SPOR KANALLARI", EURO SPORT 2-G
 https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/golbet/euro-2.m3u8
 
+#EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/12/20/HOUcdI.png" group-title="⚽ SPOR KANALLARI", EURO SPORT 2-R
+https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/rec/Euro_Sport_2.m3u8
 #EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/12/20/HOUcdI.png" group-title="⚽ SPOR KANALLARI", EURO SPORT 2-M
 #EXTVLCOPT:http-referrer=https://mahsunsports34.xyz/
 https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/mahsun/EURO%20SPORT%202-M.m3u8
