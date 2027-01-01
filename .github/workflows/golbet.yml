@@ -1,14 +1,10 @@
 name: Run golbet.py
 
 on:
-  schedule:
-    # Her gün UTC 09:00'da çalışır (Türkiye saatiyle 12:00)
-    - cron: '0 9 * * *'
-  workflow_dispatch:  # Manuel tetiklemeyi destekler
+  workflow_dispatch: # Sadece dışarıdan gelen (Cloudflare / Manuel) tetiklemeler
 
 permissions:
-  contents: write  # Oluşturulan m3u8 dosyalarını depoya geri göndermek için gerekli
-
+  contents: write
 jobs:
   run-golbet:
     runs-on: ubuntu-latest
